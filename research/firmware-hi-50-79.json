@@ -1,0 +1,740 @@
+{
+  "images": {
+    "1.1.0.50": {
+      "sha256": "1bbc46da6bcc26f8152f278dd546f97339a843b63b584a6b78fd3f227391a89d",
+      "packages": {
+        "klipper": {
+          "version": "ec5fa7da9",
+          "depends": "libc, librt, libpthread, python3, python3-setuptools, calc_psd",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "moonraker": {
+          "version": "dde9bcc",
+          "depends": "libc, librt, libpthread, python3",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "python3-base": {
+          "version": "3.9.12-1",
+          "depends": "libc, librt, libpthread, libpthread, zlib, libpython3-3.9",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "python3": {
+          "version": "3.9.12-1",
+          "depends": "libc, librt, libpthread, python3-light, python3-unittest, python3-ncurses, python3-ctypes, python3-pydoc, python3-logging, python3-decimal, python3-multiprocessing, python3-codecs, python3-readline, python3-xml, python3-sqlite3, python3-gdbm, python3-distutils, python3-email, python3-openssl, python3-urllib, python3-cgi, python3-cgitb, python3-dbm, python3-lzma, python3-asyncio",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "swupdate": {
+          "version": "2019.11-5",
+          "depends": "libc, librt, libpthread, zlib, libconfig11, uboot-envtools, ota-burnboot",
+          "architecture": "arm_cortex-a7_neon"
+        }
+      },
+      "cfs_manifest": {
+        "CFSs": [
+          {
+            "boot_ver": "cfs0_050_G30",
+            "app_ver": "cfs0_000_113"
+          },
+          {
+            "boot_ver": "cfs0_050_G32",
+            "app_ver": "cfs0_000_113"
+          }
+        ]
+      }
+    },
+    "1.1.0.79": {
+      "sha256": "7064aca7080ac94c5021836431fcd80e16bebe80ed05ea39e5e5e3557455bf9d",
+      "packages": {
+        "klipper": {
+          "version": "526c341",
+          "depends": "libc, librt, libpthread, python3, python3-setuptools, calc_psd",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "moonraker": {
+          "version": "dde9bcc",
+          "depends": "libc, librt, libpthread, python3",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "python3-base": {
+          "version": "3.9.12-1",
+          "depends": "libc, librt, libpthread, libpthread, zlib, libpython3-3.9",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "python3": {
+          "version": "3.9.12-1",
+          "depends": "libc, librt, libpthread, python3-light, python3-unittest, python3-ncurses, python3-ctypes, python3-pydoc, python3-logging, python3-decimal, python3-multiprocessing, python3-codecs, python3-readline, python3-xml, python3-sqlite3, python3-gdbm, python3-distutils, python3-email, python3-openssl, python3-urllib, python3-cgi, python3-cgitb, python3-dbm, python3-lzma, python3-asyncio",
+          "architecture": "arm_cortex-a7_neon"
+        },
+        "swupdate": {
+          "version": "2019.11-5",
+          "depends": "libc, librt, libpthread, zlib, libconfig11, uboot-envtools, ota-burnboot",
+          "architecture": "arm_cortex-a7_neon"
+        }
+      },
+      "cfs_manifest": {
+        "CFSs": [
+          {
+            "boot_ver": "cfs0_050_G30",
+            "app_ver": "cfs0_000_152"
+          },
+          {
+            "boot_ver": "cfs0_050_G32",
+            "app_ver": "cfs0_000_152"
+          }
+        ]
+      }
+    }
+  },
+  "ota_members": {
+    "cpio_item_md5": {
+      "status": "changed",
+      "1.1.0.50": {
+        "bytes": 171,
+        "magic_hex": "66623365636234373461633465646436",
+        "sha256": "2dfd29f101dfce2081e14f1f234532add057b77e6f0467de86c7f41dea33c72c",
+        "embedded_md5_verified": false
+      },
+      "1.1.0.79": {
+        "bytes": 171,
+        "magic_hex": "33633265326139383363346331633431",
+        "sha256": "6fcf7635f0e4dfad7812f5d95e6db4aa362a9caceb6a0e799854daa215970611",
+        "embedded_md5_verified": false
+      }
+    },
+    "kernel": {
+      "status": "changed",
+      "1.1.0.50": {
+        "bytes": 4964352,
+        "magic_hex": "414e44524f49442168c44a0000800040",
+        "sha256": "8c9a191ec04f08d8393fe542cd731d1d01a0e697e1ea8184a7bdfb9ce99dbdc6",
+        "embedded_md5_verified": true
+      },
+      "1.1.0.79": {
+        "bytes": 4964352,
+        "magic_hex": "414e44524f49442108c44a0000800040",
+        "sha256": "50a4c29bb6836f7c0520087f86ef958185d70e2a34ee03f8bbeef46316389d45",
+        "embedded_md5_verified": true
+      }
+    },
+    "rootfs": {
+      "status": "changed",
+      "1.1.0.50": {
+        "bytes": 119668736,
+        "magic_hex": "68737173522c0000e0d7536800000400",
+        "sha256": "6dd097fff336cd4329ee888c2ecc3473a78480289e794757c128d47da63b9d49",
+        "embedded_md5_verified": true
+      },
+      "1.1.0.79": {
+        "bytes": 119537664,
+        "magic_hex": "68737173722c0000e0d7536800000400",
+        "sha256": "8adc0d8f84ba7f218cb7a1be89d77cfb9d1157b06026608d8dfb30acb12f19fe",
+        "embedded_md5_verified": true
+      }
+    },
+    "sw-description": {
+      "status": "changed",
+      "1.1.0.50": {
+        "bytes": 3218,
+        "magic_hex": "736f667477617265203d0a7b0a202020",
+        "sha256": "5eb07648cf6352620e5b67fdde838b19b7c586bf76a4dba0238c1d07bae65989",
+        "embedded_md5_verified": true
+      },
+      "1.1.0.79": {
+        "bytes": 3218,
+        "magic_hex": "736f667477617265203d0a7b0a202020",
+        "sha256": "093911e2233295b8d50da4f3404753567e7b15d4f22995ef7d96362332546d97",
+        "embedded_md5_verified": true
+      }
+    },
+    "uboot": {
+      "status": "changed",
+      "1.1.0.50": {
+        "bytes": 1277952,
+        "magic_hex": "73756e78692d7061636b616765000000",
+        "sha256": "f7c032643c617f3de7a715ae9eecedada463c78f677a508a182caeafa1cf96c3",
+        "embedded_md5_verified": true
+      },
+      "1.1.0.79": {
+        "bytes": 1277952,
+        "magic_hex": "73756e78692d7061636b616765000000",
+        "sha256": "4d7d1e4e2b65d6c9c8ea15e3ec39206012793b06be7e6e7e775760df0ebc8ff4",
+        "embedded_md5_verified": true
+      }
+    }
+  },
+  "ota_descriptor_differs_only_in_version": true,
+  "files": {
+    "/etc/init.d/S99swupdate_autorun": {
+      "old_sha256": "4f453ce49625ede249b1be499522204d7683623f24b70349ce850b13ce89f694",
+      "new_sha256": "4f453ce49625ede249b1be499522204d7683623f24b70349ce850b13ce89f694",
+      "status": "identical"
+    },
+    "/etc/init.d/app": {
+      "old_sha256": "a6c0b6ca6a20abdf5e6d1a3e20788b4768c500135ed37b5b47d7851a6384e410",
+      "new_sha256": "a6c0b6ca6a20abdf5e6d1a3e20788b4768c500135ed37b5b47d7851a6384e410",
+      "status": "identical"
+    },
+    "/etc/init.d/boot": {
+      "old_sha256": "3e77b90d8446d0f4dc1ff7bb666657709359237647d057492cd9fb03750505b5",
+      "new_sha256": "3e77b90d8446d0f4dc1ff7bb666657709359237647d057492cd9fb03750505b5",
+      "status": "identical"
+    },
+    "/etc/init.d/klipper": {
+      "old_sha256": "18d8b7dcc02eec8a524592a9af131095e6efc280abd7ec929e1d7384eb00a7e7",
+      "new_sha256": "18d8b7dcc02eec8a524592a9af131095e6efc280abd7ec929e1d7384eb00a7e7",
+      "status": "identical"
+    },
+    "/etc/init.d/log": {
+      "old_sha256": "54cdc170cb9ada1d208063f79916d7da2c364e098c05734ac72b50e0026c3b9e",
+      "new_sha256": "54cdc170cb9ada1d208063f79916d7da2c364e098c05734ac72b50e0026c3b9e",
+      "status": "identical"
+    },
+    "/etc/init.d/mcu_update": {
+      "old_sha256": "5039281b3f30a081f2130d5c2bcf3c81b71572bf51ad37d60eb7397bf1058b78",
+      "new_sha256": "5039281b3f30a081f2130d5c2bcf3c81b71572bf51ad37d60eb7397bf1058b78",
+      "status": "identical"
+    },
+    "/etc/init.d/moonraker": {
+      "old_sha256": "a2102b86eaf225409a302fe9b7478b68d9917375de2267868b5a5ee77fc894fd",
+      "new_sha256": "a2102b86eaf225409a302fe9b7478b68d9917375de2267868b5a5ee77fc894fd",
+      "status": "identical"
+    },
+    "/sbin/swupdate_cmd.sh": {
+      "old_sha256": "c22a62ae07e04a9fe87a5908a44b4698d58248dec0992f3caad91fb0963774bb",
+      "new_sha256": "c22a62ae07e04a9fe87a5908a44b4698d58248dec0992f3caad91fb0963774bb",
+      "status": "identical"
+    },
+    "/usr/bin/7z": {
+      "old_sha256": "84c2948a75d571acbf4e59ad2a2ca985d1b6b258a70a2287ab72d862a72a0474",
+      "new_sha256": "84c2948a75d571acbf4e59ad2a2ca985d1b6b258a70a2287ab72d862a72a0474",
+      "status": "identical"
+    },
+    "/usr/bin/display-server": {
+      "old_sha256": "4e4ce8698099149a4d81881e94658921359a2a7cd74627121c7f79a358e333dc",
+      "new_sha256": "d3db70ad4b1a605db14bcb8fbc9ba28d53a3a9f1ce1e0310b7035861a3f8e204",
+      "status": "changed"
+    },
+    "/usr/bin/mcu_util": {
+      "old_sha256": "0de7a81ecf31c76fe07d4d5be27f83345dca074806014df69bbe88e0407a23de",
+      "new_sha256": "0de7a81ecf31c76fe07d4d5be27f83345dca074806014df69bbe88e0407a23de",
+      "status": "identical"
+    },
+    "/usr/bin/mcu_util_485": {
+      "old_sha256": "dcf3a63136d5ef5766812c22ac243640e26b5600400ef951091ff72fcc0784d8",
+      "new_sha256": "dcf3a63136d5ef5766812c22ac243640e26b5600400ef951091ff72fcc0784d8",
+      "status": "identical"
+    },
+    "/usr/bin/python3.9": {
+      "old_sha256": "126970f34283ab3f7fbba2dee67eeac5cfa583c399c23584c45c5818b34341f9",
+      "new_sha256": "126970f34283ab3f7fbba2dee67eeac5cfa583c399c23584c45c5818b34341f9",
+      "status": "identical"
+    },
+    "/usr/lib/libpython3.9.so.1.0": {
+      "old_sha256": "6bf6bf4c142018250d9d85f6c0a901d29c8400ab4bca3599eb7f961a7c1f14e3",
+      "new_sha256": "6bf6bf4c142018250d9d85f6c0a901d29c8400ab4bca3599eb7f961a7c1f14e3",
+      "status": "identical"
+    },
+    "/usr/lib/opkg/info/klipper.control": {
+      "old_sha256": "185d7c6e84ede106fcec49c98e34f40869ae8883ba4b3773a21b36f131803386",
+      "new_sha256": "998e1a93b3318bc6ba300c73da4f6d4c2fc7fbec5c37c8fa1a11c9b2e2f5b9f6",
+      "status": "changed"
+    },
+    "/usr/lib/opkg/info/moonraker.control": {
+      "old_sha256": "a0b7fe6bee3f1dc63d27e9e773d6756d998950677fc65388d3a1b62ed16bbbaf",
+      "new_sha256": "c0a2cb31bdee85ace3e91be0efe88584951c74ba84585de573246290332801a3",
+      "status": "changed"
+    },
+    "/usr/lib/opkg/info/python3-base.control": {
+      "old_sha256": "fd9d6d501b71adc98a5275db8e382bb8709b1284f22f6cafe2d395223102fd71",
+      "new_sha256": "2750465ebad76d01f22ebabf9cdb0ba18517a30556bc137adcd54bb14a2abf69",
+      "status": "changed"
+    },
+    "/usr/lib/opkg/info/python3.control": {
+      "old_sha256": "f0202a493ffcc255a8755107b882549c37df41cb05ef59d104d45fc051a304cc",
+      "new_sha256": "56e9c924f11c2a7350f922797b42cc5f4636c3cf19f6b2cc0d7bcbc27c61cbf1",
+      "status": "changed"
+    },
+    "/usr/lib/opkg/info/swupdate.control": {
+      "old_sha256": "d948558e98f79a5b9029b782d675fafb6b175697125f88f0a7b34fa2a925424e",
+      "new_sha256": "60afcc5a24beda9d38c31a1267d2c4419ed1992dc9e26d8f06414ccce1bfa434",
+      "status": "changed"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/box.cfg": {
+      "old_sha256": "5641e0118feb132619120edfd8e121047f6792e8d4cfc93bb5d0236bd672d27b",
+      "new_sha256": "5641e0118feb132619120edfd8e121047f6792e8d4cfc93bb5d0236bd672d27b",
+      "status": "identical"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/factory_printer.cfg": {
+      "old_sha256": "cc2f2d7f9e797b0b18bb0203da7bc55dc2c18228f245c93afa45d3440b0d7266",
+      "new_sha256": "cc2f2d7f9e797b0b18bb0203da7bc55dc2c18228f245c93afa45d3440b0d7266",
+      "status": "identical"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/gcode_macro.cfg": {
+      "old_sha256": "f747d2d75bda5c09a658e6594c577a3f2af1fc27339e488dbde8a6ea65ee021a",
+      "new_sha256": "baf24a09bff2bc9754753ce2c080b54c2858c3e75c6c7952f6fa6ab34948030c",
+      "status": "changed"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/motor_control.cfg": {
+      "old_sha256": "5cd8464f8ec73300c8144e0570e25a468582cb6d217ca8049392757afb4ec564",
+      "new_sha256": "8666948560f34f480b9d7840d046799e16b53aa7883b47d09e4135374b33b7d2",
+      "status": "changed"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/printer.cfg": {
+      "old_sha256": "b4c4eb02de499c300f542cd51c02cce7edb1422b0d189fb0c7e24b6adb1a5849",
+      "new_sha256": "9accbf3d547b0225f6a73d1d509c5993b9fab40ff358483dd40f7311e46a73b3",
+      "status": "changed"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/printer_params.cfg": {
+      "old_sha256": "eb2f01d8d578239b186c0fdfe0bf16684cbc89aac8c00ac0989e27d0251be361",
+      "new_sha256": "eb2f01d8d578239b186c0fdfe0bf16684cbc89aac8c00ac0989e27d0251be361",
+      "status": "identical"
+    },
+    "/usr/share/klipper/config/F018_CR4NU200360C20/sensorless.cfg": {
+      "old_sha256": "db11ea974dcd3f0b530af97df4f578b1bfcdd30bb29ab014761ad967cbfdc45c",
+      "new_sha256": "db11ea974dcd3f0b530af97df4f578b1bfcdd30bb29ab014761ad967cbfdc45c",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/mcu0_110_G32-mcu0_020_000.bin": {
+      "old_sha256": "c3fcdf4754d39f241caff2d26db9ecb7ee4410af8a9fa341e813fc40c69564cd",
+      "new_sha256": "c3fcdf4754d39f241caff2d26db9ecb7ee4410af8a9fa341e813fc40c69564cd",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/motor/mot0_023_C30-mot2_002_071.bin": {
+      "old_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "new_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/motor/mot2_023_C30-mot2_002_071.bin": {
+      "old_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "new_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/motor/mot2_033_C30-mot2_002_071.bin": {
+      "old_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "new_sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/noz0_110_G30-noz0_019_000.bin": {
+      "old_sha256": "fb5c9a967541ff9723de4bbf286b17ba83707b84f2f6cb7e4ebe3cd0bdab5a46",
+      "new_sha256": "fb5c9a967541ff9723de4bbf286b17ba83707b84f2f6cb7e4ebe3cd0bdab5a46",
+      "status": "identical"
+    },
+    "/usr/share/klipper/fw/F018/rfid/rfd0_010_G21-rfd0_000_010.bin": {
+      "old_sha256": null,
+      "new_sha256": "23eeaa282f70afebfe1a1f88d990276e324fad0c4fdc29fe082c6a6809dd43ca",
+      "status": "added"
+    },
+    "/usr/share/klipper/fw/ccl/ccl0_001_G21-ccl0_000_001.bin": {
+      "old_sha256": null,
+      "new_sha256": "11b51bcbf5a5ea458b7d1913370e86ba0346fbda68187a6f49173e0f4f8f3ead",
+      "status": "added"
+    },
+    "/usr/share/klipper/fw/ccl/version.json": {
+      "old_sha256": null,
+      "new_sha256": "1ade8ce1cded3817b9c0b8b86afde48303b1cc0a94929516921a585c11087288",
+      "status": "added"
+    },
+    "/usr/share/klipper/fw/cfs/cfs0_050_G30-cfs0_000_113.bin": {
+      "old_sha256": "386a1106391a332e6a97803c5ce00b87b6d3ddc4c3d61f6fe07fb19fd3125b76",
+      "new_sha256": null,
+      "status": "removed"
+    },
+    "/usr/share/klipper/fw/cfs/cfs0_050_G30-cfs0_000_152.bin": {
+      "old_sha256": null,
+      "new_sha256": "ed969a32b6f55faed0d41f42d94be6d4fc9ca1598208471dc6179dc0a75435af",
+      "status": "added"
+    },
+    "/usr/share/klipper/fw/cfs/cfs0_050_G32-cfs0_000_113.bin": {
+      "old_sha256": "386a1106391a332e6a97803c5ce00b87b6d3ddc4c3d61f6fe07fb19fd3125b76",
+      "new_sha256": null,
+      "status": "removed"
+    },
+    "/usr/share/klipper/fw/cfs/cfs0_050_G32-cfs0_000_152.bin": {
+      "old_sha256": null,
+      "new_sha256": "ed969a32b6f55faed0d41f42d94be6d4fc9ca1598208471dc6179dc0a75435af",
+      "status": "added"
+    },
+    "/usr/share/klipper/fw/cfs/version.json": {
+      "old_sha256": "c5bad049312de9ee61e00550ece88af5eb3d6383a1ec65ab482e373498e3b53b",
+      "new_sha256": "8b738a78b56ca35791bb6402c3f80a340e63a9d461e67cb82c815f2b02bbfd66",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/chelper/c_helper.so": {
+      "old_sha256": "1a1c3daf6227b1272fd00dc784ce68fbd763aa22127bd9a9b32022b1ad88aa45",
+      "new_sha256": "1a1c3daf6227b1272fd00dc784ce68fbd763aa22127bd9a9b32022b1ad88aa45",
+      "status": "identical"
+    },
+    "/usr/share/klipper/klippy/extras/box_wrapper.cpython-39.so": {
+      "old_sha256": "5706f7e1f130ab269a526363497b8a9995d299a5ef6f87c6f83d718d8652c310",
+      "new_sha256": "86ae5bc3fc120f6ecf8837deaeba9a02b060e776047950dba5e603ba7a53d894",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/extras/filament_rack_wrapper.cpython-39.so": {
+      "old_sha256": "a933059f7425eaee63edff31216702d8bd0450dc605aea99c4ba276352430080",
+      "new_sha256": "a933059f7425eaee63edff31216702d8bd0450dc605aea99c4ba276352430080",
+      "status": "identical"
+    },
+    "/usr/share/klipper/klippy/extras/motor_control_wrapper.cpython-39.so": {
+      "old_sha256": "387d8c83a812ede4525db8e9b2777c111dc5b2b9a42e0811c1b729ba27aef08b",
+      "new_sha256": "756c9c0718b51441f6071630564ae6e70efd21c690cc3642186513bf34d744f2",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/extras/prtouch_v2_wrapper.cpython-39.so": {
+      "old_sha256": "4e7237ce1a50d2543b0a76a06ece55823c6a9a65f07db0f733d6acc635ca27de",
+      "new_sha256": "4e7237ce1a50d2543b0a76a06ece55823c6a9a65f07db0f733d6acc635ca27de",
+      "status": "identical"
+    },
+    "/usr/share/klipper/klippy/extras/prtouch_v3_wrapper.cpython-39.so": {
+      "old_sha256": "a0c2503d81c36981452671ff5132e3ff3db0c73f702d1561a88032def20264b9",
+      "new_sha256": "a0c2503d81c36981452671ff5132e3ff3db0c73f702d1561a88032def20264b9",
+      "status": "identical"
+    },
+    "/usr/share/klipper/klippy/extras/serial_485_wrapper.cpython-39.so": {
+      "old_sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806",
+      "new_sha256": "045ebccd730f604d449edb650e9db62ec000fc67ed9b402969f24c7207db1f13",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/extras/steer_wrapper.cpython-39.so": {
+      "old_sha256": null,
+      "new_sha256": "a38f730e2789be8133c75866d05c65089d87764ca37f2252276b3918e32e3728",
+      "status": "added"
+    },
+    "/usr/share/klipper/klippy/klippy.py": {
+      "old_sha256": "46d8d4e019055e161a2396a2932185bfd9102c58d832cbf9ec8da07706b2421c",
+      "new_sha256": "4cbd16ad6309e459f18ada58aad857fb2555f36a9ba7d8b6b682e1d468494347",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/mcu.py": {
+      "old_sha256": "3a0970a80900e451a177a384fbaf7483aa00d7d827e8fa7294140e657f24ef11",
+      "new_sha256": "ab535db3f3cb6f106f601a4da2231b2daa9e8e92c4c1477036cde6e9d1aede32",
+      "status": "changed"
+    },
+    "/usr/share/klipper/klippy/msgproto.py": {
+      "old_sha256": "75159bc6f126929ec412943571c8a548643d7e42f9ec56d891f349b8ba1d022e",
+      "new_sha256": "75159bc6f126929ec412943571c8a548643d7e42f9ec56d891f349b8ba1d022e",
+      "status": "identical"
+    },
+    "/usr/share/klipper/klippy/serialhdl.py": {
+      "old_sha256": "13803fbfc88a44f407bcdb9b14f2d9704c0babf1335bf30d0e0f394af31ae8ff",
+      "new_sha256": "cf9bde250b7bf92168a4195db30dd03ace3d4f4944867c690ca00f184eb377d7",
+      "status": "changed"
+    }
+  },
+  "updated_config_sections": {
+    "/usr/share/klipper/config/F018_CR4NU200360C20/gcode_macro.cfg": [
+      "gcode_macro G29",
+      "gcode_macro M106",
+      "gcode_macro PRINT_TEMP_SET",
+      "gcode_macro SET_PIN"
+    ],
+    "/usr/share/klipper/config/F018_CR4NU200360C20/motor_control.cfg": [
+      "motor_control"
+    ],
+    "/usr/share/klipper/config/F018_CR4NU200360C20/printer.cfg": [
+      "output_pin fanp0",
+      "steer"
+    ]
+  },
+  "dynamic_wrappers": {
+    "/usr/share/klipper/klippy/extras/box_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_box_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__box_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_box_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__box_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/filament_rack_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_filament_rack_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__filament_rack_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_filament_rack_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__filament_rack_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/motor_control_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_motor_control_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__motor_control_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_motor_control_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__motor_control_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/prtouch_v2_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_prtouch_v2_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__prtouch_v2_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_prtouch_v2_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__prtouch_v2_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/prtouch_v3_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_prtouch_v3_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__prtouch_v3_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_prtouch_v3_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__prtouch_v3_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/serial_485_wrapper.cpython-39.so": {
+      "1.1.0.50": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_serial_485_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__serial_485_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      },
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_serial_485_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__serial_485_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    },
+    "/usr/share/klipper/klippy/extras/steer_wrapper.cpython-39.so": {
+      "1.1.0.79": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "flags": "0x05000400",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "libpython3.9.so.1.0",
+          "librt.so.1"
+        ],
+        "exports": [
+          "PyInit_steer_wrapper",
+          "__bss_end__",
+          "__bss_start",
+          "__bss_start__",
+          "__end__",
+          "__pyx_module_is_main_extras__steer_wrapper",
+          "_bss_end__",
+          "_edata",
+          "_end"
+        ]
+      }
+    }
+  }
+}

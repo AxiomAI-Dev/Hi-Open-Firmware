@@ -1,0 +1,20 @@
+/upstream/*
+!/upstream/README.md
+__pycache__/
+.pytest_cache/
+.venv/
+/local/
+*.log
+*.pcap
+*.pcapng
+*.img
+*.bin
+*.so
+*.pem
+*.key
+.env
+
+# Evidencia local de impresoras y archivos fuente recibidos.
+/hardware/
+/*.zip
+/*.7z

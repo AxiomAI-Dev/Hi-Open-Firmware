@@ -1,0 +1,438 @@
+{
+  "sha256": "6dd097fff336cd4329ee888c2ecc3473a78480289e794757c128d47da63b9d49",
+  "filesystem_entries": 11346,
+  "git_artifact_commit": "1f002fe57154176cde828d6fc5d5813c0049eabd",
+  "selected_files": [
+    {
+      "path": "/etc/init.d/S99swupdate_autorun",
+      "size": 235,
+      "sha256": "4f453ce49625ede249b1be499522204d7683623f24b70349ce850b13ce89f694",
+      "referenced_paths": [
+        "/dev/console",
+        "/etc/rc.common",
+        "/sbin/swupdate-progress",
+        "/sbin/swupdate_cmd.sh"
+      ]
+    },
+    {
+      "path": "/etc/init.d/app",
+      "size": 2061,
+      "sha256": "a6c0b6ca6a20abdf5e6d1a3e20788b4768c500135ed37b5b47d7851a6384e410",
+      "referenced_paths": [
+        "/etc/rc.common",
+        "/etc/sysConfig/defData",
+        "/mnt/UDISK",
+        "/tmp/.stress_test",
+        "/tmp/creality/original",
+        "/tmp/load_done",
+        "/usr/bin/factory_stress_test.sh",
+        "/usr/share/frontend/downloads"
+      ]
+    },
+    {
+      "path": "/etc/init.d/boot",
+      "size": 5103,
+      "sha256": "3e77b90d8446d0f4dc1ff7bb666657709359237647d057492cd9fb03750505b5",
+      "referenced_paths": [
+        "/dev/by-name",
+        "/dev/by-name/app",
+        "/dev/by-name/app_sub",
+        "/dev/by-name/rootfs",
+        "/dev/console",
+        "/dev/null",
+        "/dev/root",
+        "/etc/config/wireless",
+        "/etc/rc.common",
+        "/etc/uci-defaults",
+        "/mnt/app",
+        "/sbin/fsck.ext4",
+        "/sbin/kmodloader",
+        "/sbin/mount_root",
+        "/sbin/reload_config",
+        "/sbin/wifi",
+        "/tmp/.failsafe",
+        "/tmp/.stress_test",
+        "/tmp/.uci",
+        "/tmp/resolv.conf",
+        "/tmp/resolv.conf.d",
+        "/tmp/resolv.conf.d/resolv.conf.auto",
+        "/tmp/wireless.tmp",
+        "/usr/bin/clear_sn_mac.sh",
+        "/usr/bin/get_sn_mac.sh"
+      ]
+    },
+    {
+      "path": "/etc/init.d/device_manager",
+      "size": 201,
+      "sha256": "a9729ed0891688ba0127ced2fb026e93dac55c588281bf903a5e63b5a0d78934",
+      "referenced_paths": [
+        "/etc/rc.common",
+        "/usr/bin/device_manager"
+      ]
+    },
+    {
+      "path": "/etc/init.d/klipper",
+      "size": 7427,
+      "sha256": "18d8b7dcc02eec8a524592a9af131095e6efc280abd7ec929e1d7384eb00a7e7",
+      "referenced_paths": [
+        "/etc/init.d/klipper_mcu",
+        "/etc/rc.common",
+        "/mnt/UDISK",
+        "/tmp/.stress_test",
+        "/tmp/creality",
+        "/tmp/creality/factory_test",
+        "/tmp/klippy_uds",
+        "/usr/share/klipper/config",
+        "/usr/share/klipper/gcodes",
+        "/usr/share/klipper/klippy/klippy.py",
+        "/usr/share/klippy-env/bin/python"
+      ]
+    },
+    {
+      "path": "/etc/init.d/klipper_mcu",
+      "size": 245,
+      "sha256": "4d79965fee707727bd8810536c937348ab490649c008a1e8b5a0ae649946619c",
+      "referenced_paths": [
+        "/etc/rc.common",
+        "/tmp/.stress_test"
+      ]
+    },
+    {
+      "path": "/etc/init.d/mcu_update",
+      "size": 14139,
+      "sha256": "5039281b3f30a081f2130d5c2bcf3c81b71572bf51ad37d60eb7397bf1058b78",
+      "referenced_paths": [
+        "/dev/null",
+        "/dev/ttyS2",
+        "/dev/ttyS3",
+        "/dev/ttyS4",
+        "/dev/ttyS5",
+        "/etc/rc.common",
+        "/tmp/.mcu_version",
+        "/tmp/cfs_update.json",
+        "/tmp/mcu_update.log",
+        "/usr/bin/mcu_reset.sh",
+        "/usr/bin/mcu_util",
+        "/usr/bin/mcu_util_485",
+        "/usr/share/klipper",
+        "/usr/share/libubox/jshn.sh"
+      ]
+    },
+    {
+      "path": "/etc/init.d/moonraker",
+      "size": 445,
+      "sha256": "a2102b86eaf225409a302fe9b7478b68d9917375de2267868b5a5ee77fc894fd",
+      "referenced_paths": [
+        "/etc/rc.common",
+        "/mnt/UDISK",
+        "/mnt/UDISK/printer_data/logs/moonraker.log",
+        "/usr/share/moonraker-env/bin/python",
+        "/usr/share/moonraker/moonraker.conf",
+        "/usr/share/moonraker/moonraker.py"
+      ]
+    },
+    {
+      "path": "/etc/init.d/wipe_data",
+      "size": 84,
+      "sha256": "582d93707ff3adc779de9323397632e904375d28ee680f4e55495083d5bfd860",
+      "referenced_paths": [
+        "/etc/rc.common",
+        "/usr/bin/wipe_data"
+      ]
+    },
+    {
+      "path": "/sbin/swupdate",
+      "size": 112400,
+      "sha256": "5545e0d211ae5278065c89cc609967b17d4cb26bd1bc22d3ab563ae0b0a07b18",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libc.so.6",
+          "libconfig.so.11",
+          "libdl.so.2",
+          "libota-burnboot.so",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libz.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/bin/device_manager",
+      "size": 18240,
+      "sha256": "e8d672f2b5134c68642067a0e9dfd531650c09b0229b9c97f22f2e22a33a8261",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libCrLog.so",
+          "libblobmsg_json.so.20210516",
+          "libc.so.6",
+          "libjson-c.so.5",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libubox.so.20210516",
+          "libubus.so.20210630"
+        ]
+      }
+    },
+    {
+      "path": "/usr/bin/klipper_mcu",
+      "size": 38556,
+      "sha256": "2fa5c1a90a5c976d5be376db5710a96fa700da64f94a3828908a50c0224d964e",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libutil.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/bin/mcu_util",
+      "size": 13912,
+      "sha256": "0de7a81ecf31c76fe07d4d5be27f83345dca074806014df69bbe88e0407a23de",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "librt.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/bin/mcu_util_485",
+      "size": 38444,
+      "sha256": "dcf3a63136d5ef5766812c22ac243640e26b5600400ef951091ff72fcc0784d8",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libCrLog.so",
+          "libc.so.6",
+          "libjson-c.so.5",
+          "libm.so.6",
+          "libpthread.so.0",
+          "librt.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/bin/wipe_data",
+      "size": 5480,
+      "sha256": "ba8d76f9357cbf3c5716534f080bf939c7f9562a47033cef9ecf3054f01bcd4f",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_EXEC",
+        "needed": [
+          "libc.so.6",
+          "libpthread.so.0",
+          "librt.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/lib/libpython3.9.so.1.0",
+      "size": 2461804,
+      "sha256": "6bf6bf4c142018250d9d85f6c0a901d29c8400ab4bca3599eb7f961a7c1f14e3",
+      "elf": {
+        "class": 32,
+        "machine": "EM_ARM",
+        "type": "ET_DYN",
+        "needed": [
+          "libc.so.6",
+          "libcrypt.so.1",
+          "libdl.so.2",
+          "libm.so.6",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libutil.so.1",
+          "libz.so.1"
+        ]
+      }
+    },
+    {
+      "path": "/usr/lib/opkg/info/moonraker.control",
+      "size": 323,
+      "sha256": "a0b7fe6bee3f1dc63d27e9e773d6756d998950677fc65388d3a1b62ed16bbbaf",
+      "packaged_version": "dde9bcc"
+    },
+    {
+      "path": "/usr/lib/opkg/info/swupdate.control",
+      "size": 496,
+      "sha256": "d948558e98f79a5b9029b782d675fafb6b175697125f88f0a7b34fa2a925424e",
+      "packaged_version": "2019.11-5"
+    },
+    {
+      "path": "/usr/share/klipper/COPYING",
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/box.cfg",
+      "size": 3385,
+      "sha256": "5641e0118feb132619120edfd8e121047f6792e8d4cfc93bb5d0236bd672d27b"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/factory_printer.cfg",
+      "size": 9065,
+      "sha256": "cc2f2d7f9e797b0b18bb0203da7bc55dc2c18228f245c93afa45d3440b0d7266"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/gcode_macro.cfg",
+      "size": 29755,
+      "sha256": "f747d2d75bda5c09a658e6594c577a3f2af1fc27339e488dbde8a6ea65ee021a"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/motor_control.cfg",
+      "size": 5146,
+      "sha256": "5cd8464f8ec73300c8144e0570e25a468582cb6d217ca8049392757afb4ec564"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/printer.cfg",
+      "size": 9068,
+      "sha256": "b4c4eb02de499c300f542cd51c02cce7edb1422b0d189fb0c7e24b6adb1a5849"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/printer_params.cfg",
+      "size": 772,
+      "sha256": "eb2f01d8d578239b186c0fdfe0bf16684cbc89aac8c00ac0989e27d0251be361"
+    },
+    {
+      "path": "/usr/share/klipper/config/F018_CR4NU200360C20/sensorless.cfg",
+      "size": 5390,
+      "sha256": "db11ea974dcd3f0b530af97df4f578b1bfcdd30bb29ab014761ad967cbfdc45c"
+    },
+    {
+      "path": "/usr/share/klipper/fw/F009/mcu0_110_G32-mcu0_019_000.bin",
+      "size": 30092,
+      "sha256": "e0ad28a0d66ca598379a3700b12e30384a9ddd759c156b17556a36cb0428641e"
+    },
+    {
+      "path": "/usr/share/klipper/fw/F009/noz0_110_G30-noz0_019_000.bin",
+      "size": 30088,
+      "sha256": "fb5c9a967541ff9723de4bbf286b17ba83707b84f2f6cb7e4ebe3cd0bdab5a46"
+    },
+    {
+      "path": "/usr/share/klipper/fw/F010/mcu0_110_G32-mcu0_019_000.bin",
+      "size": 30092,
+      "sha256": "e0ad28a0d66ca598379a3700b12e30384a9ddd759c156b17556a36cb0428641e"
+    },
+    {
+      "path": "/usr/share/klipper/fw/F010/noz0_110_G30-noz0_019_000.bin",
+      "size": 30088,
+      "sha256": "fb5c9a967541ff9723de4bbf286b17ba83707b84f2f6cb7e4ebe3cd0bdab5a46"
+    },
+    {
+      "path": "/usr/share/klipper/fw/F018/mcu0_110_G32-mcu0_020_000.bin",
+      "size": 31172,
+      "sha256": "c3fcdf4754d39f241caff2d26db9ecb7ee4410af8a9fa341e813fc40c69564cd",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/F018/motor/mot0_023_C30-mot2_002_071.bin",
+      "size": 110084,
+      "sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/F018/motor/mot2_023_C30-mot2_002_071.bin",
+      "size": 110084,
+      "sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/F018/motor/mot2_033_C30-mot2_002_071.bin",
+      "size": 110084,
+      "sha256": "41f72b435d40d030011df10e2a565ad29e1f45fb104464c8bec2b44d0988173b",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/F018/noz0_110_G30-noz0_019_000.bin",
+      "size": 30088,
+      "sha256": "fb5c9a967541ff9723de4bbf286b17ba83707b84f2f6cb7e4ebe3cd0bdab5a46",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/cfs/cfs0_050_G30-cfs0_000_113.bin",
+      "size": 151724,
+      "sha256": "386a1106391a332e6a97803c5ce00b87b6d3ddc4c3d61f6fe07fb19fd3125b76",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/cfs/cfs0_050_G32-cfs0_000_113.bin",
+      "size": 151724,
+      "sha256": "386a1106391a332e6a97803c5ce00b87b6d3ddc4c3d61f6fe07fb19fd3125b76",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/fw/cfs/version.json",
+      "size": 173,
+      "sha256": "c5bad049312de9ee61e00550ece88af5eb3d6383a1ec65ab482e373498e3b53b"
+    },
+    {
+      "path": "/usr/share/klipper/klippy/chelper/c_helper.so",
+      "size": 2173704,
+      "sha256": "1a1c3daf6227b1272fd00dc784ce68fbd763aa22127bd9a9b32022b1ad88aa45",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/box_wrapper.cpython-39.so",
+      "size": 1864908,
+      "sha256": "5706f7e1f130ab269a526363497b8a9995d299a5ef6f87c6f83d718d8652c310",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/filament_rack_wrapper.cpython-39.so",
+      "size": 180792,
+      "sha256": "a933059f7425eaee63edff31216702d8bd0450dc605aea99c4ba276352430080",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/motor_control_wrapper.cpython-39.so",
+      "size": 864856,
+      "sha256": "387d8c83a812ede4525db8e9b2777c111dc5b2b9a42e0811c1b729ba27aef08b",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/prtouch_v2_wrapper.cpython-39.so",
+      "size": 1069428,
+      "sha256": "4e7237ce1a50d2543b0a76a06ece55823c6a9a65f07db0f733d6acc635ca27de",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/prtouch_v3_wrapper.cpython-39.so",
+      "size": 1180456,
+      "sha256": "a0c2503d81c36981452671ff5132e3ff3db0c73f702d1561a88032def20264b9",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/extras/serial_485_wrapper.cpython-39.so",
+      "size": 143724,
+      "sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806",
+      "matches_git_artifact": true
+    },
+    {
+      "path": "/usr/share/klipper/klippy/klippy.py",
+      "size": 18850,
+      "sha256": "46d8d4e019055e161a2396a2932185bfd9102c58d832cbf9ec8da07706b2421c"
+    },
+    {
+      "path": "/usr/share/klipper/klippy/mcu.py",
+      "size": 52229,
+      "sha256": "3a0970a80900e451a177a384fbaf7483aa00d7d827e8fa7294140e657f24ef11"
+    }
+  ]
+}

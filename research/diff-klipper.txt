@@ -1,0 +1,867 @@
+## Base histórica
+9b60daf62dd7c02164c53f2baa72e3e6c8af441f 2022-12-21T21:23:23-05:00 tmc: Configurable microstep lookup table (#5920)
+
+## Publicación Hi
+1f002fe57154176cde828d6fc5d5813c0049eabd 2025-09-28T16:20:00+08:00 update for open source
+
+## Klipper moderno fijado
+e6c3e65fd583f2759f60dbec20a559e45d08fbd3 2026-11-27T21:12:55-05:00 stepcompress: Store 64bit step intervals in the history
+
+## Commits upstream desde la base
+1602
+
+## Resumen base histórica a publicación Hi
+423 files changed, 1440362 insertions(+), 735 deletions(-)
+
+## Cambios de la publicación a main
+M	README.md
+
+## Archivos cambiados entre la base y el tag
+M	Makefile
+A	config/F018_CR4NU200360C20/box.cfg
+A	config/F018_CR4NU200360C20/factory_printer.cfg
+A	config/F018_CR4NU200360C20/gcode_macro.cfg
+A	config/F018_CR4NU200360C20/motor_control.cfg
+A	config/F018_CR4NU200360C20/printer.cfg
+A	config/F018_CR4NU200360C20/printer_params.cfg
+A	config/F018_CR4NU200360C20/sensorless.cfg
+A	fw/F018/mcu0_110_G32-mcu0_020_000.bin
+A	fw/F018/motor/mot0_023_C30-mot2_002_071.bin
+A	fw/F018/motor/mot2_023_C30-mot2_002_071.bin
+A	fw/F018/motor/mot2_033_C30-mot2_002_071.bin
+A	fw/F018/noz0_110_G30-noz0_019_000.bin
+A	fw/cfs/cfs0_050_G30-cfs0_000_113.bin
+A	fw/cfs/cfs0_050_G32-cfs0_000_113.bin
+A	fw/cfs/version.json
+A	gcodes/F018/High speed testing_PLA_24m.gcode
+A	gcodes/F018/Nozzle cover_PLA_3h28m.gcode
+A	gcodes/F018/Waste box_PLA_3h7m.gcode
+A	gcodes/F018/block_PLA_17m.gcode
+A	gcodes/F018/wheel logo_PLA_32m.gcode
+A	klippy/chelper/Makefile
+M	klippy/chelper/__init__.py
+A	klippy/chelper/box_serial.c
+A	klippy/chelper/c_helper.so
+A	klippy/chelper/filament_change.h
+A	klippy/chelper/filament_change.o
+A	klippy/chelper/make_T113arm.sh
+A	klippy/chelper/make_mips.sh
+A	klippy/chelper/make_rasp.sh
+A	klippy/chelper/make_x86.sh
+A	klippy/chelper/msgblock_485.h
+A	klippy/chelper/msgblock_485.o
+A	klippy/chelper/serial_485_queue.h
+A	klippy/chelper/serial_485_queue.o
+M	klippy/chelper/serialqueue.c
+A	klippy/chelper/shaper_calibrate_c/Makefile
+A	klippy/chelper/shaper_calibrate_c/auto_mips.sh
+A	klippy/chelper/shaper_calibrate_c/auto_rasp.sh
+A	klippy/chelper/shaper_calibrate_c/auto_x86_64.sh
+A	klippy/chelper/shaper_calibrate_c/fftw3.h
+A	klippy/chelper/shaper_calibrate_c/libfftw3.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_arm.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_arm_shared.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_rasp.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_rasp_shared.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_shared.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_x86_64.a
+A	klippy/chelper/shaper_calibrate_c/libfftw3_x86_64_shared.a
+A	klippy/chelper/shaper_calibrate_c/mem.c
+A	klippy/chelper/shaper_calibrate_c/mem.h
+A	klippy/chelper/shaper_calibrate_c/readme.md
+A	klippy/chelper/shaper_calibrate_c/resonance_tester.c
+A	klippy/chelper/shaper_calibrate_c/shaper_calibrate.c
+A	klippy/chelper/shaper_calibrate_c/shaper_calibrate.h
+A	klippy/chelper/shaper_calibrate_c/shaper_defs.c
+A	klippy/chelper/shaper_calibrate_c/shaper_defs.h
+M	klippy/chelper/stepcompress.c
+M	klippy/clocksync.py
+M	klippy/configfile.py
+M	klippy/extras/adc_scaled.py
+M	klippy/extras/adc_temperature.py
+M	klippy/extras/adxl345.py
+A	klippy/extras/auto_addr.py
+A	klippy/extras/auto_addr_wrapper.py
+A	klippy/extras/base_info.py
+M	klippy/extras/bed_mesh.py
+A	klippy/extras/belt_mdl.py
+A	klippy/extras/bl24c16f.py
+A	klippy/extras/box.py
+A	klippy/extras/box_wrapper.cpython-39.so
+M	klippy/extras/bus.py
+M	klippy/extras/controller_fan.py
+A	klippy/extras/custom_macro.py
+A	klippy/extras/dirzctl.py
+M	klippy/extras/endstop_phase.py
+M	klippy/extras/exclude_object.py
+A	klippy/extras/external_material.py
+A	klippy/extras/external_material_wrapper.py
+A	klippy/extras/fan_feedback.py
+A	klippy/extras/filament_rack.py
+A	klippy/extras/filament_rack_wrapper.cpython-39.so
+M	klippy/extras/filament_switch_sensor.py
+A	klippy/extras/filter.py
+M	klippy/extras/force_move.py
+A	klippy/extras/gap_auto_comp.py
+M	klippy/extras/gcode_macro.py
+M	klippy/extras/gcode_move.py
+M	klippy/extras/heater_bed.py
+M	klippy/extras/heater_fan.py
+M	klippy/extras/heaters.py
+M	klippy/extras/homing.py
+M	klippy/extras/homing_heaters.py
+M	klippy/extras/homing_override.py
+A	klippy/extras/hx711s.py
+M	klippy/extras/input_shaper.py
+A	klippy/extras/io_remap.py
+A	klippy/extras/lis2dw.py
+M	klippy/extras/manual_stepper.py
+A	klippy/extras/metadata.py
+A	klippy/extras/motor_control.py
+A	klippy/extras/motor_control_wrapper.cpython-39.so
+M	klippy/extras/multi_pin.py
+A	klippy/extras/nozzle_clear.py
+M	klippy/extras/output_pin.py
+M	klippy/extras/pause_resume.py
+A	klippy/extras/photograph.py
+M	klippy/extras/pid_calibrate.py
+M	klippy/extras/print_stats.py
+M	klippy/extras/probe.py
+A	klippy/extras/prtouch.py
+A	klippy/extras/prtouch_v2.py
+A	klippy/extras/prtouch_v2_wrapper.cpython-39.so
+A	klippy/extras/prtouch_v3.py
+A	klippy/extras/prtouch_v3_wrapper.cpython-39.so
+M	klippy/extras/quad_gantry_level.py
+M	klippy/extras/replicape.py
+M	klippy/extras/resonance_tester.py
+M	klippy/extras/respond.py
+M	klippy/extras/save_variables.py
+M	klippy/extras/sdcard_loop.py
+A	klippy/extras/serial_485.py
+A	klippy/extras/serial_485_wrapper.cpython-39.so
+M	klippy/extras/shaper_calibrate.py
+M	klippy/extras/skew_correction.py
+A	klippy/extras/soft_homing.py
+M	klippy/extras/statistics.py
+M	klippy/extras/temperature_fan.py
+M	klippy/extras/temperature_mcu.py
+M	klippy/extras/temperature_sensors.cfg
+A	klippy/extras/test_tmc.py
+A	klippy/extras/timer_read.py
+M	klippy/extras/tmc.py
+A	klippy/extras/tmc_line_check.py
+M	klippy/extras/tmc_uart.py
+A	klippy/extras/tool.py
+M	klippy/extras/verify_heater.py
+M	klippy/extras/virtual_sdcard.py
+A	klippy/extras/z_align.py
+M	klippy/extras/z_tilt.py
+M	klippy/gcode.py
+M	klippy/kinematics/cartesian.py
+M	klippy/kinematics/corexy.py
+M	klippy/kinematics/corexz.py
+M	klippy/kinematics/extruder.py
+M	klippy/kinematics/hybrid_corexy.py
+M	klippy/kinematics/hybrid_corexz.py
+M	klippy/kinematics/polar.py
+M	klippy/klippy.py
+M	klippy/mcu.py
+M	klippy/msgproto.py
+M	klippy/queuelogger.py
+M	klippy/reactor.py
+M	klippy/serialhdl.py
+M	klippy/stepper.py
+M	klippy/toolhead.py
+M	klippy/util.py
+M	klippy/webhooks.py
+A	lib/at32/at32f403a_407_board.c
+A	lib/at32/at32f403a_407_crm.c
+A	lib/at32/at32f403a_407_gpio.c
+A	lib/at32/at32f403a_407_misc.c
+A	lib/at32/at32f403a_407_usart.c
+A	lib/at32/include/at32f403a_407.h
+A	lib/at32/include/at32f403a_407_acc.h
+A	lib/at32/include/at32f403a_407_adc.h
+A	lib/at32/include/at32f403a_407_board.h
+A	lib/at32/include/at32f403a_407_bpr.h
+A	lib/at32/include/at32f403a_407_can.h
+A	lib/at32/include/at32f403a_407_conf.h
+A	lib/at32/include/at32f403a_407_crc.h
+A	lib/at32/include/at32f403a_407_crm.h
+A	lib/at32/include/at32f403a_407_dac.h
+A	lib/at32/include/at32f403a_407_debug.h
+A	lib/at32/include/at32f403a_407_def.h
+A	lib/at32/include/at32f403a_407_dma.h
+A	lib/at32/include/at32f403a_407_emac.h
+A	lib/at32/include/at32f403a_407_exint.h
+A	lib/at32/include/at32f403a_407_flash.h
+A	lib/at32/include/at32f403a_407_gpio.h
+A	lib/at32/include/at32f403a_407_i2c.h
+A	lib/at32/include/at32f403a_407_misc.h
+A	lib/at32/include/at32f403a_407_pwc.h
+A	lib/at32/include/at32f403a_407_rtc.h
+A	lib/at32/include/at32f403a_407_sdio.h
+A	lib/at32/include/at32f403a_407_spi.h
+A	lib/at32/include/at32f403a_407_tmr.h
+A	lib/at32/include/at32f403a_407_usart.h
+A	lib/at32/include/at32f403a_407_usb.h
+A	lib/at32/include/at32f403a_407_wdt.h
+A	lib/at32/include/at32f403a_407_wwdt.h
+A	lib/at32/include/at32f403a_407_xmc.h
+A	lib/at32/include/system_at32f403a_407.h
+A	lib/at32/link/AT32F403AxC_FLASH.ld
+A	lib/at32/link/AT32F403AxE_FLASH.ld
+A	lib/at32/link/AT32F403AxG_FLASH.ld
+A	lib/at32/link/AT32F407xC_FLASH.ld
+A	lib/at32/link/AT32F407xE_FLASH.ld
+A	lib/at32/link/AT32F407xG_FLASH.ld
+A	lib/at32/system_at32f403a_407.c
+A	lib/at32f415/at32f415.h
+A	lib/at32f415/at32f415_adc.h
+A	lib/at32f415/at32f415_can.h
+A	lib/at32f415/at32f415_clock.h
+A	lib/at32f415/at32f415_cmp.h
+A	lib/at32f415/at32f415_conf.h
+A	lib/at32f415/at32f415_crc.h
+A	lib/at32f415/at32f415_crm.c
+A	lib/at32f415/at32f415_crm.h
+A	lib/at32f415/at32f415_debug.h
+A	lib/at32f415/at32f415_def.h
+A	lib/at32f415/at32f415_dma.h
+A	lib/at32f415/at32f415_ertc.h
+A	lib/at32f415/at32f415_exint.h
+A	lib/at32f415/at32f415_flash.h
+A	lib/at32f415/at32f415_gpio.h
+A	lib/at32f415/at32f415_i2c.h
+A	lib/at32f415/at32f415_misc.h
+A	lib/at32f415/at32f415_pwc.h
+A	lib/at32f415/at32f415_sdio.h
+A	lib/at32f415/at32f415_spi.h
+A	lib/at32f415/at32f415_tmr.h
+A	lib/at32f415/at32f415_usart.h
+A	lib/at32f415/at32f415_usb.h
+A	lib/at32f415/at32f415_wdt.h
+A	lib/at32f415/at32f415_wwdt.h
+A	lib/at32f415/system_at32f415.c
+A	lib/at32f415/system_at32f415.h
+A	lib/at32f421/at32f421.h
+A	lib/at32f421/at32f421_adc.h
+A	lib/at32f421/at32f421_cmp.h
+A	lib/at32f421/at32f421_conf.h
+A	lib/at32f421/at32f421_crc.h
+A	lib/at32f421/at32f421_crm.c
+A	lib/at32f421/at32f421_crm.h
+A	lib/at32f421/at32f421_debug.h
+A	lib/at32f421/at32f421_def.h
+A	lib/at32f421/at32f421_dma.h
+A	lib/at32f421/at32f421_ertc.h
+A	lib/at32f421/at32f421_exint.h
+A	lib/at32f421/at32f421_flash.h
+A	lib/at32f421/at32f421_gpio.h
+A	lib/at32f421/at32f421_i2c.h
+A	lib/at32f421/at32f421_misc.h
+A	lib/at32f421/at32f421_pwc.h
+A	lib/at32f421/at32f421_scfg.h
+A	lib/at32f421/at32f421_spi.h
+A	lib/at32f421/at32f421_tmr.h
+A	lib/at32f421/at32f421_usart.h
+A	lib/at32f421/at32f421_wdt.h
+A	lib/at32f421/at32f421_wwdt.h
+A	lib/at32f421/system_at32f421.c
+A	lib/at32f421/system_at32f421.h
+A	lib/at32f425/at32f425.h
+A	lib/at32f425/at32f425_acc.h
+A	lib/at32f425/at32f425_adc.h
+A	lib/at32f425/at32f425_can.h
+A	lib/at32f425/at32f425_conf.h
+A	lib/at32f425/at32f425_crc.h
+A	lib/at32f425/at32f425_crm.c
+A	lib/at32f425/at32f425_crm.h
+A	lib/at32f425/at32f425_debug.h
+A	lib/at32f425/at32f425_def.h
+A	lib/at32f425/at32f425_dma.h
+A	lib/at32f425/at32f425_ertc.h
+A	lib/at32f425/at32f425_exint.h
+A	lib/at32f425/at32f425_flash.h
+A	lib/at32f425/at32f425_gpio.h
+A	lib/at32f425/at32f425_i2c.h
+A	lib/at32f425/at32f425_misc.h
+A	lib/at32f425/at32f425_pwc.h
+A	lib/at32f425/at32f425_scfg.h
+A	lib/at32f425/at32f425_spi.h
+A	lib/at32f425/at32f425_tmr.h
+A	lib/at32f425/at32f425_usart.h
+A	lib/at32f425/at32f425_usb.h
+A	lib/at32f425/at32f425_wdt.h
+A	lib/at32f425/at32f425_wwdt.h
+A	lib/at32f425/system_at32f425.c
+A	lib/at32f425/system_at32f425.h
+A	lib/cmsis-core/core_cm23.h
+A	lib/cmsis-core/core_cm33.h
+A	lib/cmsis-core/core_cm35p.h
+A	lib/cmsis-core/core_cm55.h
+A	lib/cmsis-core/core_cm85.h
+A	lib/gd32e23x/gd32e23x.h
+A	lib/gd32e23x/gd32e23x_adc.h
+A	lib/gd32e23x/gd32e23x_cmp.h
+A	lib/gd32e23x/gd32e23x_crc.h
+A	lib/gd32e23x/gd32e23x_dbg.h
+A	lib/gd32e23x/gd32e23x_dma.h
+A	lib/gd32e23x/gd32e23x_exti.h
+A	lib/gd32e23x/gd32e23x_fmc.h
+A	lib/gd32e23x/gd32e23x_fwdgt.h
+A	lib/gd32e23x/gd32e23x_gpio.h
+A	lib/gd32e23x/gd32e23x_i2c.h
+A	lib/gd32e23x/gd32e23x_libopt.h
+A	lib/gd32e23x/gd32e23x_misc.h
+A	lib/gd32e23x/gd32e23x_pmu.h
+A	lib/gd32e23x/gd32e23x_rcu.h
+A	lib/gd32e23x/gd32e23x_rtc.h
+A	lib/gd32e23x/gd32e23x_spi.h
+A	lib/gd32e23x/gd32e23x_syscfg.h
+A	lib/gd32e23x/gd32e23x_timer.h
+A	lib/gd32e23x/gd32e23x_usart.h
+A	lib/gd32e23x/gd32e23x_wwdgt.h
+A	lib/gd32e23x/system_gd32e23x.h
+A	lib/gd32f30x/gd32f30x.h
+A	lib/gd32f30x/gd32f30x_adc.h
+A	lib/gd32f30x/gd32f30x_bkp.h
+A	lib/gd32f30x/gd32f30x_can.h
+A	lib/gd32f30x/gd32f30x_crc.h
+A	lib/gd32f30x/gd32f30x_ctc.h
+A	lib/gd32f30x/gd32f30x_dac.h
+A	lib/gd32f30x/gd32f30x_dbg.h
+A	lib/gd32f30x/gd32f30x_dma.h
+A	lib/gd32f30x/gd32f30x_enet.h
+A	lib/gd32f30x/gd32f30x_exmc.h
+A	lib/gd32f30x/gd32f30x_exti.h
+A	lib/gd32f30x/gd32f30x_fmc.h
+A	lib/gd32f30x/gd32f30x_fwdgt.h
+A	lib/gd32f30x/gd32f30x_gpio.h
+A	lib/gd32f30x/gd32f30x_i2c.h
+A	lib/gd32f30x/gd32f30x_libopt.h
+A	lib/gd32f30x/gd32f30x_misc.h
+A	lib/gd32f30x/gd32f30x_pmu.h
+A	lib/gd32f30x/gd32f30x_rcu.h
+A	lib/gd32f30x/gd32f30x_rtc.h
+A	lib/gd32f30x/gd32f30x_sdio.h
+A	lib/gd32f30x/gd32f30x_spi.h
+A	lib/gd32f30x/gd32f30x_timer.h
+A	lib/gd32f30x/gd32f30x_usart.h
+A	lib/gd32f30x/gd32f30x_wwdgt.h
+A	lib/gd32f30x/system_gd32f30x.c
+A	lib/gd32f30x/system_gd32f30x.h
+M	lib/stm32h7/include/stm32h7xx.h
+M	src/Kconfig
+M	src/Makefile
+A	src/at32/Kconfig
+A	src/at32/Makefile
+A	src/at32/adc.c
+A	src/at32/at32_spi.c
+A	src/at32/at32f403a_407.c
+A	src/at32/at32f403a_407_clock.c
+A	src/at32/at32f403a_407_clock.h
+A	src/at32/at32f415.c
+A	src/at32/at32f415_clock.c
+A	src/at32/at32f421.c
+A	src/at32/at32f421_gpio.c
+A	src/at32/at32f421_pwm.c
+A	src/at32/at32f425.c
+A	src/at32/at32f425_gpio.c
+A	src/at32/at32f425_pwm.c
+A	src/at32/chipid.c
+A	src/at32/gpio.c
+A	src/at32/gpio.h
+A	src/at32/hard_pwm.c
+A	src/at32/i2c.c
+A	src/at32/internal.h
+A	src/at32/serial.c
+A	src/at32/spi.c
+A	src/at32/system_at32f415.c
+A	src/at32/usbserial.c
+M	src/basecmd.c
+M	src/command.c
+A	src/configs/F018_bed0_110_G21_defconfig
+A	src/configs/F018_mcu0_110_G32_defconfig
+A	src/configs/F018_noz0_110_G30_defconfig
+A	src/configs/Kconfig
+A	src/dirzctl.c
+A	src/fan_check.c
+A	src/gd32/Kconfig
+A	src/gd32/Makefile
+A	src/gd32/adc.c
+A	src/gd32/gd32e23x.c
+A	src/gd32/gd32e23x_gpio.c
+A	src/gd32/gd32e23x_timer.c
+A	src/gd32/gd32f30x.c
+A	src/gd32/gd32f30x_gpio.c
+A	src/gd32/gpio.h
+A	src/gd32/i2c.c
+A	src/gd32/internal.h
+A	src/gd32/serial.c
+A	src/gd32/spi.c
+A	src/gd32/usbserial.c
+M	src/generic/armcm_boot.c
+M	src/generic/armcm_link.lds.S
+M	src/generic/armcm_reset.c
+M	src/generic/usb_cdc.c
+M	src/gpiocmds.c
+A	src/hx711s.c
+M	src/linux/i2c.c
+M	src/linux/internal.h
+M	src/linux/timer.c
+A	src/prtouch_v2.o
+A	src/prtouch_v2_compile.c
+A	src/prtouch_v3.o
+A	src/prtouch_v3_compile.c
+A	src/remap_io.o
+A	src/remap_io_cm23.o
+A	src/remap_io_compile.c
+M	src/sched.c
+M	src/sensor_adxl345.c
+A	src/sensor_bulk.c
+A	src/sensor_bulk.h
+A	src/sensor_lis2dw.c
+M	src/stepper.c
+M	src/stm32/Kconfig
+M	src/stm32/Makefile
+M	src/stm32/adc.c
+M	src/stm32/hard_pwm.c
+M	src/stm32/stm32f0_i2c.c
+M	src/stm32/stm32f0_serial.c
+M	src/stm32/stm32g0.c
+M	src/stm32/stm32h7.c
+M	src/stm32/stm32h7_adc.c
+A	src/z_align.o
+A	src/z_align_cm23.o
+A	src/z_align_compile.c
+A	src/z_upsafe.o
+A	src/z_upsafe_cm23.o
+A	src/z_upsafe_compile.c
+A	tool/host_crc16.c
+
+## Balance por archivo
+60	3	Makefile
+127	0	config/F018_CR4NU200360C20/box.cfg
+417	0	config/F018_CR4NU200360C20/factory_printer.cfg
+977	0	config/F018_CR4NU200360C20/gcode_macro.cfg
+185	0	config/F018_CR4NU200360C20/motor_control.cfg
+410	0	config/F018_CR4NU200360C20/printer.cfg
+33	0	config/F018_CR4NU200360C20/printer_params.cfg
+204	0	config/F018_CR4NU200360C20/sensorless.cfg
+-	-	fw/F018/mcu0_110_G32-mcu0_020_000.bin
+-	-	fw/F018/motor/mot0_023_C30-mot2_002_071.bin
+-	-	fw/F018/motor/mot2_023_C30-mot2_002_071.bin
+-	-	fw/F018/motor/mot2_033_C30-mot2_002_071.bin
+-	-	fw/F018/noz0_110_G30-noz0_019_000.bin
+-	-	fw/cfs/cfs0_050_G30-cfs0_000_113.bin
+-	-	fw/cfs/cfs0_050_G32-cfs0_000_113.bin
+13	0	fw/cfs/version.json
+94099	0	gcodes/F018/High speed testing_PLA_24m.gcode
+944936	0	gcodes/F018/Nozzle cover_PLA_3h28m.gcode
+180534	0	gcodes/F018/Waste box_PLA_3h7m.gcode
+22485	0	gcodes/F018/block_PLA_17m.gcode
+83481	0	gcodes/F018/wheel logo_PLA_32m.gcode
+36	0	klippy/chelper/Makefile
+74	3	klippy/chelper/__init__.py
+255	0	klippy/chelper/box_serial.c
+-	-	klippy/chelper/c_helper.so
+14	0	klippy/chelper/filament_change.h
+-	-	klippy/chelper/filament_change.o
+8	0	klippy/chelper/make_T113arm.sh
+7	0	klippy/chelper/make_mips.sh
+5	0	klippy/chelper/make_rasp.sh
+2	0	klippy/chelper/make_x86.sh
+22	0	klippy/chelper/msgblock_485.h
+-	-	klippy/chelper/msgblock_485.o
+51	0	klippy/chelper/serial_485_queue.h
+-	-	klippy/chelper/serial_485_queue.o
+1	0	klippy/chelper/serialqueue.c
+32	0	klippy/chelper/shaper_calibrate_c/Makefile
+5	0	klippy/chelper/shaper_calibrate_c/auto_mips.sh
+4	0	klippy/chelper/shaper_calibrate_c/auto_rasp.sh
+2	0	klippy/chelper/shaper_calibrate_c/auto_x86_64.sh
+522	0	klippy/chelper/shaper_calibrate_c/fftw3.h
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_arm.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_arm_shared.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_rasp.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_rasp_shared.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_shared.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_x86_64.a
+-	-	klippy/chelper/shaper_calibrate_c/libfftw3_x86_64_shared.a
+37	0	klippy/chelper/shaper_calibrate_c/mem.c
+9	0	klippy/chelper/shaper_calibrate_c/mem.h
+6	0	klippy/chelper/shaper_calibrate_c/readme.md
+368	0	klippy/chelper/shaper_calibrate_c/resonance_tester.c
+988	0	klippy/chelper/shaper_calibrate_c/shaper_calibrate.c
+82	0	klippy/chelper/shaper_calibrate_c/shaper_calibrate.h
+144	0	klippy/chelper/shaper_calibrate_c/shaper_defs.c
+47	0	klippy/chelper/shaper_calibrate_c/shaper_defs.h
+14	0	klippy/chelper/stepcompress.c
+4	1	klippy/clocksync.py
+143	16	klippy/configfile.py
+2	2	klippy/extras/adc_scaled.py
+33	7	klippy/extras/adc_temperature.py
+113	15	klippy/extras/adxl345.py
+4	0	klippy/extras/auto_addr.py
+696	0	klippy/extras/auto_addr_wrapper.py
+34	0	klippy/extras/base_info.py
+88	27	klippy/extras/bed_mesh.py
+572	0	klippy/extras/belt_mdl.py
+301	0	klippy/extras/bl24c16f.py
+4	0	klippy/extras/box.py
+-	-	klippy/extras/box_wrapper.cpython-39.so
+4	4	klippy/extras/bus.py
+2	3	klippy/extras/controller_fan.py
+169	0	klippy/extras/custom_macro.py
+111	0	klippy/extras/dirzctl.py
+12	6	klippy/extras/endstop_phase.py
+9	0	klippy/extras/exclude_object.py
+4	0	klippy/extras/external_material.py
+63	0	klippy/extras/external_material_wrapper.py
+124	0	klippy/extras/fan_feedback.py
+4	0	klippy/extras/filament_rack.py
+-	-	klippy/extras/filament_rack_wrapper.cpython-39.so
+65	26	klippy/extras/filament_switch_sensor.py
+125	0	klippy/extras/filter.py
+8	2	klippy/extras/force_move.py
+170	0	klippy/extras/gap_auto_comp.py
+42	12	klippy/extras/gcode_macro.py
+385	7	klippy/extras/gcode_move.py
+139	0	klippy/extras/heater_bed.py
+28	4	klippy/extras/heater_fan.py
+129	12	klippy/extras/heaters.py
+285	13	klippy/extras/homing.py
+4	4	klippy/extras/homing_heaters.py
+5	0	klippy/extras/homing_override.py
+207	0	klippy/extras/hx711s.py
+12	4	klippy/extras/input_shaper.py
+48	0	klippy/extras/io_remap.py
+265	0	klippy/extras/lis2dw.py
+1	1	klippy/extras/manual_stepper.py
+1286	0	klippy/extras/metadata.py
+4	0	klippy/extras/motor_control.py
+-	-	klippy/extras/motor_control_wrapper.cpython-39.so
+1	1	klippy/extras/multi_pin.py
+178	0	klippy/extras/nozzle_clear.py
+42	1	klippy/extras/output_pin.py
+127	3	klippy/extras/pause_resume.py
+14	0	klippy/extras/photograph.py
+1	1	klippy/extras/pid_calibrate.py
+42	6	klippy/extras/print_stats.py
+74	18	klippy/extras/probe.py
+819	0	klippy/extras/prtouch.py
+26	0	klippy/extras/prtouch_v2.py
+-	-	klippy/extras/prtouch_v2_wrapper.cpython-39.so
+18	0	klippy/extras/prtouch_v3.py
+-	-	klippy/extras/prtouch_v3_wrapper.cpython-39.so
+4	6	klippy/extras/quad_gantry_level.py
+6	6	klippy/extras/replicape.py
+281	43	klippy/extras/resonance_tester.py
+2	2	klippy/extras/respond.py
+3	3	klippy/extras/save_variables.py
+3	3	klippy/extras/sdcard_loop.py
+3	0	klippy/extras/serial_485.py
+-	-	klippy/extras/serial_485_wrapper.cpython-39.so
+123	7	klippy/extras/shaper_calibrate.py
+2	2	klippy/extras/skew_correction.py
+124	0	klippy/extras/soft_homing.py
+1	1	klippy/extras/statistics.py
+2	2	klippy/extras/temperature_fan.py
+8	0	klippy/extras/temperature_mcu.py
+6	6	klippy/extras/temperature_sensors.cfg
+100	0	klippy/extras/test_tmc.py
+128	0	klippy/extras/timer_read.py
+3	2	klippy/extras/tmc.py
+107	0	klippy/extras/tmc_line_check.py
+12	1	klippy/extras/tmc_uart.py
+53	0	klippy/extras/tool.py
+16	1	klippy/extras/verify_heater.py
+1151	5	klippy/extras/virtual_sdcard.py
+308	0	klippy/extras/z_align.py
+249	179	klippy/extras/z_tilt.py
+136	30	klippy/gcode.py
+5	0	klippy/kinematics/cartesian.py
+29	0	klippy/kinematics/corexy.py
+3	0	klippy/kinematics/corexz.py
+95	9	klippy/kinematics/extruder.py
+3	0	klippy/kinematics/hybrid_corexy.py
+3	0	klippy/kinematics/hybrid_corexz.py
+3	0	klippy/kinematics/polar.py
+73	15	klippy/klippy.py
+89	39	klippy/mcu.py
+11	4	klippy/msgproto.py
+4	0	klippy/queuelogger.py
+6	0	klippy/reactor.py
+21	2	klippy/serialhdl.py
+20	11	klippy/stepper.py
+221	19	klippy/toolhead.py
+2	0	klippy/util.py
+39	16	klippy/webhooks.py
+373	0	lib/at32/at32f403a_407_board.c
+861	0	lib/at32/at32f403a_407_crm.c
+665	0	lib/at32/at32f403a_407_gpio.c
+173	0	lib/at32/at32f403a_407_misc.c
+637	0	lib/at32/at32f403a_407_usart.c
+576	0	lib/at32/include/at32f403a_407.h
+202	0	lib/at32/include/at32f403a_407_acc.h
+642	0	lib/at32/include/at32f403a_407_adc.h
+152	0	lib/at32/include/at32f403a_407_board.h
+789	0	lib/at32/include/at32f403a_407_bpr.h
+986	0	lib/at32/include/at32f403a_407_can.h
+163	0	lib/at32/include/at32f403a_407_conf.h
+172	0	lib/at32/include/at32f403a_407_crc.h
+1142	0	lib/at32/include/at32f403a_407_crm.h
+374	0	lib/at32/include/at32f403a_407_dac.h
+171	0	lib/at32/include/at32f403a_407_debug.h
+71	0	lib/at32/include/at32f403a_407_def.h
+550	0	lib/at32/include/at32f403a_407_dma.h
+1710	0	lib/at32/include/at32f403a_407_emac.h
+231	0	lib/at32/include/at32f403a_407_exint.h
+728	0	lib/at32/include/at32f403a_407_flash.h
+941	0	lib/at32/include/at32f403a_407_gpio.h
+402	0	lib/at32/include/at32f403a_407_i2c.h
+124	0	lib/at32/include/at32f403a_407_misc.h
+191	0	lib/at32/include/at32f403a_407_pwc.h
+261	0	lib/at32/include/at32f403a_407_rtc.h
+624	0	lib/at32/include/at32f403a_407_sdio.h
+499	0	lib/at32/include/at32f403a_407_spi.h
+941	0	lib/at32/include/at32f403a_407_tmr.h
+378	0	lib/at32/include/at32f403a_407_usart.h
+712	0	lib/at32/include/at32f403a_407_usb.h
+183	0	lib/at32/include/at32f403a_407_wdt.h
+158	0	lib/at32/include/at32f403a_407_wwdt.h
+568	0	lib/at32/include/at32f403a_407_xmc.h
+87	0	lib/at32/include/system_at32f403a_407.h
+154	0	lib/at32/link/AT32F403AxC_FLASH.ld
+154	0	lib/at32/link/AT32F403AxE_FLASH.ld
+154	0	lib/at32/link/AT32F403AxG_FLASH.ld
+154	0	lib/at32/link/AT32F407xC_FLASH.ld
+154	0	lib/at32/link/AT32F407xE_FLASH.ld
+154	0	lib/at32/link/AT32F407xG_FLASH.ld
+193	0	lib/at32/system_at32f403a_407.c
+371	0	lib/at32f415/at32f415.h
+612	0	lib/at32f415/at32f415_adc.h
+985	0	lib/at32f415/at32f415_can.h
+46	0	lib/at32f415/at32f415_clock.h
+233	0	lib/at32f415/at32f415_cmp.h
+162	0	lib/at32f415/at32f415_conf.h
+172	0	lib/at32f415/at32f415_crc.h
+947	0	lib/at32f415/at32f415_crm.c
+916	0	lib/at32f415/at32f415_crm.h
+161	0	lib/at32f415/at32f415_debug.h
+69	0	lib/at32f415/at32f415_def.h
+522	0	lib/at32f415/at32f415_dma.h
+1195	0	lib/at32f415/at32f415_ertc.h
+234	0	lib/at32f415/at32f415_exint.h
+564	0	lib/at32f415/at32f415_flash.h
+815	0	lib/at32f415/at32f415_gpio.h
+401	0	lib/at32f415/at32f415_i2c.h
+125	0	lib/at32f415/at32f415_misc.h
+191	0	lib/at32f415/at32f415_pwc.h
+623	0	lib/at32f415/at32f415_sdio.h
+495	0	lib/at32f415/at32f415_spi.h
+941	0	lib/at32f415/at32f415_tmr.h
+375	0	lib/at32f415/at32f415_usart.h
+1434	0	lib/at32f415/at32f415_usb.h
+183	0	lib/at32f415/at32f415_wdt.h
+158	0	lib/at32f415/at32f415_wwdt.h
+217	0	lib/at32f415/system_at32f415.c
+86	0	lib/at32f415/system_at32f415.h
+352	0	lib/at32f421/at32f421.h
+587	0	lib/at32f421/at32f421_adc.h
+279	0	lib/at32f421/at32f421_cmp.h
+138	0	lib/at32f421/at32f421_conf.h
+172	0	lib/at32f421/at32f421_crc.h
+879	0	lib/at32f421/at32f421_crm.c
+838	0	lib/at32f421/at32f421_crm.h
+158	0	lib/at32f421/at32f421_debug.h
+71	0	lib/at32f421/at32f421_def.h
+391	0	lib/at32f421/at32f421_dma.h
+910	0	lib/at32f421/at32f421_ertc.h
+231	0	lib/at32f421/at32f421_exint.h
+572	0	lib/at32f421/at32f421_flash.h
+665	0	lib/at32f421/at32f421_gpio.h
+401	0	lib/at32f421/at32f421_i2c.h
+125	0	lib/at32f421/at32f421_misc.h
+218	0	lib/at32f421/at32f421_pwc.h
+308	0	lib/at32f421/at32f421_scfg.h
+497	0	lib/at32f421/at32f421_spi.h
+957	0	lib/at32f421/at32f421_tmr.h
+374	0	lib/at32f421/at32f421_usart.h
+183	0	lib/at32f421/at32f421_wdt.h
+158	0	lib/at32f421/at32f421_wwdt.h
+234	0	lib/at32f421/system_at32f421.c
+87	0	lib/at32f421/system_at32f421.h
+347	0	lib/at32f425/at32f425.h
+202	0	lib/at32f425/at32f425_acc.h
+659	0	lib/at32f425/at32f425_adc.h
+985	0	lib/at32f425/at32f425_can.h
+144	0	lib/at32f425/at32f425_conf.h
+172	0	lib/at32f425/at32f425_crc.h
+927	0	lib/at32f425/at32f425_crm.c
+913	0	lib/at32f425/at32f425_crm.h
+164	0	lib/at32f425/at32f425_debug.h
+71	0	lib/at32f425/at32f425_def.h
+482	0	lib/at32f425/at32f425_dma.h
+948	0	lib/at32f425/at32f425_ertc.h
+233	0	lib/at32f425/at32f425_exint.h
+579	0	lib/at32f425/at32f425_flash.h
+555	0	lib/at32f425/at32f425_gpio.h
+478	0	lib/at32f425/at32f425_i2c.h
+125	0	lib/at32f425/at32f425_misc.h
+220	0	lib/at32f425/at32f425_pwc.h
+296	0	lib/at32f425/at32f425_scfg.h
+502	0	lib/at32f425/at32f425_spi.h
+961	0	lib/at32f425/at32f425_tmr.h
+409	0	lib/at32f425/at32f425_usart.h
+1422	0	lib/at32f425/at32f425_usb.h
+197	0	lib/at32f425/at32f425_wdt.h
+158	0	lib/at32f425/at32f425_wwdt.h
+217	0	lib/at32f425/system_at32f425.c
+87	0	lib/at32f425/system_at32f425.h
+2297	0	lib/cmsis-core/core_cm23.h
+3277	0	lib/cmsis-core/core_cm33.h
+3277	0	lib/cmsis-core/core_cm35p.h
+4817	0	lib/cmsis-core/core_cm55.h
+4672	0	lib/cmsis-core/core_cm85.h
+216	0	lib/gd32e23x/gd32e23x.h
+350	0	lib/gd32e23x/gd32e23x_adc.h
+162	0	lib/gd32e23x/gd32e23x_cmp.h
+124	0	lib/gd32e23x/gd32e23x_crc.h
+122	0	lib/gd32e23x/gd32e23x_dbg.h
+263	0	lib/gd32e23x/gd32e23x_dma.h
+282	0	lib/gd32e23x/gd32e23x_exti.h
+271	0	lib/gd32e23x/gd32e23x_fmc.h
+125	0	lib/gd32e23x/gd32e23x_fwdgt.h
+388	0	lib/gd32e23x/gd32e23x_gpio.h
+382	0	lib/gd32e23x/gd32e23x_i2c.h
+59	0	lib/gd32e23x/gd32e23x_libopt.h
+85	0	lib/gd32e23x/gd32e23x_misc.h
+149	0	lib/gd32e23x/gd32e23x_pmu.h
+671	0	lib/gd32e23x/gd32e23x_rcu.h
+560	0	lib/gd32e23x/gd32e23x_rtc.h
+423	0	lib/gd32e23x/gd32e23x_spi.h
+192	0	lib/gd32e23x/gd32e23x_syscfg.h
+759	0	lib/gd32e23x/gd32e23x_timer.h
+592	0	lib/gd32e23x/gd32e23x_usart.h
+94	0	lib/gd32e23x/gd32e23x_wwdgt.h
+58	0	lib/gd32e23x/system_gd32e23x.h
+356	0	lib/gd32f30x/gd32f30x.h
+403	0	lib/gd32f30x/gd32f30x_adc.h
+244	0	lib/gd32f30x/gd32f30x_bkp.h
+749	0	lib/gd32f30x/gd32f30x_can.h
+81	0	lib/gd32f30x/gd32f30x_crc.h
+185	0	lib/gd32f30x/gd32f30x_ctc.h
+250	0	lib/gd32f30x/gd32f30x_dac.h
+149	0	lib/gd32f30x/gd32f30x_dbg.h
+285	0	lib/gd32f30x/gd32f30x_dma.h
+1702	0	lib/gd32f30x/gd32f30x_enet.h
+446	0	lib/gd32f30x/gd32f30x_exmc.h
+258	0	lib/gd32f30x/gd32f30x_exti.h
+375	0	lib/gd32f30x/gd32f30x_fmc.h
+114	0	lib/gd32f30x/gd32f30x_fwdgt.h
+537	0	lib/gd32f30x/gd32f30x_gpio.h
+357	0	lib/gd32f30x/gd32f30x_i2c.h
+63	0	lib/gd32f30x/gd32f30x_libopt.h
+94	0	lib/gd32f30x/gd32f30x_misc.h
+192	0	lib/gd32f30x/gd32f30x_pmu.h
+1070	0	lib/gd32f30x/gd32f30x_rcu.h
+138	0	lib/gd32f30x/gd32f30x_rtc.h
+434	0	lib/gd32f30x/gd32f30x_sdio.h
+368	0	lib/gd32f30x/gd32f30x_spi.h
+752	0	lib/gd32f30x/gd32f30x_timer.h
+444	0	lib/gd32f30x/gd32f30x_usart.h
+95	0	lib/gd32f30x/gd32f30x_wwdgt.h
+1008	0	lib/gd32f30x/system_gd32f30x.c
+57	0	lib/gd32f30x/system_gd32f30x.h
+3	2	lib/stm32h7/include/stm32h7xx.h
+56	2	src/Kconfig
+9	7	src/Makefile
+149	0	src/at32/Kconfig
+120	0	src/at32/Makefile
+265	0	src/at32/adc.c
+175	0	src/at32/at32_spi.c
+167	0	src/at32/at32f403a_407.c
+100	0	src/at32/at32f403a_407_clock.c
+46	0	src/at32/at32f403a_407_clock.h
+114	0	src/at32/at32f415.c
+116	0	src/at32/at32f415_clock.c
+116	0	src/at32/at32f421.c
+223	0	src/at32/at32f421_gpio.c
+300	0	src/at32/at32f421_pwm.c
+112	0	src/at32/at32f425.c
+223	0	src/at32/at32f425_gpio.c
+315	0	src/at32/at32f425_pwm.c
+0	0	src/at32/chipid.c
+329	0	src/at32/gpio.c
+59	0	src/at32/gpio.h
+371	0	src/at32/hard_pwm.c
+655	0	src/at32/i2c.c
+68	0	src/at32/internal.h
+184	0	src/at32/serial.c
+48	0	src/at32/spi.c
+217	0	src/at32/system_at32f415.c
+235	0	src/at32/usbserial.c
+16	2	src/basecmd.c
+18	0	src/command.c
+81	0	src/configs/F018_bed0_110_G21_defconfig
+83	0	src/configs/F018_mcu0_110_G32_defconfig
+83	0	src/configs/F018_noz0_110_G30_defconfig
+38	0	src/configs/Kconfig
+199	0	src/dirzctl.c
+363	0	src/fan_check.c
+238	0	src/gd32/Kconfig
+124	0	src/gd32/Makefile
+311	0	src/gd32/adc.c
+202	0	src/gd32/gd32e23x.c
+322	0	src/gd32/gd32e23x_gpio.c
+139	0	src/gd32/gd32e23x_timer.c
+231	0	src/gd32/gd32f30x.c
+420	0	src/gd32/gd32f30x_gpio.c
+56	0	src/gd32/gpio.h
+75	0	src/gd32/i2c.c
+50	0	src/gd32/internal.h
+188	0	src/gd32/serial.c
+48	0	src/gd32/spi.c
+235	0	src/gd32/usbserial.c
+5	0	src/generic/armcm_boot.c
+4	0	src/generic/armcm_link.lds.S
+1	1	src/generic/armcm_reset.c
+1	0	src/generic/usb_cdc.c
+12	2	src/gpiocmds.c
+188	0	src/hx711s.c
+1	0	src/linux/i2c.c
+1	0	src/linux/internal.h
+9	0	src/linux/timer.c
+-	-	src/prtouch_v2.o
+76	0	src/prtouch_v2_compile.c
+-	-	src/prtouch_v3.o
+47	0	src/prtouch_v3_compile.c
+-	-	src/remap_io.o
+-	-	src/remap_io_cm23.o
+17	0	src/remap_io_compile.c
+18	2	src/sched.c
+32	94	src/sensor_adxl345.c
+38	0	src/sensor_bulk.c
+15	0	src/sensor_bulk.h
+221	0	src/sensor_lis2dw.c
+29	0	src/stepper.c
+47	2	src/stm32/Kconfig
+19	1	src/stm32/Makefile
+1	1	src/stm32/adc.c
+9	1	src/stm32/hard_pwm.c
+1	1	src/stm32/stm32f0_i2c.c
+4	0	src/stm32/stm32f0_serial.c
+8	0	src/stm32/stm32g0.c
+1	1	src/stm32/stm32h7.c
+9	0	src/stm32/stm32h7_adc.c
+-	-	src/z_align.o
+-	-	src/z_align_cm23.o
+20	0	src/z_align_compile.c
+-	-	src/z_upsafe.o
+-	-	src/z_upsafe_cm23.o
+19	0	src/z_upsafe_compile.c
+116	0	tool/host_crc16.c

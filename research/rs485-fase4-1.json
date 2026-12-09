@@ -1,0 +1,170 @@
+{
+  "native_profiles": {
+    "1.1.0.50": {
+      "wrapper_sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806",
+      "runtime": {
+        "machine": "armv7l",
+        "python": "3.9.12",
+        "qemu": "QEMU emulator version 11.1.0 (v11.1.0-12130-ge470268ff4)",
+        "interfaces": [
+          "lo"
+        ]
+      },
+      "connect": {
+        "return": null
+      },
+      "initial_keys": [],
+      "register": [
+        {
+          "return": null
+        },
+        {
+          "return": null
+        }
+      ],
+      "unsolicited": {
+        "return": null
+      },
+      "direct": {
+        "return": null
+      },
+      "hits": [],
+      "last_params": {
+        "after_ingress": "None",
+        "after_direct": {
+          "#addr": 1,
+          "#cmd": 163,
+          "#msg": "f7011100a301004f4930201030330e4734383767"
+        }
+      },
+      "remove": [
+        {
+          "return": null
+        },
+        {
+          "return": null
+        }
+      ],
+      "cancel_lengths": [
+        1,
+        0
+      ],
+      "times": [
+        0.0,
+        0.01,
+        1.0,
+        5.0
+      ],
+      "ticks": [
+        {
+          "return": 0.01
+        },
+        {
+          "return": 0.02
+        },
+        {
+          "return": 1.01
+        },
+        {
+          "return": 5.01
+        }
+      ],
+      "release": {
+        "return": null
+      },
+      "timer_registration": [
+        "timer",
+        "send_queue_process",
+        0
+      ],
+      "wire": [],
+      "queue_exits": 1
+    },
+    "1.1.0.79": {
+      "wrapper_sha256": "045ebccd730f604d449edb650e9db62ec000fc67ed9b402969f24c7207db1f13",
+      "runtime": {
+        "machine": "armv7l",
+        "python": "3.9.12",
+        "qemu": "QEMU emulator version 11.1.0 (v11.1.0-12130-ge470268ff4)",
+        "interfaces": [
+          "lo"
+        ]
+      },
+      "connect": {
+        "return": null
+      },
+      "initial_keys": [],
+      "register": [
+        {
+          "return": null
+        },
+        {
+          "return": null
+        }
+      ],
+      "unsolicited": {
+        "return": null
+      },
+      "direct": {
+        "return": null
+      },
+      "hits": [],
+      "last_params": {
+        "after_ingress": "None",
+        "after_direct": {
+          "#addr": 1,
+          "#cmd": 163,
+          "#msg": "f7011100a301004f4930201030330e4734383767"
+        }
+      },
+      "remove": [
+        {
+          "return": null
+        },
+        {
+          "return": null
+        }
+      ],
+      "cancel_lengths": [
+        1,
+        0
+      ],
+      "times": [
+        0.0,
+        0.01,
+        1.0,
+        5.0
+      ],
+      "ticks": [
+        {
+          "return": 0.01
+        },
+        {
+          "return": 0.02
+        },
+        {
+          "return": 1.01
+        },
+        {
+          "return": 5.01
+        }
+      ],
+      "release": {
+        "return": null
+      },
+      "timer_registration": [
+        "timer",
+        "send_queue_process",
+        0
+      ],
+      "wire": [],
+      "queue_exits": 1
+    }
+  },
+  "open": {
+    "unsolicited_hits": [
+      "f7011100a301004f4930201030330e4734383767"
+    ],
+    "wire_after_cancel": []
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "open_queue": {
+    "pending_before": 2,
+    "pending_after": 0,
+    "writes": [
+      "010300a3",
+      "0103ff0a"
+    ],
+    "outcomes": [
+      "reply",
+      "reply"
+    ],
+    "response_hex": [
+      "f7011100a301004f4930201030330e4734383767",
+      "f70107000a17290000b2"
+    ]
+  },
+  "profiles": {
+    "1.1.0.50": {
+      "machine": "armv7l",
+      "python": "3.9.12",
+      "interfaces": [
+        "lo"
+      ],
+      "wrapper_sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806",
+      "probes_reused": {
+        "a3_reply": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": {
+              "hex": "f7011100a301004f4930201030330e4734383767"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f7011100a301004f4930201030330e4734383767"
+            }
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "ready",
+          "native_mock_queue_exit": true
+        },
+        "a3_timeout": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "paused",
+          "native_mock_queue_exit": true
+        },
+        "a3_default_retry": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3"
+          ],
+          "open_link_state_after_call": "paused",
+          "native_mock_queue_exit": true
+        },
+        "invalid_length": {
+          "input_hex": "010900a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "exception": "ValueError"
+          },
+          "same_result_or_exception_type": false,
+          "same_send_bodies": false,
+          "native_send_bodies": [
+            "010900a3"
+          ],
+          "open_send_bodies": [],
+          "open_link_state_after_call": "ready",
+          "native_mock_queue_exit": true
+        },
+        "disconnect_pending": {
+          "input_hex": "010300a3",
+          "native": {
+            "exception": "KeyError"
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": false,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "disconnected",
+          "native_mock_queue_exit": true
+        },
+        "query_no_args": {
+          "native": {
+            "exception": "TypeError"
+          },
+          "open": {
+            "exception": "TypeError"
+          },
+          "same_result_or_exception_type": true
+        }
+      },
+      "cfs_reads": {
+        "cfs_state_0a": {
+          "native": {
+            "return": {
+              "hex": "f70107000a17290000b2"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f70107000a17290000b2"
+            }
+          },
+          "same_return": true
+        },
+        "cfs_hardware_08": {
+          "native": {
+            "return": {
+              "hex": "f70104000802fe"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f70104000802fe"
+            }
+          },
+          "same_return": true
+        }
+      },
+      "a3_then_0a": {
+        "native_queue_lengths": [
+          2,
+          0,
+          0
+        ],
+        "native_writes": [
+          "010300a3",
+          "0103ff0a"
+        ],
+        "match_open_order_and_bytes": true,
+        "native_first_tick": {
+          "return": 0.01
+        },
+        "native_queue_exit": true
+      },
+      "queue_without_waiter": {
+        "lengths": [
+          2,
+          2,
+          0
+        ],
+        "first_tick": {
+          "exception": "KeyError",
+          "detail": "'#addr_1#cmd_10'"
+        },
+        "second_tick": {
+          "exception": "KeyError",
+          "detail": "'#addr_1#cmd_10'"
+        }
+      },
+      "callback_registration": {
+        "(1, 163)": {
+          "stored": [
+            "(1, 163)"
+          ],
+          "lookups": [],
+          "hits": [],
+          "ingress": {
+            "return": null
+          }
+        },
+        "('#addr_1', '#cmd_163')": {
+          "stored": [
+            "('#addr_1', '#cmd_163')"
+          ],
+          "lookups": [],
+          "hits": [],
+          "ingress": {
+            "return": null
+          }
+        }
+      }
+    },
+    "1.1.0.79": {
+      "machine": "armv7l",
+      "python": "3.9.12",
+      "interfaces": [
+        "lo"
+      ],
+      "wrapper_sha256": "045ebccd730f604d449edb650e9db62ec000fc67ed9b402969f24c7207db1f13",
+      "probes_reused": {
+        "a3_reply": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": {
+              "hex": "f7011100a301004f4930201030330e4734383767"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f7011100a301004f4930201030330e4734383767"
+            }
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "ready",
+          "native_mock_queue_exit": true
+        },
+        "a3_timeout": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "paused",
+          "native_mock_queue_exit": true
+        },
+        "a3_default_retry": {
+          "input_hex": "010300a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": true,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3",
+            "010300a3"
+          ],
+          "open_link_state_after_call": "paused",
+          "native_mock_queue_exit": true
+        },
+        "invalid_length": {
+          "input_hex": "010900a3",
+          "native": {
+            "return": null
+          },
+          "open": {
+            "exception": "ValueError"
+          },
+          "same_result_or_exception_type": false,
+          "same_send_bodies": false,
+          "native_send_bodies": [
+            "010900a3"
+          ],
+          "open_send_bodies": [],
+          "open_link_state_after_call": "ready",
+          "native_mock_queue_exit": true
+        },
+        "disconnect_pending": {
+          "input_hex": "010300a3",
+          "native": {
+            "exception": "KeyError"
+          },
+          "open": {
+            "return": null
+          },
+          "same_result_or_exception_type": false,
+          "same_send_bodies": true,
+          "native_send_bodies": [
+            "010300a3"
+          ],
+          "open_send_bodies": [
+            "010300a3"
+          ],
+          "open_link_state_after_call": "disconnected",
+          "native_mock_queue_exit": true
+        },
+        "query_no_args": {
+          "native": {
+            "exception": "TypeError"
+          },
+          "open": {
+            "exception": "TypeError"
+          },
+          "same_result_or_exception_type": true
+        }
+      },
+      "cfs_reads": {
+        "cfs_state_0a": {
+          "native": {
+            "return": {
+              "hex": "f70107000a17290000b2"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f70107000a17290000b2"
+            }
+          },
+          "same_return": true
+        },
+        "cfs_hardware_08": {
+          "native": {
+            "return": {
+              "hex": "f70104000802fe"
+            }
+          },
+          "open": {
+            "return": {
+              "hex": "f70104000802fe"
+            }
+          },
+          "same_return": true
+        }
+      },
+      "a3_then_0a": {
+        "native_queue_lengths": [
+          2,
+          0,
+          0
+        ],
+        "native_writes": [
+          "010300a3",
+          "0103ff0a"
+        ],
+        "match_open_order_and_bytes": true,
+        "native_first_tick": {
+          "return": 0.01
+        },
+        "native_queue_exit": true
+      },
+      "queue_without_waiter": {
+        "lengths": [
+          2,
+          2,
+          0
+        ],
+        "first_tick": {
+          "exception": "KeyError",
+          "detail": "'#addr_1#cmd_10'"
+        },
+        "second_tick": {
+          "exception": "KeyError",
+          "detail": "'#addr_1#cmd_10'"
+        }
+      },
+      "callback_registration": {
+        "(1, 163)": {
+          "stored": [
+            "(1, 163)"
+          ],
+          "lookups": [],
+          "hits": [],
+          "ingress": {
+            "return": null
+          }
+        },
+        "('#addr_1', '#cmd_163')": {
+          "stored": [
+            "('#addr_1', '#cmd_163')"
+          ],
+          "lookups": [],
+          "hits": [],
+          "ingress": {
+            "return": null
+          }
+        }
+      }
+    }
+  }
+}

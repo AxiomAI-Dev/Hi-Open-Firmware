@@ -1,0 +1,5152 @@
+{
+  "commit": "1f002fe57154176cde828d6fc5d5813c0049eabd",
+  "binutils": "GNU objdump (GNU Binutils) 2.47.20260726",
+  "modules": [
+    {
+      "path": "klippy/extras/box_wrapper.cpython-39.so",
+      "sha256": "5706f7e1f130ab269a526363497b8a9995d299a5ef6f87c6f83d718d8652c310",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_box_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__box_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyArg_UnpackTuple",
+        "PyBaseObject_Type",
+        "PyBytes_FromStringAndSize",
+        "PyBytes_Type",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyCoro_Type",
+        "PyDict_Contains",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NoMemory",
+        "PyErr_NormalizeException",
+        "PyErr_Occurred",
+        "PyErr_SetNone",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyErr_WriteUnraisable",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_Exception",
+        "PyExc_GeneratorExit",
+        "PyExc_ImportError",
+        "PyExc_IndexError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_RuntimeWarning",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_UnboundLocalError",
+        "PyExc_ValueError",
+        "PyException_SetTraceback",
+        "PyFloat_FromDouble",
+        "PyFloat_FromString",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFunction_Type",
+        "PyGen_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModule",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyIter_Next",
+        "PyList_Append",
+        "PyList_New",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_AsSsize_t",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_Type",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Add",
+        "PyNumber_And",
+        "PyNumber_InPlaceAdd",
+        "PyNumber_InPlaceAnd",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_Index",
+        "PyNumber_Long",
+        "PyNumber_Lshift",
+        "PyNumber_Multiply",
+        "PyNumber_Negative",
+        "PyNumber_Remainder",
+        "PyNumber_Subtract",
+        "PyNumber_TrueDivide",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_CallFinalizerFromDealloc",
+        "PyObject_CallFunctionObjArgs",
+        "PyObject_CallObject",
+        "PyObject_ClearWeakRefs",
+        "PyObject_DelItem",
+        "PyObject_Format",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsSubclass",
+        "PyObject_IsTrue",
+        "PyObject_Malloc",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SelfIter",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PyRun_StringFlags",
+        "PySequence_Contains",
+        "PySequence_List",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTraceBack_Type",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_Compare",
+        "PyUnicode_Concat",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromOrdinal",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_Join",
+        "PyUnicode_New",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_NewPresized",
+        "_PyDict_SetItem_KnownHash",
+        "_PyFloat_FormatAdvancedWriter",
+        "_PyGen_Send",
+        "_PyLong_FormatAdvancedWriter",
+        "_PyObject_CallFunction_SizeT",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_PyUnicodeWriter_Dealloc",
+        "_PyUnicodeWriter_Finish",
+        "_PyUnicodeWriter_Init",
+        "_PyUnicode_FastCopyCharacters",
+        "_PyUnicode_Ready",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memcmp@GLIBC_2.4",
+        "memcpy@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct_10_send_data",
+        "__pyx_scope_struct_11_genexpr",
+        "__pyx_scope_struct_12_move_to_cut",
+        "__pyx_scope_struct_13_retract_filament_before_cut",
+        "__pyx_scope_struct_14_ensure_full_speed",
+        "__pyx_scope_struct_15_generate_Tnn_func",
+        "__pyx_scope_struct_16_generate_Tn_func",
+        "__pyx_scope_struct_1_genexpr",
+        "__pyx_scope_struct_2_process_msg",
+        "__pyx_scope_struct_3_genexpr",
+        "__pyx_scope_struct_4_genexpr",
+        "__pyx_scope_struct_5_ret_parse_process",
+        "__pyx_scope_struct_6_genexpr",
+        "__pyx_scope_struct_7_generate_auto_get_rfid_func",
+        "__pyx_scope_struct_8_update_state_process",
+        "__pyx_scope_struct_9_genexpr",
+        "__pyx_scope_struct__get_rfid"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "function",
+          "record_va": "0x1cc13c",
+          "function_va": "0x34d14",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "function",
+          "record_va": "0x1cc15c",
+          "function_va": "0x49d74",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "function",
+          "record_va": "0x1cc178",
+          "function_va": "0x492cc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc254",
+          "function_va": "0x1a01ac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_if_cancel_received",
+          "record_va": "0x1cc264",
+          "function_va": "0x90230",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "is_box_print",
+          "record_va": "0x1cc274",
+          "function_va": "0x8f9d4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "check_if_inside_error",
+          "record_va": "0x1cc284",
+          "function_va": "0x8f36c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc294",
+          "function_va": "0x2c888",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "parse_num_string_to_byte",
+          "record_va": "0x1cc2a4",
+          "function_va": "0x8eab0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "parse_num_to_byte",
+          "record_va": "0x1cc2b4",
+          "function_va": "0x8e65c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_key_from_value",
+          "record_va": "0x1cc2c4",
+          "function_va": "0x19c9d0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_cmd_num",
+          "record_va": "0x1cc2d4",
+          "function_va": "0x3344c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_rfid",
+          "record_va": "0x1cc2e4",
+          "function_va": "0x8e0b8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_remain_len",
+          "record_va": "0x1cc2f4",
+          "function_va": "0x8d3c8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_measuring_wheel",
+          "record_va": "0x1cc304",
+          "function_va": "0x1a4c54",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc314",
+          "function_va": "0x8c700",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc324",
+          "function_va": "0x19c480",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_Tnn_content",
+          "record_va": "0x1cc334",
+          "function_va": "0x84524",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_Tn_map",
+          "record_va": "0x1cc344",
+          "function_va": "0x8421c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_Tnn_map",
+          "record_va": "0x1cc354",
+          "function_va": "0x32fb4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_Tn_data",
+          "record_va": "0x1cc364",
+          "function_va": "0x83e88",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "sync_tn_data",
+          "record_va": "0x1cc374",
+          "function_va": "0x32a3c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "generate_Tn_inner_data",
+          "record_va": "0x1cc384",
+          "function_va": "0x82e04",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "state_init",
+          "record_va": "0x1cc394",
+          "function_va": "0x19b4e8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "modify_Tn_data",
+          "record_va": "0x1cc3a4",
+          "function_va": "0x820d8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_Tn_data",
+          "record_va": "0x1cc3b4",
+          "function_va": "0x80ebc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "modify_Tn_inner_data",
+          "record_va": "0x1cc3c4",
+          "function_va": "0x7efa8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_Tn_inner_data",
+          "record_va": "0x1cc3d4",
+          "function_va": "0x7deb0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_Tnn_map",
+          "record_va": "0x1cc3e4",
+          "function_va": "0x2e4a8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_Tnn_content",
+          "record_va": "0x1cc3f4",
+          "function_va": "0x31834",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "update_same_material_list",
+          "record_va": "0x1cc404",
+          "function_va": "0x199730",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_tn_save_data",
+          "record_va": "0x1cc414",
+          "function_va": "0x7ce64",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "update_tn_save_data",
+          "record_va": "0x1cc424",
+          "function_va": "0x195e08",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "modify_tn_save_data",
+          "record_va": "0x1cc434",
+          "function_va": "0x7c68c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_tn_save_data",
+          "record_va": "0x1cc444",
+          "function_va": "0x7bc30",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_box_mode",
+          "record_va": "0x1cc454",
+          "function_va": "0x33a00",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "e_err_set",
+          "record_va": "0x1cc464",
+          "function_va": "0x2e440",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "clear_e_err",
+          "record_va": "0x1cc474",
+          "function_va": "0x2e3a8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc484",
+          "function_va": "0x1942ec",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "save_fan",
+          "record_va": "0x1cc494",
+          "function_va": "0x7b4e4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "restore_fan",
+          "record_va": "0x1cc4a4",
+          "function_va": "0x7af50",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "fan_blow",
+          "record_va": "0x1cc4b4",
+          "function_va": "0x7a7a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "fan_open",
+          "record_va": "0x1cc4c4",
+          "function_va": "0x79cc4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "fan_close",
+          "record_va": "0x1cc4d4",
+          "function_va": "0x798dc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "save_printer_accel",
+          "record_va": "0x1cc4e4",
+          "function_va": "0x2e0f0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "restore_printer_accel",
+          "record_va": "0x1cc4f4",
+          "function_va": "0x795f4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "recode_err",
+          "record_va": "0x1cc504",
+          "function_va": "0x78d38",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "clear_err",
+          "record_va": "0x1cc514",
+          "function_va": "0x193a70",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_err",
+          "record_va": "0x1cc524",
+          "function_va": "0x2e030",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "save_err_tnn",
+          "record_va": "0x1cc534",
+          "function_va": "0x77e40",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "find_objs",
+          "record_va": "0x1cc544",
+          "function_va": "0x19387c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "save_resume_tnn",
+          "record_va": "0x1cc554",
+          "function_va": "0x2de1c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "clear_resume_tnn",
+          "record_va": "0x1cc564",
+          "function_va": "0x2dd94",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc574",
+          "function_va": "0x192b48",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler",
+          "record_va": "0x1cc584",
+          "function_va": "0x77850",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "state",
+          "record_va": "0x1cc594",
+          "function_va": "0x775dc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1cc5a4",
+          "function_va": "0x191d20",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "extrude_process_stage7",
+          "record_va": "0x1cc5b4",
+          "function_va": "0x772cc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "enable_filament_sensor",
+          "record_va": "0x1cc5c4",
+          "function_va": "0x2dd0c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "disable_filament_sensor",
+          "record_va": "0x1cc5d4",
+          "function_va": "0x2dc74",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "enable_heart_process",
+          "record_va": "0x1cc5e4",
+          "function_va": "0x30cb4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "disable_heart_process",
+          "record_va": "0x1cc5f4",
+          "function_va": "0x31004",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_shutdown",
+          "record_va": "0x1cc604",
+          "function_va": "0x2dbdc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_handle_ready",
+          "record_va": "0x1cc614",
+          "function_va": "0x2db44",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "has_flushing_sign",
+          "record_va": "0x1cc624",
+          "function_va": "0x767fc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "set_flushing_sign",
+          "record_va": "0x1cc634",
+          "function_va": "0x76418",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "reset_flushing_sign",
+          "record_va": "0x1cc644",
+          "function_va": "0x76090",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "find_objs",
+          "record_va": "0x1cc654",
+          "function_va": "0x75d08",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "update_same_material_list",
+          "record_va": "0x1cc664",
+          "function_va": "0x18e334",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "update_tn_save_data",
+          "record_va": "0x1cc674",
+          "function_va": "0x75378",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_cool_temp",
+          "record_va": "0x1cc684",
+          "function_va": "0x18e1d4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "check_speed_and_extrude",
+          "record_va": "0x1cc694",
+          "function_va": "0x74f60",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_and_extrude",
+          "record_va": "0x1cc6a4",
+          "function_va": "0x744dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_flush_temp_and_extrude",
+          "record_va": "0x1cc6b4",
+          "function_va": "0x73a14",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "process_msg",
+          "record_va": "0x1cc6c4",
+          "function_va": "0x18d3dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "timeout_process",
+          "record_va": "0x1cc6d4",
+          "function_va": "0x345e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "ret_parse_process",
+          "record_va": "0x1cc6e4",
+          "function_va": "0x710f4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "generate_auto_get_rfid_func",
+          "record_va": "0x1cc6f4",
+          "function_va": "0x2f0dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_send_data",
+          "record_va": "0x1cc704",
+          "function_va": "0x6ffc4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "is_material_available",
+          "record_va": "0x1cc714",
+          "function_va": "0x6f268",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "material_auto_refill",
+          "record_va": "0x1cc724",
+          "function_va": "0x171cb0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_material_refill",
+          "record_va": "0x1cc734",
+          "function_va": "0x6ea14",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "extrusion_all_materials",
+          "record_va": "0x1cc744",
+          "function_va": "0x1a2f04",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "update_state_process",
+          "record_va": "0x1cc754",
+          "function_va": "0x169964",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send_data",
+          "record_va": "0x1cc764",
+          "function_va": "0x6d46c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "z_move",
+          "record_va": "0x1cc774",
+          "function_va": "0x1a3738",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "check_connect",
+          "record_va": "0x1cc784",
+          "function_va": "0x35050",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_rfid_valid",
+          "record_va": "0x1cc794",
+          "function_va": "0x15b148",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "rfid_check",
+          "record_va": "0x1cc7a4",
+          "function_va": "0x5e6d4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_same_box",
+          "record_va": "0x1cc7b4",
+          "function_va": "0x315e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_create_connect",
+          "record_va": "0x1cc7c4",
+          "function_va": "0x5e310",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_extrude_process",
+          "record_va": "0x1cc7d4",
+          "function_va": "0x5d9dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_retrude_process",
+          "record_va": "0x1cc7e4",
+          "function_va": "0x5c9cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_ctrl_connection_motor_action",
+          "record_va": "0x1cc7f4",
+          "function_va": "0x5c104",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_filament_sensor_state",
+          "record_va": "0x1cc804",
+          "function_va": "0x5b9f0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_set_box_mode",
+          "record_va": "0x1cc814",
+          "function_va": "0x5b290",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_buffer_state",
+          "record_va": "0x1cc824",
+          "function_va": "0x5a9fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_rfid",
+          "record_va": "0x1cc834",
+          "function_va": "0x5a284",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_remain_len",
+          "record_va": "0x1cc844",
+          "function_va": "0x59ad4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_box_state",
+          "record_va": "0x1cc854",
+          "function_va": "0x59398",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_set_pre_loading",
+          "record_va": "0x1cc864",
+          "function_va": "0x1595e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_measuring_wheel",
+          "record_va": "0x1cc874",
+          "function_va": "0x58c1c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_tighten_up_enable",
+          "record_va": "0x1cc884",
+          "function_va": "0x583f8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_extrude2_process",
+          "record_va": "0x1cc894",
+          "function_va": "0x57b68",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_version_sn",
+          "record_va": "0x1cc8a4",
+          "function_va": "0x5735c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_get_hardware_status",
+          "record_va": "0x1cc8b4",
+          "function_va": "0x56c58",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "communication_test",
+          "record_va": "0x1cc8c4",
+          "function_va": "0x158324",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "z_restore",
+          "record_va": "0x1cc8d4",
+          "function_va": "0x566fc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "z_down",
+          "record_va": "0x1cc8e4",
+          "function_va": "0x157020",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "move_to_cut",
+          "record_va": "0x1cc8f4",
+          "function_va": "0x1554a8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cut_hall_find_test",
+          "record_va": "0x1cc904",
+          "function_va": "0x14737c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cut_hall_find_zero",
+          "record_va": "0x1cc914",
+          "function_va": "0x14520c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "go_to_extrude_pos",
+          "record_va": "0x1cc924",
+          "function_va": "0x143dd8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "blow",
+          "record_va": "0x1cc934",
+          "function_va": "0x550e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "go_to_wipe_tower_ypos",
+          "record_va": "0x1cc944",
+          "function_va": "0x141b44",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "fan_open",
+          "record_va": "0x1cc954",
+          "function_va": "0x546e0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "fan_close",
+          "record_va": "0x1cc964",
+          "function_va": "0x54444",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "convert_scv",
+          "record_va": "0x1cc974",
+          "function_va": "0x53ff4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "convert_tcv",
+          "record_va": "0x1cc984",
+          "function_va": "0x53884",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "quickly_wait_heating",
+          "record_va": "0x1cc994",
+          "function_va": "0x140c64",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_target_temp",
+          "record_va": "0x1cc9a4",
+          "function_va": "0x13fe9c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_target_max_temp",
+          "record_va": "0x1cc9b4",
+          "function_va": "0x13cff4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_temp",
+          "record_va": "0x1cc9c4",
+          "function_va": "0x530a0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_max_temp",
+          "record_va": "0x1cc9d4",
+          "function_va": "0x528c8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_max_extrusion_speed",
+          "record_va": "0x1cc9e4",
+          "function_va": "0x13a144",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_velocity",
+          "record_va": "0x1cc9f4",
+          "function_va": "0x520e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "material_volume_to_length",
+          "record_va": "0x1cca04",
+          "function_va": "0x1a06e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_len",
+          "record_va": "0x1cca14",
+          "function_va": "0x514bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cal_flush_list",
+          "record_va": "0x1cca24",
+          "function_va": "0x505bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_tn_count",
+          "record_va": "0x1cca34",
+          "function_va": "0x4ef70",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "Tn_Extrude",
+          "record_va": "0x1cca44",
+          "function_va": "0x1370a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "extrude_zlift",
+          "record_va": "0x1cca54",
+          "function_va": "0x12debc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "nozzle_clean_slow",
+          "record_va": "0x1cca64",
+          "function_va": "0x12d084",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "nozzle_clean",
+          "record_va": "0x1cca74",
+          "function_va": "0x12a16c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "restore_to_extrude_pos",
+          "record_va": "0x1cca84",
+          "function_va": "0x4eda0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "move_to_safe_pos",
+          "record_va": "0x1cca94",
+          "function_va": "0x126920",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_filament_sensor_detect",
+          "record_va": "0x1ccaa4",
+          "function_va": "0x4ea90",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_five_way_sensor_detect",
+          "record_va": "0x1ccab4",
+          "function_va": "0x4e5c4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "set_temp",
+          "record_va": "0x1ccac4",
+          "function_va": "0x4df10",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cut_material",
+          "record_va": "0x1ccad4",
+          "function_va": "0x125f08",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cut_hall_zero",
+          "record_va": "0x1ccae4",
+          "function_va": "0x12545c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cut_hall_test",
+          "record_va": "0x1ccaf4",
+          "function_va": "0x125318",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "update_filament_pos",
+          "record_va": "0x1ccb04",
+          "function_va": "0x35660",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "extrude_process_auto_retry_process",
+          "record_va": "0x1ccb14",
+          "function_va": "0x124f40",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "make_material_loose",
+          "record_va": "0x1ccb24",
+          "function_va": "0x4db24",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_retrude_material_filament_err_part",
+          "record_va": "0x1ccb34",
+          "function_va": "0x122148",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_retrude_material",
+          "record_va": "0x1ccb44",
+          "function_va": "0x11fe78",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_extrude_material_stage8",
+          "record_va": "0x1ccb54",
+          "function_va": "0x1111d0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "box_extrude_material_part",
+          "record_va": "0x1ccb64",
+          "function_va": "0x10e6bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "box_extrude_material",
+          "record_va": "0x1ccb74",
+          "function_va": "0x108dfc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "extruder_extrude",
+          "record_va": "0x1ccb84",
+          "function_va": "0x2ea58",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "material_flush",
+          "record_va": "0x1ccb94",
+          "function_va": "0x102944",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "power_loss_restore",
+          "record_va": "0x1ccba4",
+          "function_va": "0x100f98",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "power_loss_clean",
+          "record_va": "0x1ccbb4",
+          "function_va": "0xfef20",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "filament_conflict_check",
+          "record_va": "0x1ccbc4",
+          "function_va": "0xfccd0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "update_Tnn_map",
+          "record_va": "0x1ccbd4",
+          "function_va": "0xfc978",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "is_use_ending_material_flush",
+          "record_va": "0x1ccbe4",
+          "function_va": "0xfa114",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "filament_err_tighten_up_event",
+          "record_va": "0x1ccbf4",
+          "function_va": "0xf82bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x1ccc14",
+          "function_va": "0xf4154",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "filament_conflict_check",
+          "record_va": "0x1ccc24",
+          "function_va": "0x4aaf8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_flush_velocity_test",
+          "record_va": "0x1ccc34",
+          "function_va": "0x4a21c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "has_flushing_sign",
+          "record_va": "0x1ccc44",
+          "function_va": "0xe5c30",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "find_objs",
+          "record_va": "0x1ccc54",
+          "function_va": "0xe5ac8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "generate_Tnn_func",
+          "record_va": "0x1ccc64",
+          "function_va": "0x2f43c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "generate_Tn_func",
+          "record_va": "0x1ccc74",
+          "function_va": "0x2f730",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_status",
+          "record_va": "0x1ccc84",
+          "function_va": "0x48338",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_temp",
+          "record_va": "0x1ccc94",
+          "function_va": "0xe49e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_cut_material",
+          "record_va": "0x1ccca4",
+          "function_va": "0xe46b8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_hall_zero",
+          "record_va": "0x1cccb4",
+          "function_va": "0xe3e50",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_hall_test",
+          "record_va": "0x1cccc4",
+          "function_va": "0xe3b28",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_retrude_material",
+          "record_va": "0x1cccd4",
+          "function_va": "0xe37fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_extrude_material",
+          "record_va": "0x1ccce4",
+          "function_va": "0xe2e8c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_extruder_extrude",
+          "record_va": "0x1cccf4",
+          "function_va": "0xe1aa4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_material_flush",
+          "record_va": "0x1ccd04",
+          "function_va": "0xe0b2c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_material_change_flush",
+          "record_va": "0x1ccd14",
+          "function_va": "0xdeb28",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_length_from_gcode",
+          "record_va": "0x1ccd24",
+          "function_va": "0xdd2e0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_flush_len",
+          "record_va": "0x1ccd34",
+          "function_va": "0x47df0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "material_change_flush",
+          "record_va": "0x1ccd44",
+          "function_va": "0x44f94",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "Tn_action",
+          "record_va": "0x1ccd54",
+          "function_va": "0xd9348",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "retrude_err_retry_process",
+          "record_va": "0x1ccd64",
+          "function_va": "0xd04b4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_extrude_err_retry_process",
+          "record_va": "0x1ccd74",
+          "function_va": "0xcdd28",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "extruder_extrude_err_retry_process",
+          "record_va": "0x1ccd84",
+          "function_va": "0xcc098",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "flush_err_retry_process",
+          "record_va": "0x1ccd94",
+          "function_va": "0xca7f0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "filament_err_retry_process",
+          "record_va": "0x1ccda4",
+          "function_va": "0xc96ac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "empty_print_retry_process",
+          "record_va": "0x1ccdb4",
+          "function_va": "0xc79f8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "macro_err_retry_process",
+          "record_va": "0x1ccdc4",
+          "function_va": "0xc585c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "print_end_err_retry_process",
+          "record_va": "0x1ccdd4",
+          "function_va": "0xc3f70",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "macro_extrusion_all_materials_err_retry_process",
+          "record_va": "0x1ccde4",
+          "function_va": "0xc3650",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "print_end_move_to_cut_err_retry_process",
+          "record_va": "0x1ccdf4",
+          "function_va": "0xc30d4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "if_in_resume",
+          "record_va": "0x1cce04",
+          "function_va": "0x4284c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "Tnn_retry_process",
+          "record_va": "0x1cce14",
+          "function_va": "0xc2618",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "error_clear",
+          "record_va": "0x1cce24",
+          "function_va": "0xbce7c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_start_get_connect",
+          "record_va": "0x1cce34",
+          "function_va": "0x42264",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_connect_state",
+          "record_va": "0x1cce44",
+          "function_va": "0xb7b40",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_connect_state_check",
+          "record_va": "0x1cce54",
+          "function_va": "0x41148",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "box_start_get_rfid_and_remain_len",
+          "record_va": "0x1cce64",
+          "function_va": "0x3615c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "box_end",
+          "record_va": "0x1cce74",
+          "function_va": "0xb2d60",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "error_resume_process",
+          "record_va": "0x1cce84",
+          "function_va": "0xb1204",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cmd_modify_Tnn_map",
+          "record_va": "0x1cce94",
+          "function_va": "0xae124",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_cut_state",
+          "record_va": "0x1ccea4",
+          "function_va": "0xad5c4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_send_data",
+          "record_va": "0x1cceb4",
+          "function_va": "0xad270",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_communication_test",
+          "record_va": "0x1ccec4",
+          "function_va": "0x36c58",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_modify_Tn_data",
+          "record_va": "0x1cced4",
+          "function_va": "0xabaf8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_modify_Tn_inner_data",
+          "record_va": "0x1ccee4",
+          "function_va": "0xaafd0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_create_connect",
+          "record_va": "0x1ccef4",
+          "function_va": "0x4006c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_extrude_process",
+          "record_va": "0x1ccf04",
+          "function_va": "0xaa4a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_extrude2_process",
+          "record_va": "0x1ccf14",
+          "function_va": "0xa9524",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_version_sn",
+          "record_va": "0x1ccf24",
+          "function_va": "0x3fb60",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_hardware_status",
+          "record_va": "0x1ccf34",
+          "function_va": "0x3f74c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_retrude_process",
+          "record_va": "0x1ccf44",
+          "function_va": "0xa8bf0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_ctrl_connection_motor_action",
+          "record_va": "0x1ccf54",
+          "function_va": "0xa82bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_filament_sensor_state",
+          "record_va": "0x1ccf64",
+          "function_va": "0xa7b80",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_box_mode",
+          "record_va": "0x1ccf74",
+          "function_va": "0xa6f88",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_buffer_state",
+          "record_va": "0x1ccf84",
+          "function_va": "0x3f338",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_rfid",
+          "record_va": "0x1ccf94",
+          "function_va": "0x37300",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_remain_len",
+          "record_va": "0x1ccfa4",
+          "function_va": "0x379a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_box_state",
+          "record_va": "0x1ccfb4",
+          "function_va": "0x3ef24",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_pre_loading",
+          "record_va": "0x1ccfc4",
+          "function_va": "0xa662c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_measuring_wheel",
+          "record_va": "0x1ccfd4",
+          "function_va": "0xa4db4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_tighten_up_enable",
+          "record_va": "0x1ccfe4",
+          "function_va": "0xa44a4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_nozzle_clean",
+          "record_va": "0x1ccff4",
+          "function_va": "0xa3a4c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_move_to_safe_pos",
+          "record_va": "0x1cd004",
+          "function_va": "0xa3724",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_Tn_Extrude",
+          "record_va": "0x1cd014",
+          "function_va": "0x38024",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_blow",
+          "record_va": "0x1cd024",
+          "function_va": "0xa33fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_get_flush_len",
+          "record_va": "0x1cd034",
+          "function_va": "0xa30cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_go_to_extrude_pos",
+          "record_va": "0x1cd044",
+          "function_va": "0xa16cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_move_to_cut",
+          "record_va": "0x1cd054",
+          "function_va": "0xa13a4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_save_fan",
+          "record_va": "0x1cd064",
+          "function_va": "0xa0f68",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_restore_fan",
+          "record_va": "0x1cd074",
+          "function_va": "0xa0c18",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_end",
+          "record_va": "0x1cd084",
+          "function_va": "0xa08cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_error_resume_process",
+          "record_va": "0x1cd094",
+          "function_va": "0xa05d8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_retrude_material_with_tnn",
+          "record_va": "0x1cd0a4",
+          "function_va": "0xa02dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_generate_flush_array",
+          "record_va": "0x1cd0b4",
+          "function_va": "0x9d044",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_show_Tnn_data",
+          "record_va": "0x1cd0c4",
+          "function_va": "0x3eb18",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_enable_auto_refill",
+          "record_va": "0x1cd0d4",
+          "function_va": "0x2e614",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_check_material_refill",
+          "record_va": "0x1cd0e4",
+          "function_va": "0x9bc50",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_Tnn_retry_process",
+          "record_va": "0x1cd0f4",
+          "function_va": "0x9b928",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_error_clear",
+          "record_va": "0x1cd104",
+          "function_va": "0x9b634",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_start_print",
+          "record_va": "0x1cd114",
+          "function_va": "0x3da64",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_end_print",
+          "record_va": "0x1cd124",
+          "function_va": "0x9b340",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_box_enable_CFS_print",
+          "record_va": "0x1cd134",
+          "function_va": "0x3d034",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_extrusion_all_materials",
+          "record_va": "0x1cd144",
+          "function_va": "0x99fac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_power_loss_restore",
+          "record_va": "0x1cd154",
+          "function_va": "0x99610",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_update_same_material_list",
+          "record_va": "0x1cd164",
+          "function_va": "0x992e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_BOX_SET_CURRENT_BOX_IDLE_MODE",
+          "record_va": "0x1cd174",
+          "function_va": "0x3c44c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "heart_process",
+          "record_va": "0x1cd184",
+          "function_va": "0x98fcc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_make_error",
+          "record_va": "0x1cd194",
+          "function_va": "0x3bc94",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_box_mode_print_when_nozzle_clear",
+          "record_va": "0x1cd1a4",
+          "function_va": "0x1aba78",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_resume_flush",
+          "record_va": "0x1cd1b4",
+          "function_va": "0x97668",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_pause_cut",
+          "record_va": "0x1cd1c4",
+          "function_va": "0x943f0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_resume_box_error_clear",
+          "record_va": "0x1cd1d4",
+          "function_va": "0x3a6f0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_CUT_POS_DETECT",
+          "record_va": "0x1cd1e4",
+          "function_va": "0x935e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_BOX_EXTRUDE_ZLIFT",
+          "record_va": "0x1cd1f4",
+          "function_va": "0x39dac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_BOX_UPDATE_CONNECT",
+          "record_va": "0x1cd204",
+          "function_va": "0x39998",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_show_flush_list",
+          "record_va": "0x1cd214",
+          "function_va": "0x38b24",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "wrapper",
+          "record_va": "0x1cd31c",
+          "function_va": "0x4ca74",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_last_box_info",
+          "record_va": "0x1cdb24",
+          "function_va": "0x1a5fc0",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "box_retract_buffer",
+          "record_va": "0x1cdb34",
+          "function_va": "0x56080",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "send",
+          "record_va": "0x1cdc24",
+          "function_va": "0x384f8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "throw",
+          "record_va": "0x1cdc34",
+          "function_va": "0x2fd30",
+          "c_flags": "0x1"
+        },
+        {
+          "name": "close",
+          "record_va": "0x1cdc44",
+          "function_va": "0x2da24",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0x1cdc64",
+          "function_va": "0x28f3c",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x27e2c",
+      "init_symbol_size": 24,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "BOX_CTRL_CONNECTION_MOTOR_ACTION",
+        "BOX_CUT_HALL_TEST",
+        "BOX_CUT_HALL_ZERO",
+        "BOX_CUT_MATERIAL",
+        "BOX_CUT_POS_DETECT",
+        "BOX_CUT_STATE",
+        "BOX_ERROR_CLEAR",
+        "BOX_ERROR_RESUME_PROCESS",
+        "BOX_GENERATE_FLUSH_ARRAY",
+        "BOX_GET_FILAMENT_SENSOR_STATE",
+        "BOX_GET_FLUSH_LEN",
+        "BOX_GET_FLUSH_VELOCITY_TEST",
+        "BOX_MATERIAL_CHANGE_FLUSH",
+        "BOX_MATERIAL_FLUSH",
+        "BOX_SHOW_FLUSH_LIST",
+        "BOX_TEST_MAKE_ERROR",
+        "CTRL_CONNECTION_MOTOR_ACTION",
+        "CTRL_MATERIAL_MOTOR_ACTION",
+        "CUT_POS_OFFSET",
+        "CutSensor",
+        "ERROR",
+        "ERROR_INDEX",
+        "FILAMENT_ERR",
+        "FLUSH_ARRAY",
+        "FLUSH_LENGTH",
+        "GET_FILAMENT_SENSOR_STATE",
+        "MOTOR_LOAD_ERR",
+        "PyDict_GetItemWithError",
+        "RESUME_BOX_ERROR_CLEAR",
+        "RESUME_FLUSH",
+        "SET_MOTOR_SPEED",
+        "TIMEOUT",
+        "TIMEOUT_LONGER_TIME",
+        "TIMEOUT_LONG_TIME",
+        "TIMEOUT_MAX",
+        "TIMEOUT_SHORT_TIME",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_handle_shutdown",
+        "_serial",
+        "auto_retry_filament_sensor",
+        "auto_retry_filament_sensor_second",
+        "box_filament_err",
+        "box_flush_model_fan_value",
+        "box_retrude_material_filament_err_part",
+        "cal_flush_list",
+        "check_cut_pos_x_max",
+        "check_flush_temp_and_extrude",
+        "check_if_inside_error",
+        "cmd_CUT_POS_DETECT",
+        "cmd_ctrl_connection_motor_action",
+        "cmd_cut_material",
+        "cmd_cut_state",
+        "cmd_error_clear",
+        "cmd_error_resume_process",
+        "cmd_generate_flush_array",
+        "cmd_get_filament_sensor_state",
+        "cmd_get_flush_len",
+        "cmd_get_flush_velocity_test",
+        "cmd_make_error",
+        "cmd_material_change_flush",
+        "cmd_material_flush",
+        "cmd_resume_box_error_clear",
+        "cmd_resume_flush",
+        "cmd_show_flush_list",
+        "cmd_timeout",
+        "communication_ctrl_connection_motor_action",
+        "communication_get_filament_sensor_state",
+        "cut_count",
+        "cut_current",
+        "cut_cycle_index",
+        "cut_err",
+        "cut_extrude_len",
+        "cut_hall_find_test",
+        "cut_hall_find_zero",
+        "cut_hall_move",
+        "cut_hall_test",
+        "cut_hall_zero",
+        "cut_material",
+        "cut_pos_offset",
+        "cut_pos_x",
+        "cut_pos_y",
+        "cut_present",
+        "cut_release_failed",
+        "cut_release_succeed",
+        "cut_retrude_len",
+        "cut_return_failed",
+        "cut_state",
+        "cut_succeed_num",
+        "cut_velocity",
+        "disable_filament_sensor",
+        "e_err_cut_err",
+        "enable_filament_sensor",
+        "error",
+        "error_clear",
+        "error_index",
+        "error_list",
+        "error_next_macro",
+        "error_resume_process",
+        "error_times",
+        "error_tnn",
+        "extruder_filament",
+        "filament",
+        "filament_conflict_check",
+        "filament_detected",
+        "filament_err",
+        "filament_err_retry_process",
+        "filament_err_tighten_up_event",
+        "filament_max_volumetric_speed",
+        "filament_present",
+        "filament_rack",
+        "filament_rack_obj",
+        "filament_sensor",
+        "filament_sensor_enable",
+        "filament_switch_sensor",
+        "filament_useup",
+        "five_way_filament",
+        "flush_array",
+        "flush_cooling_model_fan_value",
+        "flush_cooling_time",
+        "flush_data_matrix",
+        "flush_err",
+        "flush_err_retry_process",
+        "flush_len",
+        "flush_length",
+        "flush_length_list",
+        "flush_max_temp",
+        "flush_model_fan_value",
+        "flush_multiplier",
+        "flush_para",
+        "flush_percent",
+        "flush_temp",
+        "flush_velocity",
+        "flush_velocity_factor",
+        "flush_volume",
+        "flush_volumes_matrix",
+        "flushing_sign",
+        "get_filament_sensor_detect",
+        "get_five_way_sensor_detect",
+        "get_flush_len",
+        "get_flush_length_from_gcode",
+        "get_flush_max_temp",
+        "get_flush_temp",
+        "get_flush_velocity",
+        "get_flushing_volume",
+        "get_gcode_flush_para",
+        "get_heater",
+        "has_flushing_sign",
+        "inside_error",
+        "is_filament_conflict",
+        "is_shutdown",
+        "is_use_ending_material_flush",
+        "key_cut_err",
+        "key_cut_filament_err",
+        "key_cut_pos_err",
+        "key_filament_err",
+        "key_sensor_err",
+        "key_timeout",
+        "last_flush",
+        "last_flush_nozzle_clean_times",
+        "macro_cut_err",
+        "macro_error_list",
+        "macro_flush_err",
+        "material_change_flush",
+        "material_flush",
+        "max_temp_flush",
+        "motor_send_data",
+        "pre_cut_pos_x",
+        "pre_cut_pos_y",
+        "print_end_move_to_cut_err",
+        "print_end_move_to_cut_err_retry_process",
+        "print_flush",
+        "register_buttons",
+        "register_callback",
+        "register_command",
+        "register_endpoint",
+        "register_event_handler",
+        "reset_flushing_sign",
+        "retract_filament_before_cut",
+        "sensor_map",
+        "sensor_state",
+        "sensor_status",
+        "serial485",
+        "set_flushing_sign",
+        "timeout",
+        "timeout_process",
+        "timeout_times",
+        "update_filament_pos"
+      ],
+      "init_disassembled_instructions": 6
+    },
+    {
+      "path": "klippy/extras/filament_rack_wrapper.cpython-39.so",
+      "sha256": "a933059f7425eaee63edff31216702d8bd0450dc605aea99c4ba276352430080",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_filament_rack_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__filament_rack_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyArg_UnpackTuple",
+        "PyBaseObject_Type",
+        "PyBytes_FromStringAndSize",
+        "PyBytes_Type",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyCoro_Type",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NormalizeException",
+        "PyErr_Occurred",
+        "PyErr_SetNone",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyErr_WriteUnraisable",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_Exception",
+        "PyExc_GeneratorExit",
+        "PyExc_ImportError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_RuntimeWarning",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_ValueError",
+        "PyException_SetTraceback",
+        "PyFloat_FromDouble",
+        "PyFloat_FromString",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFunction_Type",
+        "PyGen_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModule",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyList_New",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_Type",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Add",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_Long",
+        "PyNumber_Multiply",
+        "PyNumber_Remainder",
+        "PyNumber_Subtract",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_CallFinalizerFromDealloc",
+        "PyObject_CallFunctionObjArgs",
+        "PyObject_CallObject",
+        "PyObject_ClearWeakRefs",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsSubclass",
+        "PyObject_IsTrue",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SelfIter",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PyRun_StringFlags",
+        "PySequence_Contains",
+        "PySequence_GetSlice",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTraceBack_Type",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_Compare",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_Join",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_SetItem_KnownHash",
+        "_PyGen_Send",
+        "_PyObject_CallFunction_SizeT",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_PyUnicode_Ready",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memcmp@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct_1_genexpr",
+        "__pyx_scope_struct_2_genexpr",
+        "__pyx_scope_struct__send_data"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "__init__",
+          "record_va": "0x3a40c",
+          "function_va": "0x1727c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "init",
+          "record_va": "0x3a41c",
+          "function_va": "0x16d20",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "save",
+          "record_va": "0x3a42c",
+          "function_va": "0x14fa0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x3a43c",
+          "function_va": "0x26b94",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "find_objs",
+          "record_va": "0x3a44c",
+          "function_va": "0xd578",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_button_handler",
+          "record_va": "0x3a45c",
+          "function_va": "0xce18",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "enable_get_filament",
+          "record_va": "0x3a46c",
+          "function_va": "0xa194",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "check_rfid_valid",
+          "record_va": "0x3a47c",
+          "function_va": "0x18c74",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send_data",
+          "record_va": "0x3a48c",
+          "function_va": "0x20f40",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_rack",
+          "record_va": "0x3a49c",
+          "function_va": "0x1388c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_set_cool_temp",
+          "record_va": "0x3a4ac",
+          "function_va": "0x135b0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_status",
+          "record_va": "0x3a4bc",
+          "function_va": "0xc734",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_target_temp",
+          "record_va": "0x3a4cc",
+          "function_va": "0x1b2a0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_target_speed",
+          "record_va": "0x3a4dc",
+          "function_va": "0x1d830",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_material_target_material_type",
+          "record_va": "0x3a4ec",
+          "function_va": "0x1f6a0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "quickly_wait_heating",
+          "record_va": "0x3a4fc",
+          "function_va": "0x22078",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_rack_set_temp",
+          "record_va": "0x3a50c",
+          "function_va": "0x128b0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_rack_pre_flush",
+          "record_va": "0x3a51c",
+          "function_va": "0x1201c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "blow",
+          "record_va": "0x3a52c",
+          "function_va": "0xc554",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cmd_save_fan",
+          "record_va": "0x3a53c",
+          "function_va": "0xbc4c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_restore_fan",
+          "record_va": "0x3a54c",
+          "function_va": "0xb7cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_rack_flush",
+          "record_va": "0x3a55c",
+          "function_va": "0x10f10",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_rack_modify",
+          "record_va": "0x3a56c",
+          "function_va": "0xf2a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_filament_runout_flush",
+          "record_va": "0x3a57c",
+          "function_va": "0xdfe8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send",
+          "record_va": "0x3a744",
+          "function_va": "0xb3f8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "throw",
+          "record_va": "0x3a754",
+          "function_va": "0xa81c",
+          "c_flags": "0x1"
+        },
+        {
+          "name": "close",
+          "record_va": "0x3a764",
+          "function_va": "0xa074",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0x3a784",
+          "function_va": "0x7c74",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x70c0",
+      "init_symbol_size": 24,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "FILAMENT_RACK",
+        "FILAMENT_RACK_FLUSH",
+        "FILAMENT_RACK_MODIFY",
+        "FILAMENT_RACK_PRE_FLUSH",
+        "FILAMENT_RACK_RESTORE_FAN",
+        "FILAMENT_RACK_SAVE_FAN",
+        "FILAMENT_RACK_SET_TEMP",
+        "FILAMENT_RUNOUT_FLUSH",
+        "FilamentRackWrapper",
+        "PyDict_GetItemWithError",
+        "PyInit_filament_rack_wrapper",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_serial",
+        "can_get_filament_rack",
+        "can_get_filament_rack_tmp",
+        "cmd_filament_rack",
+        "cmd_filament_rack_flush",
+        "cmd_filament_rack_modify",
+        "cmd_filament_rack_pre_flush",
+        "cmd_filament_rack_set_temp",
+        "cmd_filament_runout_flush",
+        "enable_get_filament",
+        "error",
+        "filament_max_volumetric_speed",
+        "filament_rack",
+        "filament_rack_data",
+        "flush_cooling_model_fan_value",
+        "flush_fixed_time",
+        "flush_model_fan_value",
+        "get_heater",
+        "is_shutdown",
+        "motor_control",
+        "register_buttons",
+        "register_callback",
+        "register_command",
+        "register_event_handler",
+        "serial485",
+        "timeout"
+      ],
+      "init_disassembled_instructions": 6
+    },
+    {
+      "path": "klippy/extras/motor_control_wrapper.cpython-39.so",
+      "sha256": "387d8c83a812ede4525db8e9b2777c111dc5b2b9a42e0811c1b729ba27aef08b",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_motor_control_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__motor_control_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyArg_UnpackTuple",
+        "PyBaseObject_Type",
+        "PyBool_Type",
+        "PyBytes_FromStringAndSize",
+        "PyBytes_Type",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyCoro_Type",
+        "PyDict_Contains",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NoMemory",
+        "PyErr_NormalizeException",
+        "PyErr_Occurred",
+        "PyErr_Restore",
+        "PyErr_SetNone",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyErr_WriteUnraisable",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_Exception",
+        "PyExc_GeneratorExit",
+        "PyExc_ImportError",
+        "PyExc_IndexError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_RuntimeWarning",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_UnboundLocalError",
+        "PyExc_ValueError",
+        "PyException_SetTraceback",
+        "PyFloat_AsDouble",
+        "PyFloat_FromDouble",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFrozenSet_New",
+        "PyFrozenSet_Type",
+        "PyFunction_Type",
+        "PyGen_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModule",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyIter_Next",
+        "PyList_Append",
+        "PyList_New",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_AsSsize_t",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_FromString",
+        "PyLong_Type",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Add",
+        "PyNumber_And",
+        "PyNumber_Float",
+        "PyNumber_InPlaceAdd",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_Index",
+        "PyNumber_Long",
+        "PyNumber_Multiply",
+        "PyNumber_Remainder",
+        "PyNumber_Subtract",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_CallFinalizerFromDealloc",
+        "PyObject_CallFunctionObjArgs",
+        "PyObject_CallObject",
+        "PyObject_ClearWeakRefs",
+        "PyObject_Dir",
+        "PyObject_Format",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsSubclass",
+        "PyObject_IsTrue",
+        "PyObject_Malloc",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SelfIter",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PyRun_StringFlags",
+        "PySequence_Contains",
+        "PySequence_List",
+        "PySet_Add",
+        "PySet_Clear",
+        "PySet_Discard",
+        "PySet_New",
+        "PySet_Type",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTraceBack_Type",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_Compare",
+        "PyUnicode_Concat",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_New",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_NewPresized",
+        "_PyDict_SetItem_KnownHash",
+        "_PyFloat_FormatAdvancedWriter",
+        "_PyGen_Send",
+        "_PyLong_FormatAdvancedWriter",
+        "_PyObject_CallFunction_SizeT",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_PyUnicodeWriter_Dealloc",
+        "_PyUnicodeWriter_Finish",
+        "_PyUnicodeWriter_Init",
+        "_PyUnicode_FastCopyCharacters",
+        "_PyUnicode_Ready",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memcmp@GLIBC_2.4",
+        "memcpy@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct_10_check_motor_pin_io_restore",
+        "__pyx_scope_struct_11_resend_set_io",
+        "__pyx_scope_struct_12_set_motor_pin_dir",
+        "__pyx_scope_struct_13_set_motor_pin_normal",
+        "__pyx_scope_struct_14_set_z_stall_mode",
+        "__pyx_scope_struct_15_genexpr",
+        "__pyx_scope_struct_16_set_motor_pin",
+        "__pyx_scope_struct_17_genexpr",
+        "__pyx_scope_struct_1_genexpr",
+        "__pyx_scope_struct_2_data_pack_extruder",
+        "__pyx_scope_struct_3_genexpr",
+        "__pyx_scope_struct_4_motor_init",
+        "__pyx_scope_struct_5_check_protection_code",
+        "__pyx_scope_struct_6_motor_stall_mode",
+        "__pyx_scope_struct_7_genexpr",
+        "__pyx_scope_struct_8_check_motor_pin_io",
+        "__pyx_scope_struct_9_resend_set_io",
+        "__pyx_scope_struct__data_pack"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "__init__",
+          "record_va": "0xdd0c0",
+          "function_va": "0x4a4e0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "find_objs",
+          "record_va": "0xdd0d0",
+          "function_va": "0x2aac0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "web_force_stop",
+          "record_va": "0xdd0e0",
+          "function_va": "0x9d4d4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "force_stop",
+          "record_va": "0xdd0f0",
+          "function_va": "0x9dd90",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_build_config",
+          "record_va": "0xdd100",
+          "function_va": "0x2a8fc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "bytes_to_int",
+          "record_va": "0xdd110",
+          "function_va": "0x196ac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "data_pack",
+          "record_va": "0xdd120",
+          "function_va": "0x2a3d4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "data_pack_extruder",
+          "record_va": "0xdd130",
+          "function_va": "0x4e684",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "transparent_send_gcmd",
+          "record_va": "0xdd140",
+          "function_va": "0x296ac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_set485_addr",
+          "record_va": "0xdd150",
+          "function_va": "0x27a5c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_read485_addr",
+          "record_va": "0xdd160",
+          "function_va": "0x50664",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_elec_offset_calibrate",
+          "record_va": "0xdd170",
+          "function_va": "0x53240",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_version",
+          "record_va": "0xdd180",
+          "function_va": "0x55c90",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_reboot",
+          "record_va": "0xdd190",
+          "function_va": "0x57a08",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_encoder_calibrate_official",
+          "record_va": "0xdd1a0",
+          "function_va": "0x59ba8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_boot",
+          "record_va": "0xdd1b0",
+          "function_va": "0x5b91c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_control",
+          "record_va": "0xdd1c0",
+          "function_va": "0x5e1ec",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_protection",
+          "record_va": "0xdd1d0",
+          "function_va": "0x6040c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_get",
+          "record_va": "0xdd1e0",
+          "function_va": "0x63328",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_flash_param",
+          "record_va": "0xdd1f0",
+          "function_va": "0x6b814",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_sys_param",
+          "record_va": "0xdd200",
+          "function_va": "0x73d4c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_read_pin_io",
+          "record_va": "0xdd210",
+          "function_va": "0x263d0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_init",
+          "record_va": "0xdd230",
+          "function_va": "0x449f8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler_x",
+          "record_va": "0xdd240",
+          "function_va": "0x25a28",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler_y",
+          "record_va": "0xdd250",
+          "function_va": "0x2522c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler_z",
+          "record_va": "0xdd260",
+          "function_va": "0x24a34",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler_z1",
+          "record_va": "0xdd270",
+          "function_va": "0x243e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_button_handler_e",
+          "record_va": "0xdd280",
+          "function_va": "0x198c8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_protection_code",
+          "record_va": "0xdd290",
+          "function_va": "0xa7d14",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_status",
+          "record_va": "0xdd2a0",
+          "function_va": "0x19ae8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_reboot",
+          "record_va": "0xdd2b0",
+          "function_va": "0x23e08",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_encoder_calibrate_official",
+          "record_va": "0xdd2c0",
+          "function_va": "0x79de4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_elec_offset_calibrate_all",
+          "record_va": "0xdd2d0",
+          "function_va": "0x23220",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_elec_offset_calibrate",
+          "record_va": "0xdd2e0",
+          "function_va": "0x7b860",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_boot",
+          "record_va": "0xdd2f0",
+          "function_va": "0x22970",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_read485_addr",
+          "record_va": "0xdd300",
+          "function_va": "0x7c6f8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_set485_addr",
+          "record_va": "0xdd310",
+          "function_va": "0x21d68",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_control",
+          "record_va": "0xdd320",
+          "function_va": "0x7df8c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_check_protection_after_home",
+          "record_va": "0xdd330",
+          "function_va": "0x82f8c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_auto_check_protection",
+          "record_va": "0xdd340",
+          "function_va": "0x87b20",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_extruder_clear_err_warn_code",
+          "record_va": "0xdd350",
+          "function_va": "0x8968c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "motor_clear_err_warn_code",
+          "record_va": "0xdd360",
+          "function_va": "0xa9bb8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_get",
+          "record_va": "0xdd370",
+          "function_va": "0x8b4c0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_motor_flash_param",
+          "record_va": "0xdd380",
+          "function_va": "0x90f44",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_flash_param",
+          "record_va": "0xdd390",
+          "function_va": "0x2c3c8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_motor_sys_param",
+          "record_va": "0xdd3a0",
+          "function_va": "0x98d5c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_sys_param",
+          "record_va": "0xdd3b0",
+          "function_va": "0x2b8a4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_version",
+          "record_va": "0xdd3c0",
+          "function_va": "0x9b01c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_stall_mode",
+          "record_va": "0xdd3d0",
+          "function_va": "0xab3fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "motor_check_cut_pos",
+          "record_va": "0xdd3e0",
+          "function_va": "0xbfeb4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_motor_pin_io",
+          "record_va": "0xdd3f0",
+          "function_va": "0xafb9c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "check_motor_pin_io_restore",
+          "record_va": "0xdd400",
+          "function_va": "0xc3328",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "motor_read_all_pin_io_status",
+          "record_va": "0xdd410",
+          "function_va": "0x20e08",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_motor_pin_dir",
+          "record_va": "0xdd420",
+          "function_va": "0x1fc88",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_motor_pin_normal",
+          "record_va": "0xdd430",
+          "function_va": "0x1f560",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_z_stall_mode",
+          "record_va": "0xdd440",
+          "function_va": "0xb2ea0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "set_e_stall_mode",
+          "record_va": "0xdd450",
+          "function_va": "0x9cb48",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "set_motor_pin",
+          "record_va": "0xdd460",
+          "function_va": "0xb8c54",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda7",
+          "record_va": "0xdd498",
+          "function_va": "0x1e058",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda8",
+          "record_va": "0xdd4a8",
+          "function_va": "0x1e384",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda6",
+          "record_va": "0xdd4c4",
+          "function_va": "0x1dd2c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0xdd5ac",
+          "function_va": "0xc00c0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "parsing_response",
+          "record_va": "0xdd680",
+          "function_va": "0x1c7e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda2",
+          "record_va": "0xdd6cc",
+          "function_va": "0x1e818",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_gcmd",
+          "record_va": "0xdd750",
+          "function_va": "0x1d074",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda4",
+          "record_va": "0xdd788",
+          "function_va": "0x1d5c8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "resend_set_io",
+          "record_va": "0xdd7a8",
+          "function_va": "0xacd04",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda5",
+          "record_va": "0xdd7b8",
+          "function_va": "0x1d8f0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "resend_set_io",
+          "record_va": "0xdd814",
+          "function_va": "0xb12ec",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send",
+          "record_va": "0xdd8e4",
+          "function_va": "0x1e61c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "throw",
+          "record_va": "0xdd8f4",
+          "function_va": "0x1945c",
+          "c_flags": "0x1"
+        },
+        {
+          "name": "close",
+          "record_va": "0xdd904",
+          "function_va": "0x184c4",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0xdd924",
+          "function_va": "0x13d5c",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x12bac",
+      "init_symbol_size": 24,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "ERR_NUM_EXCESSIVE_POS_TRACKING_ERROR",
+        "ERR_NUM_MCU_OVER_HEATING",
+        "ERR_NUM_MOTOR_CHECK_MotorPhaseNotConnected",
+        "ERR_NUM_MOTOR_CHECK_MotorPhaseResistanceDifferent",
+        "ERR_NUM_MOTOR_CHECK_OtherErr",
+        "ERR_NUM_MOTOR_CHECK_UnStable",
+        "ERR_NUM_MOTOR_CHECK_ValueAbnormal",
+        "ERR_NUM_MOTOR_POWER_SUPPLY_TOO_LOW",
+        "MOTOR_AUTO_CHECK_PROTECTION",
+        "MOTOR_BOOT",
+        "MOTOR_CANCEL_PRINT",
+        "MOTOR_CHECK_CUT_POS",
+        "MOTOR_CHECK_PROTECTION_AFTER_HOME",
+        "MOTOR_CLEAR_ERR_WARN_CODE",
+        "MOTOR_CONTROL",
+        "MOTOR_ELEC_OFFSET_CALIBRATE",
+        "MOTOR_ELEC_OFFSET_CALIBRATE_ALL",
+        "MOTOR_ENCODER_CALIBRATE_OFFICIAL",
+        "MOTOR_FLASH_PARAM",
+        "MOTOR_GET",
+        "MOTOR_NAME_TO_NUM",
+        "MOTOR_NUM",
+        "MOTOR_NUM_TO_IO_ADDR",
+        "MOTOR_NUM_TO_NAME",
+        "MOTOR_READ_ADDR",
+        "MOTOR_READ_ALL_PIN_IO",
+        "MOTOR_READ_PIN_IO",
+        "MOTOR_REBOOT",
+        "MOTOR_SET_ADDR",
+        "MOTOR_STALL_MODE",
+        "MOTOR_SYS_PARAM",
+        "MOTOR_VERIFY_SYS_PARAM",
+        "MOTOR_VERSION",
+        "MotorFlashParam",
+        "Motor_Addr",
+        "Motor_Control",
+        "Motor_cmd",
+        "PyDict_GetItemWithError",
+        "PyInit_motor_control_wrapper",
+        "TIMEOUT_LONGER_TIME_MS",
+        "TIMEOUT_LONG_TIME_MS",
+        "TIMEOUT_MAX",
+        "TIMEOUT_SHORT_TIME_MS",
+        "TIMEOUT_TIME",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_handle_shutdown",
+        "_motor_flash_param",
+        "_motor_sys_param",
+        "_respond_error",
+        "check_cut_pos_x_max",
+        "check_motor_pin_io",
+        "check_motor_pin_io_restore",
+        "check_protection_code",
+        "controller_motor_ripple_compensator_en",
+        "controller_motor_ripple_compensator_sin_coeffs_0_term_A",
+        "controller_motor_ripple_compensator_sin_coeffs_0_term_n",
+        "controller_motor_ripple_compensator_sin_coeffs_0_term_phi",
+        "controller_motor_ripple_compensator_sin_coeffs_1_term_A",
+        "controller_motor_ripple_compensator_sin_coeffs_1_term_n",
+        "controller_motor_ripple_compensator_sin_coeffs_1_term_phi",
+        "controller_motor_ripple_compensator_sin_coeffs_2_term_A",
+        "controller_motor_ripple_compensator_sin_coeffs_2_term_n",
+        "controller_motor_ripple_compensator_sin_coeffs_2_term_phi",
+        "cut_min_pos_x",
+        "cut_pos_offset",
+        "cut_pos_x",
+        "cut_present",
+        "cut_state",
+        "error",
+        "error_code",
+        "error_code_flag",
+        "filament_present",
+        "filament_switch_sensor",
+        "get_mcu",
+        "get_printer_mcu",
+        "is_check_cut_pos_start",
+        "key_cut_filament_err",
+        "key_cut_pos_err",
+        "mcu_param_HSE_hz",
+        "mcu_param_input_pulse_counter_filter_level",
+        "mcu_param_input_pulse_counter_trigger_mode",
+        "mcu_param_sysclk_hz",
+        "mcu_param_uart_baudrate",
+        "motor_",
+        "motor_addr",
+        "motor_addr_list",
+        "motor_auto_check_protection",
+        "motor_auto_check_protection_help",
+        "motor_boot",
+        "motor_boot_help",
+        "motor_check_cut_pos",
+        "motor_check_cut_pos_help",
+        "motor_check_protection_after_home",
+        "motor_check_protection_after_home_help",
+        "motor_clear_err_warn_code",
+        "motor_clear_err_warn_code_help",
+        "motor_control",
+        "motor_control_help",
+        "motor_dir_pin_name_info_list",
+        "motor_dir_pin_name_list",
+        "motor_dir_step_pin_name",
+        "motor_e_stall",
+        "motor_elec_offset_calibrate",
+        "motor_elec_offset_calibrate_all",
+        "motor_elec_offset_calibrate_all_help",
+        "motor_elec_offset_calibrate_help",
+        "motor_encoder_calibrate_official",
+        "motor_encoder_calibrate_official_help",
+        "motor_error_code",
+        "motor_error_dict",
+        "motor_extruder_boot",
+        "motor_extruder_clear_err_warn_code",
+        "motor_extruder_control",
+        "motor_extruder_elec_offset_calibrate",
+        "motor_extruder_encoder_calibrate_official",
+        "motor_extruder_flash_param",
+        "motor_extruder_get",
+        "motor_extruder_protection",
+        "motor_extruder_read485_addr",
+        "motor_extruder_reboot",
+        "motor_extruder_set485_addr",
+        "motor_extruder_set_addr_gcmd",
+        "motor_extruder_sys_param",
+        "motor_extruder_version",
+        "motor_flash_param",
+        "motor_flash_param_help",
+        "motor_get",
+        "motor_get_help",
+        "motor_init",
+        "motor_model",
+        "motor_model_list",
+        "motor_num_list",
+        "motor_num_set",
+        "motor_param_B",
+        "motor_param_J",
+        "motor_param_Ke",
+        "motor_param_Kt",
+        "motor_param_L",
+        "motor_param_R",
+        "motor_param_mass",
+        "motor_param_maximum_holding_torque",
+        "motor_param_phase_nums",
+        "motor_param_pole_pair",
+        "motor_param_power_supply",
+        "motor_param_rated_current",
+        "motor_param_rated_voltage",
+        "motor_param_stepping_angle_degree",
+        "motor_params_table",
+        "motor_phase_check_param_motor_resistance_tolerance_standar_percent",
+        "motor_phase_check_param_run_on_startup",
+        "motor_pin_name_info",
+        "motor_pin_name_list",
+        "motor_read485_addr",
+        "motor_read485_addr_help",
+        "motor_read_all_pin_io_status",
+        "motor_read_all_pin_io_status_help",
+        "motor_read_pin_io",
+        "motor_read_pin_io_help",
+        "motor_ready",
+        "motor_reboot",
+        "motor_reboot_help",
+        "motor_send_data",
+        "motor_set485_addr",
+        "motor_set485_addr_help",
+        "motor_set_addr_gcmd",
+        "motor_stall_mode",
+        "motor_stall_mode_help",
+        "motor_stall_pin_name",
+        "motor_stall_pin_name_list",
+        "motor_stall_valid_num",
+        "motor_status",
+        "motor_step_pin_name_info_list",
+        "motor_step_pin_name_list",
+        "motor_sys_param",
+        "motor_sys_param_help",
+        "motor_valid_addr_list",
+        "motor_version",
+        "motor_version_help",
+        "motor_warning_code",
+        "motor_warning_dict",
+        "motor_x_dir",
+        "motor_x_dir_info",
+        "motor_x_stall",
+        "motor_x_step",
+        "motor_x_step_info",
+        "motor_y_dir",
+        "motor_y_dir_info",
+        "motor_y_stall",
+        "motor_y_step",
+        "motor_y_step_info",
+        "motor_z1_dir",
+        "motor_z1_dir_info",
+        "motor_z1_stall",
+        "motor_z1_step",
+        "motor_z1_step_info",
+        "motor_z_dir",
+        "motor_z_dir_info",
+        "motor_z_stall",
+        "motor_z_step",
+        "motor_z_step_info",
+        "nozzle_mcu",
+        "position_max_cut_x",
+        "position_min_cut_x",
+        "protection",
+        "protection_err_code_backup",
+        "protection_param_encoder_mutation_coefficient_lower",
+        "protection_param_encoder_mutation_coefficient_upper",
+        "protection_param_err_code_mask",
+        "protection_param_mcu_temp_max",
+        "protection_param_pos_over_limit_max_rad",
+        "protection_param_pos_over_limit_min_rad",
+        "protection_param_power_voltage_min",
+        "protection_param_protect_en",
+        "protection_param_protect_report",
+        "protection_param_prt_cmd_mutation_turn",
+        "protection_param_prt_continuous_cur_A",
+        "protection_param_prt_continuous_time_s",
+        "protection_param_prt_over_speed_rad_s",
+        "protection_param_prt_over_speed_time_s",
+        "protection_param_prt_peak_cur_A",
+        "protection_param_prt_track_err_time",
+        "protection_param_prt_track_max_err",
+        "protection_param_warning_code_mask",
+        "protection_ver",
+        "protection_warning_code_backup",
+        "register_buttons",
+        "register_command",
+        "register_config_callback",
+        "register_endpoint",
+        "register_event_handler",
+        "register_lookahead_callback",
+        "set_motor_pin",
+        "set_motor_pin_dir",
+        "set_motor_pin_normal",
+        "timeout",
+        "z_align"
+      ],
+      "init_disassembled_instructions": 6
+    },
+    {
+      "path": "klippy/extras/prtouch_v2_wrapper.cpython-39.so",
+      "sha256": "4e7237ce1a50d2543b0a76a06ece55823c6a9a65f07db0f733d6acc635ca27de",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_prtouch_v2_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__prtouch_v2_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyBaseObject_Type",
+        "PyBytes_FromStringAndSize",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NoMemory",
+        "PyErr_Occurred",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_ImportError",
+        "PyExc_IndexError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_UnboundLocalError",
+        "PyExc_ValueError",
+        "PyExc_ZeroDivisionError",
+        "PyFloat_FromDouble",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFunction_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyList_Append",
+        "PyList_New",
+        "PyList_Sort",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_AsSsize_t",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_Type",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Absolute",
+        "PyNumber_Add",
+        "PyNumber_And",
+        "PyNumber_InPlaceAdd",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_InPlaceTrueDivide",
+        "PyNumber_Index",
+        "PyNumber_Long",
+        "PyNumber_Multiply",
+        "PyNumber_Negative",
+        "PyNumber_Power",
+        "PyNumber_Remainder",
+        "PyNumber_Subtract",
+        "PyNumber_TrueDivide",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_ClearWeakRefs",
+        "PyObject_DelItem",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsTrue",
+        "PyObject_Malloc",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PySequence_Contains",
+        "PySequence_List",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_Compare",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_SetItem_KnownHash",
+        "_PyLong_Copy",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_PyUnicode_Ready",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memcmp@GLIBC_2.4",
+        "raise@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct__correct_bed_mesh_data"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "__init__",
+          "record_va": "0x10f24c",
+          "function_va": "0x52a50",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_build_step_config",
+          "record_va": "0x10f25c",
+          "function_va": "0x71be0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_build_pres_config",
+          "record_va": "0x10f26c",
+          "function_va": "0x43e08",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_handle_step_debug_prtouch",
+          "record_va": "0x10f27c",
+          "function_va": "0x41684",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_result_run_step_prtouch",
+          "record_va": "0x10f28c",
+          "function_va": "0x54008",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_pres_debug_prtouch",
+          "record_va": "0x10f29c",
+          "function_va": "0x41348",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_result_run_pres_prtouch",
+          "record_va": "0x10f2ac",
+          "function_va": "0x54b04",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_result_read_pres_prtouch",
+          "record_va": "0x10f2bc",
+          "function_va": "0x19d14",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_mcu",
+          "record_va": "0x10f2cc",
+          "function_va": "0x1382c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_position_endstop",
+          "record_va": "0x10f2dc",
+          "function_va": "0x135e0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "add_stepper",
+          "record_va": "0x10f2ec",
+          "function_va": "0x41010",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_steppers",
+          "record_va": "0x10f2fc",
+          "function_va": "0x141bc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "home_start",
+          "record_va": "0x10f30c",
+          "function_va": "0x146fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "home_wait",
+          "record_va": "0x10f31c",
+          "function_va": "0x14a3c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "multi_probe_begin",
+          "record_va": "0x10f32c",
+          "function_va": "0x13050",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "multi_probe_end",
+          "record_va": "0x10f33c",
+          "function_va": "0x13054",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "query_endstop",
+          "record_va": "0x10f34c",
+          "function_va": "0x14bd4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_prepare",
+          "record_va": "0x10f35c",
+          "function_va": "0x14d6c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_finish",
+          "record_va": "0x10f36c",
+          "function_va": "0x14f04",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "print_msg",
+          "record_va": "0x10f37c",
+          "function_va": "0x40a84",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "print_ary",
+          "record_va": "0x10f38c",
+          "function_va": "0x17104",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "print_res",
+          "record_va": "0x10f39c",
+          "function_va": "0x3f388",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "ck_and_raise_error",
+          "record_va": "0x10f3ac",
+          "function_va": "0x3cdec",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send_wave_tri",
+          "record_va": "0x10f3bc",
+          "function_va": "0x17ad0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "delay_s",
+          "record_va": "0x10f3cc",
+          "function_va": "0x3b244",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_linear2",
+          "record_va": "0x10f3dc",
+          "function_va": "0x3a9e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "ck_g28ed",
+          "record_va": "0x10f3ec",
+          "function_va": "0x39e74",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "set_step_par",
+          "record_va": "0x10f3fc",
+          "function_va": "0x143a0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "enable_steps",
+          "record_va": "0x10f40c",
+          "function_va": "0x39acc",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "disable_steps",
+          "record_va": "0x10f41c",
+          "function_va": "0x38d08",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "move",
+          "record_va": "0x10f42c",
+          "function_va": "0x37cac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_fan_speed",
+          "record_va": "0x10f43c",
+          "function_va": "0x371f4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_hot_temps",
+          "record_va": "0x10f44c",
+          "function_va": "0x36154",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "set_bed_temps",
+          "record_va": "0x10f45c",
+          "function_va": "0x354d8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "shake_motor",
+          "record_va": "0x10f46c",
+          "function_va": "0x34a1c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "quick_shake_motor",
+          "record_va": "0x10f47c",
+          "function_va": "0x328cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "ck_and_manual_get_step",
+          "record_va": "0x10f48c",
+          "function_va": "0x56d60",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "ck_and_manual_get_pres",
+          "record_va": "0x10f49c",
+          "function_va": "0x59328",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_valid_ch",
+          "record_va": "0x10f4ac",
+          "function_va": "0xf7e9c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cal_tri_data",
+          "record_va": "0x10f4bc",
+          "function_va": "0x7c988",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_step_cnts",
+          "record_va": "0x10f4cc",
+          "function_va": "0x30d20",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_best_rdy_z",
+          "record_va": "0x10f4dc",
+          "function_va": "0x18e2c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_mm_per_step",
+          "record_va": "0x10f4ec",
+          "function_va": "0x2feec",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "run_to_next",
+          "record_va": "0x10f4fc",
+          "function_va": "0x2f1d8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "env_self_check",
+          "record_va": "0x10f50c",
+          "function_va": "0x9fa30",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_ready",
+          "record_va": "0x10f51c",
+          "function_va": "0x2e1e0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "report_run_dis",
+          "record_va": "0x10f52c",
+          "function_va": "0x14550",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "safe_move_z",
+          "record_va": "0x10f53c",
+          "function_va": "0x2c2cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "run_step_prtouch",
+          "record_va": "0x10f54c",
+          "function_va": "0xb0e30",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "correct_bed_mesh_data",
+          "record_va": "0x10f55c",
+          "function_va": "0x28ef8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "bed_mesh_post_proc",
+          "record_va": "0x10f56c",
+          "function_va": "0xbaa04",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_bed_mesh",
+          "record_va": "0x10f57c",
+          "function_va": "0x6c530",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "clear_nozzle",
+          "record_va": "0x10f58c",
+          "function_va": "0xc1d3c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "run_G28_Z",
+          "record_va": "0x10f59c",
+          "function_va": "0xdd9bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "run_re_g29s",
+          "record_va": "0x10f5ac",
+          "function_va": "0x261c8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "run_G29_Z",
+          "record_va": "0x10f5bc",
+          "function_va": "0xeb468",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cmd_READ_PRES",
+          "record_va": "0x10f5cc",
+          "function_va": "0x5c530",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_SWAP",
+          "record_va": "0x10f5dc",
+          "function_va": "0x1ec8c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_DEAL_AVGS",
+          "record_va": "0x10f5ec",
+          "function_va": "0x1dc60",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_NOZZLE_CLEAR",
+          "record_va": "0x10f5fc",
+          "function_va": "0x1d5a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_CHECK_BED_MESH",
+          "record_va": "0x10f60c",
+          "function_va": "0x1c914",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_START_STEP_PRTOUCH",
+          "record_va": "0x10f61c",
+          "function_va": "0x1c598",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_PRTOUCH_READY",
+          "record_va": "0x10f62c",
+          "function_va": "0x1ade0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_SAFE_MOVE_Z",
+          "record_va": "0x10f63c",
+          "function_va": "0x196a4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_ACCURATE_HOME_Z",
+          "record_va": "0x10f64c",
+          "function_va": "0x1ab04",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_SAFE_DOWN_Z",
+          "record_va": "0x10f65c",
+          "function_va": "0x66cf8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TRIG_TEST",
+          "record_va": "0x10f66c",
+          "function_va": "0x1a744",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TRIG_BED_TEST",
+          "record_va": "0x10f67c",
+          "function_va": "0xf5954",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_SELF_CHECK_PRTOUCH",
+          "record_va": "0x10f68c",
+          "function_va": "0x1a000",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_PRTH",
+          "record_va": "0x10f69c",
+          "function_va": "0x1509c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "change_hot_min_temp",
+          "record_va": "0x10f6ac",
+          "function_va": "0x15240",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_correct_check",
+          "record_va": "0x10f78c",
+          "function_va": "0x27a78",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_correct_bed_mesh_one_data",
+          "record_va": "0x10f79c",
+          "function_va": "0x28450",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0x10f9d8",
+          "function_va": "0x11948",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x10e08",
+      "init_symbol_size": 24,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "PROBE_READY",
+        "PRTOUCH_MOVE",
+        "PRTOUCH_READY",
+        "PRTouchEndstopWrapper",
+        "PR_ERR_CODE_G28_Z_DETECTION_TIMEOUT",
+        "PR_ERR_CODE_PRES_READ_DATA_TIMEOUT",
+        "PyDict_GetItemWithError",
+        "PyInit_prtouch_v2_wrapper",
+        "RAISE_ERROR",
+        "RE_PROBE_POINT",
+        "RUN_STEP_PRTOUCH",
+        "SELF_CHECK_PRTOUCH",
+        "SHAKE_MOTOR",
+        "START_STEP_PRTOUCH",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_handle_pres_debug_prtouch",
+        "_handle_result_read_pres_prtouch",
+        "_handle_result_run_pres_prtouch",
+        "_handle_result_run_step_prtouch",
+        "_handle_step_debug_prtouch",
+        "ck_and_raise_error",
+        "ck_pres_error_cnt",
+        "ck_step_error_cnt",
+        "cmd_PRTOUCH_READY",
+        "cmd_PRTOUCH_READY_help",
+        "cmd_SELF_CHECK_PRTOUCH",
+        "cmd_SELF_CHECK_PRTOUCH_help",
+        "cmd_START_STEP_PRTOUCH",
+        "cmd_START_STEP_PRTOUCH_help",
+        "command_error",
+        "deal_avgs_prtouch_cmd",
+        "debug_prtouch",
+        "error_num",
+        "fast_probe",
+        "get_mcu",
+        "heater",
+        "heater_bed",
+        "heater_fan",
+        "heater_hot",
+        "heaters",
+        "is_motor_enabled",
+        "is_shutdown",
+        "jump_probe_ready",
+        "motor_disable",
+        "motor_enable",
+        "multi_probe_begin",
+        "multi_probe_end",
+        "pheaters",
+        "pres_mcu",
+        "probe",
+        "probe_finish",
+        "probe_helper",
+        "probe_min_3err",
+        "probe_prepare",
+        "probe_ready",
+        "prtouch",
+        "prtouch_shake_check_error",
+        "quick_shake_motor",
+        "read_pres_prtouch_cmd",
+        "read_swap_prtouch_cmd",
+        "recored_Coarse_Probe_mm",
+        "register_command",
+        "register_config_callback",
+        "register_response",
+        "result_read_pres_prtouch",
+        "result_run_pres_prtouch",
+        "result_run_step_prtouch",
+        "run_step_prtouch",
+        "run_step_prtouch_flag",
+        "shake_motor",
+        "start_pres_prtouch_cmd",
+        "start_step_prtouch_cmd",
+        "static_check_error_state",
+        "step_mcu",
+        "write_swap_prtouch_cmd"
+      ],
+      "init_disassembled_instructions": 6
+    },
+    {
+      "path": "klippy/extras/prtouch_v3_wrapper.cpython-39.so",
+      "sha256": "a0c2503d81c36981452671ff5132e3ff3db0c73f702d1561a88032def20264b9",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_prtouch_v3_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__prtouch_v3_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyArg_UnpackTuple",
+        "PyBaseObject_Type",
+        "PyBool_Type",
+        "PyBytes_FromStringAndSize",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyCoro_Type",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_Items",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NoMemory",
+        "PyErr_NormalizeException",
+        "PyErr_Occurred",
+        "PyErr_SetNone",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyErr_WriteUnraisable",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_Exception",
+        "PyExc_GeneratorExit",
+        "PyExc_ImportError",
+        "PyExc_IndexError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_RuntimeWarning",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_UnboundLocalError",
+        "PyExc_ValueError",
+        "PyExc_ZeroDivisionError",
+        "PyException_SetTraceback",
+        "PyFloat_FromDouble",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFunction_Type",
+        "PyGen_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModule",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyList_Append",
+        "PyList_New",
+        "PyList_Sort",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_AsSsize_t",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_FromString",
+        "PyLong_Type",
+        "PyMapping_Keys",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Absolute",
+        "PyNumber_Add",
+        "PyNumber_And",
+        "PyNumber_Float",
+        "PyNumber_FloorDivide",
+        "PyNumber_InPlaceAdd",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_Index",
+        "PyNumber_Long",
+        "PyNumber_Lshift",
+        "PyNumber_Multiply",
+        "PyNumber_Negative",
+        "PyNumber_Positive",
+        "PyNumber_Power",
+        "PyNumber_Remainder",
+        "PyNumber_Rshift",
+        "PyNumber_Subtract",
+        "PyNumber_TrueDivide",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_CallFinalizerFromDealloc",
+        "PyObject_CallFunctionObjArgs",
+        "PyObject_CallObject",
+        "PyObject_ClearWeakRefs",
+        "PyObject_DelItem",
+        "PyObject_Format",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsSubclass",
+        "PyObject_IsTrue",
+        "PyObject_Malloc",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SelfIter",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PyRun_StringFlags",
+        "PySequence_Contains",
+        "PySequence_GetItem",
+        "PySequence_List",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTraceBack_Type",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_AsUTF8String",
+        "PyUnicode_Compare",
+        "PyUnicode_Concat",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_Join",
+        "PyUnicode_New",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_SetItem_KnownHash",
+        "_PyGen_Send",
+        "_PyList_Extend",
+        "_PyLong_Copy",
+        "_PyObject_CallFunction_SizeT",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_PyUnicode_FastCopyCharacters",
+        "_PyUnicode_Ready",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memcmp@GLIBC_2.4",
+        "memcpy@GLIBC_2.4",
+        "memmove@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct_1_cmd_READ_PRES",
+        "__pyx_scope_struct_2_cmd_READ_PRES_PA",
+        "__pyx_scope_struct_3_get_bst_zoft",
+        "__pyx_scope_struct_4___init__",
+        "__pyx_scope_struct_5_probe_outlier_check",
+        "__pyx_scope_struct_6_genexpr",
+        "__pyx_scope_struct_7_cmd_SAFE_MOVE_Z",
+        "__pyx_scope_struct_8_cmd_BED_MESH_CALIBRATE",
+        "__pyx_scope_struct___handle_resault"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "__init__",
+          "record_va": "0x129a08",
+          "function_va": "0x10a7dc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_build_config",
+          "record_va": "0x129a18",
+          "function_va": "0x77a08",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_handle_resault",
+          "record_va": "0x129a28",
+          "function_va": "0x75558",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_bst_time",
+          "record_va": "0x129a38",
+          "function_va": "0x9c154",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "cmd_READ_PRES",
+          "record_va": "0x129a48",
+          "function_va": "0x7b258",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_READ_PRES_PA",
+          "record_va": "0x129a58",
+          "function_va": "0x7d258",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_PRES_AMPLITUDE",
+          "record_va": "0x129a68",
+          "function_va": "0x82764",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_PRES",
+          "record_va": "0x129a78",
+          "function_va": "0x84390",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x129a88",
+          "function_va": "0x7130c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "build_config",
+          "record_va": "0x129a98",
+          "function_va": "0x86784",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "get_bst_zoft",
+          "record_va": "0x129aa8",
+          "function_va": "0x6ffa8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x129ab8",
+          "function_va": "0x10ee3c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_build_config",
+          "record_va": "0x129ac8",
+          "function_va": "0x6d3c0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_handle_resault",
+          "record_va": "0x129ad8",
+          "function_va": "0x6c5e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_PRES_CHECK",
+          "record_va": "0x129ae8",
+          "function_va": "0x896a4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_WAVE_APAX",
+          "record_va": "0x129af8",
+          "function_va": "0x8c6c4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_AUTO_APAX",
+          "record_va": "0x129b08",
+          "function_va": "0xbd2d0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_APAX",
+          "record_va": "0x129b18",
+          "function_va": "0x650c4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x129b28",
+          "function_va": "0x6400c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_build_config",
+          "record_va": "0x129b38",
+          "function_va": "0x56d14",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_handle_homing_move_begin",
+          "record_va": "0x129b48",
+          "function_va": "0x19898",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_homing_move_end",
+          "record_va": "0x129b58",
+          "function_va": "0x558fc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_home_rails_begin",
+          "record_va": "0x129b68",
+          "function_va": "0x51ba0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_home_rails_end",
+          "record_va": "0x129b78",
+          "function_va": "0x50728",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_handle_motor_off",
+          "record_va": "0x129b88",
+          "function_va": "0x1a124",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "multi_probe_begin",
+          "record_va": "0x129b98",
+          "function_va": "0x50054",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "probe_prepare",
+          "record_va": "0x129ba8",
+          "function_va": "0x8db44",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_finish",
+          "record_va": "0x129bb8",
+          "function_va": "0x4fc68",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_outlier_check",
+          "record_va": "0x129bc8",
+          "function_va": "0xd85d8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "multi_probe_end",
+          "record_va": "0x129bd8",
+          "function_va": "0x4c80c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "disturb_ctl",
+          "record_va": "0x129be8",
+          "function_va": "0x4b3e8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_status",
+          "record_va": "0x129bf8",
+          "function_va": "0x4ab38",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "unzip_data",
+          "record_va": "0x129c08",
+          "function_va": "0x11031c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_temperature_compensate",
+          "record_va": "0x129c18",
+          "function_va": "0x1c1f8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_temp_compensate",
+          "record_va": "0x129c28",
+          "function_va": "0x19d50",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "run_script_from_command",
+          "record_va": "0x129c38",
+          "function_va": "0x4a730",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "delay_s",
+          "record_va": "0x129c48",
+          "function_va": "0x4a1a8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "print_msg",
+          "record_va": "0x129c58",
+          "function_va": "0x499ac",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "check_reise",
+          "record_va": "0x129c68",
+          "function_va": "0x110588",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "wait_moves",
+          "record_va": "0x129c78",
+          "function_va": "0x48030",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "gcode_move",
+          "record_va": "0x129c88",
+          "function_va": "0x47690",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "calc_z",
+          "record_va": "0x129c98",
+          "function_va": "0x468cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "prec_get_zeor_z",
+          "record_va": "0x129ca8",
+          "function_va": "0x45844",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_SET_TEMP_NOT_LINEAR",
+          "record_va": "0x129cb8",
+          "function_va": "0x1df48",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_BED_MESH_CAL",
+          "record_va": "0x129cc8",
+          "function_va": "0x3eccc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_REPROBE",
+          "record_va": "0x129cd8",
+          "function_va": "0x3d548",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_SWAP",
+          "record_va": "0x129ce8",
+          "function_va": "0x349d0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_NOZZLE_CLEAR",
+          "record_va": "0x129cf8",
+          "function_va": "0x3397c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_SAFE_MOVE_Z",
+          "record_va": "0x129d08",
+          "function_va": "0x8efe8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_BED_MESH_CALIBRATE",
+          "record_va": "0x129d18",
+          "function_va": "0x10567c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_BED_MESH_PROFILE",
+          "record_va": "0x129d28",
+          "function_va": "0x1fc4c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_TEST_PRTOUCH",
+          "record_va": "0x129d38",
+          "function_va": "0x1f30c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_NEXT_HOMEZ_NACCU",
+          "record_va": "0x129d48",
+          "function_va": "0x19f74",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda10",
+          "record_va": "0x129d70",
+          "function_va": "0x1c698",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda11",
+          "record_va": "0x129d80",
+          "function_va": "0x1c5a4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda8",
+          "record_va": "0x129e48",
+          "function_va": "0x19a40",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda4",
+          "record_va": "0x129eac",
+          "function_va": "0x196e4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda5",
+          "record_va": "0x129ebc",
+          "function_va": "0x18d58",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda6",
+          "record_va": "0x129ecc",
+          "function_va": "0x16bc4",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "lambda7",
+          "record_va": "0x129edc",
+          "function_va": "0x570e0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda3",
+          "record_va": "0x129f10",
+          "function_va": "0x1bc60",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda",
+          "record_va": "0x129f54",
+          "function_va": "0x7232c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "lambda1",
+          "record_va": "0x129f70",
+          "function_va": "0x71e9c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "lambda2",
+          "record_va": "0x129f8c",
+          "function_va": "0x7190c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "syn_probe",
+          "record_va": "0x129fe4",
+          "function_va": "0x2705c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "exten_matx",
+          "record_va": "0x12a00c",
+          "function_va": "0x4e150",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cal_bst_probe_z",
+          "record_va": "0x12a028",
+          "function_va": "0x1a2cc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "probe_abnormal_retry",
+          "record_va": "0x12a038",
+          "function_va": "0x2238c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cal_bst_probe_z",
+          "record_va": "0x12a048",
+          "function_va": "0x1a464",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send",
+          "record_va": "0x12a16c",
+          "function_va": "0x1e5f4",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "throw",
+          "record_va": "0x12a17c",
+          "function_va": "0x1b33c",
+          "c_flags": "0x1"
+        },
+        {
+          "name": "close",
+          "record_va": "0x12a18c",
+          "function_va": "0x18ab0",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0x12a1ac",
+          "function_va": "0x14b28",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x13d04",
+      "init_symbol_size": 24,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "CUT_CONT",
+        "ERROR",
+        "G28_RETRY_TIMEOUT",
+        "G29_PROBE",
+        "MCU_endstop",
+        "PROBE",
+        "PROBE_PRES_INFO",
+        "PROBE_SPEED",
+        "PROBE_STEP_INFO",
+        "PRTOUCH_MOVE",
+        "PRTOUCH_V3_VERSION",
+        "PRTouchEndstopWrapper",
+        "PR_ERR_CODE_G28_Z_DETECTION_TIMEOUT",
+        "PrtouchApax",
+        "PrtouchPres",
+        "PrtouchStep",
+        "PyDict_GetItemWithError",
+        "PyInit_prtouch_v3_wrapper",
+        "SYN_PROBE",
+        "TEST_PRTOUCH",
+        "TEST_REPROBE",
+        "ValueError",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_handle_motor_off",
+        "bed_mesh_probe_finalize",
+        "cal_bst_probe_z",
+        "clr_probe_pos",
+        "cmd_PROBE_ACCURACY",
+        "cmd_TEST_PRTOUCH",
+        "cmd_TEST_REPROBE",
+        "cmd_TEST_REPROBE_help",
+        "command_error",
+        "cut_cont",
+        "error",
+        "get_heater",
+        "get_probed_matrix",
+        "heater",
+        "heater_fan",
+        "heaters",
+        "home_probedata",
+        "is_shutdown",
+        "manual_probe",
+        "mcu_freq",
+        "mcu_probe",
+        "mcu_to_commanded_position",
+        "multi_probe_begin",
+        "multi_probe_end",
+        "probe",
+        "probe_abnormal_retry",
+        "probe_count",
+        "probe_finish",
+        "probe_helper",
+        "probe_offsets",
+        "probe_outlier_check",
+        "probe_points",
+        "probe_pos",
+        "probe_prepare",
+        "probe_z",
+        "probed_matrix",
+        "probes",
+        "prth_clr_probe_pos",
+        "prtouch",
+        "prtouch_clr_cnt",
+        "prtouch_clr_sped",
+        "prtouch_state",
+        "register_callback",
+        "register_command",
+        "register_config_callback",
+        "register_event_handler",
+        "register_response",
+        "resault_prtouch_apax",
+        "resault_prtouch_pres",
+        "run_probe",
+        "syn_probe",
+        "verify_no_manual_probe"
+      ],
+      "init_disassembled_instructions": 6
+    },
+    {
+      "path": "klippy/extras/serial_485_wrapper.cpython-39.so",
+      "sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806",
+      "needed": [
+        "libc.so.6",
+        "libpthread.so.0",
+        "libpython3.9.so.1.0",
+        "librt.so.1"
+      ],
+      "exports": [
+        "PyInit_serial_485_wrapper",
+        "__bss_end__",
+        "__bss_start",
+        "__bss_start__",
+        "__end__",
+        "__pyx_module_is_main_extras__serial_485_wrapper",
+        "_bss_end__",
+        "_edata",
+        "_end"
+      ],
+      "imports": [
+        "PyArg_UnpackTuple",
+        "PyBaseObject_Type",
+        "PyBytes_FromStringAndSize",
+        "PyCFunction_Type",
+        "PyCode_New",
+        "PyCoro_Type",
+        "PyDict_GetItemString",
+        "PyDict_GetItemWithError",
+        "PyDict_New",
+        "PyDict_Next",
+        "PyDict_SetItem",
+        "PyDict_SetItemString",
+        "PyDict_Size",
+        "PyDict_Type",
+        "PyErr_Clear",
+        "PyErr_ExceptionMatches",
+        "PyErr_Format",
+        "PyErr_GivenExceptionMatches",
+        "PyErr_NormalizeException",
+        "PyErr_Occurred",
+        "PyErr_SetNone",
+        "PyErr_SetObject",
+        "PyErr_SetString",
+        "PyErr_WarnEx",
+        "PyErr_WriteUnraisable",
+        "PyEval_EvalCodeEx",
+        "PyEval_EvalFrameEx",
+        "PyExc_AttributeError",
+        "PyExc_Exception",
+        "PyExc_GeneratorExit",
+        "PyExc_ImportError",
+        "PyExc_IndexError",
+        "PyExc_KeyError",
+        "PyExc_NameError",
+        "PyExc_OverflowError",
+        "PyExc_RuntimeError",
+        "PyExc_RuntimeWarning",
+        "PyExc_StopIteration",
+        "PyExc_SystemError",
+        "PyExc_TypeError",
+        "PyExc_UnboundLocalError",
+        "PyExc_ValueError",
+        "PyException_SetTraceback",
+        "PyFloat_FromDouble",
+        "PyFloat_Type",
+        "PyFrame_New",
+        "PyFrame_Type",
+        "PyFunction_Type",
+        "PyGen_Type",
+        "PyImport_AddModule",
+        "PyImport_GetModuleDict",
+        "PyImport_ImportModule",
+        "PyImport_ImportModuleLevelObject",
+        "PyInterpreterState_GetID",
+        "PyList_Append",
+        "PyList_New",
+        "PyList_Type",
+        "PyLong_AsDouble",
+        "PyLong_AsSsize_t",
+        "PyLong_FromLong",
+        "PyLong_FromLongLong",
+        "PyLong_FromSsize_t",
+        "PyLong_Type",
+        "PyMem_Malloc",
+        "PyMem_Realloc",
+        "PyMethodDescr_Type",
+        "PyMethod_New",
+        "PyMethod_Type",
+        "PyModuleDef_Init",
+        "PyModule_GetDict",
+        "PyModule_NewObject",
+        "PyNumber_Add",
+        "PyNumber_InPlaceSubtract",
+        "PyNumber_Index",
+        "PyNumber_Remainder",
+        "PyNumber_Subtract",
+        "PyOS_snprintf",
+        "PyObject_Call",
+        "PyObject_CallFinalizerFromDealloc",
+        "PyObject_CallFunctionObjArgs",
+        "PyObject_CallObject",
+        "PyObject_ClearWeakRefs",
+        "PyObject_DelItem",
+        "PyObject_Free",
+        "PyObject_GC_Del",
+        "PyObject_GC_Track",
+        "PyObject_GC_UnTrack",
+        "PyObject_GenericGetAttr",
+        "PyObject_GetAttr",
+        "PyObject_GetAttrString",
+        "PyObject_GetItem",
+        "PyObject_GetIter",
+        "PyObject_Hash",
+        "PyObject_IsSubclass",
+        "PyObject_IsTrue",
+        "PyObject_Not",
+        "PyObject_RichCompare",
+        "PyObject_SelfIter",
+        "PyObject_SetAttr",
+        "PyObject_SetAttrString",
+        "PyObject_SetItem",
+        "PyObject_Size",
+        "PyRun_StringFlags",
+        "PySequence_Contains",
+        "PySequence_List",
+        "PySequence_Tuple",
+        "PySlice_New",
+        "PyThreadState_Get",
+        "PyTraceBack_Here",
+        "PyTraceBack_Type",
+        "PyTuple_GetItem",
+        "PyTuple_GetSlice",
+        "PyTuple_New",
+        "PyTuple_Pack",
+        "PyTuple_Type",
+        "PyType_GetFlags",
+        "PyType_IsSubtype",
+        "PyType_Ready",
+        "PyType_Type",
+        "PyUnicode_Compare",
+        "PyUnicode_Decode",
+        "PyUnicode_Format",
+        "PyUnicode_FromFormat",
+        "PyUnicode_FromString",
+        "PyUnicode_FromStringAndSize",
+        "PyUnicode_InternFromString",
+        "PyUnicode_Join",
+        "PyUnicode_Type",
+        "Py_EnterRecursiveCall",
+        "Py_GetVersion",
+        "Py_LeaveRecursiveCall",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_PyDict_GetItem_KnownHash",
+        "_PyDict_SetItem_KnownHash",
+        "_PyGen_Send",
+        "_PyObject_CallFunction_SizeT",
+        "_PyObject_GC_New",
+        "_PyObject_GetDictPtr",
+        "_PyThreadState_UncheckedGet",
+        "_PyType_Lookup",
+        "_Py_Dealloc",
+        "_Py_FalseStruct",
+        "_Py_NewReference",
+        "_Py_NoneStruct",
+        "_Py_TrueStruct",
+        "__cxa_finalize@GLIBC_2.4",
+        "__gmon_start__",
+        "memmove@GLIBC_2.4"
+      ],
+      "cython_static_markers": [
+        "__pyx_scope_struct_1_genexpr",
+        "__pyx_scope_struct_2_cmd_send_data_with_response",
+        "__pyx_scope_struct_3_genexpr",
+        "__pyx_scope_struct__get_response"
+      ],
+      "method_record_candidates": [
+        {
+          "name": "__init__",
+          "record_va": "0x314d8",
+          "function_va": "0x15128",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_bg_thread",
+          "record_va": "0x314e8",
+          "function_va": "0x182c8",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_start_session",
+          "record_va": "0x314f8",
+          "function_va": "0x14304",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "connect_uart",
+          "record_va": "0x31508",
+          "function_va": "0x199f4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "disconnect",
+          "record_va": "0x31518",
+          "function_va": "0x13934",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "stats",
+          "record_va": "0x31528",
+          "function_va": "0x124bc",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "raw_send",
+          "record_va": "0x31538",
+          "function_va": "0xbb70",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "raw_send_wait_ack",
+          "record_va": "0x31548",
+          "function_va": "0x11b6c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "get_response",
+          "record_va": "0x31558",
+          "function_va": "0x1bd68",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "register_response",
+          "record_va": "0x31568",
+          "function_va": "0x10ac8",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "handle_default",
+          "record_va": "0x31578",
+          "function_va": "0xc094",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "__init__",
+          "record_va": "0x31588",
+          "function_va": "0x1042c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "handle_callback",
+          "record_va": "0x31598",
+          "function_va": "0xa81c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "_connect",
+          "record_va": "0x315a8",
+          "function_va": "0xc54c",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_disconnect",
+          "record_va": "0x315b8",
+          "function_va": "0xe468",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_shutdown",
+          "record_va": "0x315c8",
+          "function_va": "0xe308",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "_firmware_restart",
+          "record_va": "0x315d8",
+          "function_va": "0xde94",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "register_response",
+          "record_va": "0x315e8",
+          "function_va": "0xc80c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_485_send_data",
+          "record_va": "0x315f8",
+          "function_va": "0xdbb0",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "cmd_send_data_with_response",
+          "record_va": "0x31608",
+          "function_va": "0x1d6b4",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "add_send_data",
+          "record_va": "0x31618",
+          "function_va": "0xd048",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send_queue_process",
+          "record_va": "0x31628",
+          "function_va": "0x1a160",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "remove_send_data",
+          "record_va": "0x31638",
+          "function_va": "0x1554c",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "is_exist_in_send_list",
+          "record_va": "0x31648",
+          "function_va": "0x1dd48",
+          "c_flags": "0x3"
+        },
+        {
+          "name": "send",
+          "record_va": "0x31830",
+          "function_va": "0xd1d0",
+          "c_flags": "0x8"
+        },
+        {
+          "name": "throw",
+          "record_va": "0x31840",
+          "function_va": "0xae0c",
+          "c_flags": "0x1"
+        },
+        {
+          "name": "close",
+          "record_va": "0x31850",
+          "function_va": "0xa530",
+          "c_flags": "0x4"
+        },
+        {
+          "name": "__reduce__",
+          "record_va": "0x31870",
+          "function_va": "0x7fc8",
+          "c_flags": "0x1"
+        }
+      ],
+      "init_symbol_va": "0x73ac",
+      "init_symbol_size": 20,
+      "source_path_markers": [],
+      "semantic_string_markers": [
+        "IOError",
+        "OSError",
+        "PyDict_GetItemWithError",
+        "PyInit_serial_485_wrapper",
+        "SERIAL_SEND_STR",
+        "Serial",
+        "SerialException",
+        "Serial_485_Wrapper",
+        "Serialhdl_485",
+        "TIMEOUT_MAX",
+        "_ITM_deregisterTMCloneTable",
+        "_ITM_registerTMCloneTable",
+        "_serial",
+        "_shutdown",
+        "error",
+        "register_command",
+        "register_event_handler",
+        "register_response",
+        "register_timer",
+        "serial",
+        "serial_485_queue_alloc",
+        "serial_485_queue_exit",
+        "serial_485_queue_free",
+        "serial_485_queue_get_stats",
+        "serial_485_queue_pull",
+        "serial_485_queue_send",
+        "serial_dev",
+        "serial_fd_type",
+        "serial_port",
+        "serialport",
+        "serialqueue",
+        "timeout"
+      ],
+      "init_disassembled_instructions": 5
+    }
+  ],
+  "ghidra": {
+    "modules": {
+      "box_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_box_wrapper",
+        "entry_va": "00037e2c",
+        "function_body_addresses": 32,
+        "non_thunk_function_candidates": 243
+      },
+      "filament_rack_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_filament_rack_wrapper",
+        "entry_va": "000170c0",
+        "function_body_addresses": 32,
+        "non_thunk_function_candidates": 144
+      },
+      "motor_control_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_motor_control_wrapper",
+        "entry_va": "00022bac",
+        "function_body_addresses": 32,
+        "non_thunk_function_candidates": 187
+      },
+      "prtouch_v2_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_prtouch_v2_wrapper",
+        "entry_va": "00020e08",
+        "function_body_addresses": 32,
+        "non_thunk_function_candidates": 159
+      },
+      "prtouch_v3_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_prtouch_v3_wrapper",
+        "entry_va": "00023d04",
+        "function_body_addresses": 32,
+        "non_thunk_function_candidates": 198
+      },
+      "serial_485_wrapper.cpython-39.so": {
+        "language": "ARM:LE:32:v8",
+        "entry_symbol": "PyInit_serial_485_wrapper",
+        "entry_va": "000173ac",
+        "function_body_addresses": 28,
+        "non_thunk_function_candidates": 128
+      }
+    }
+  }
+}

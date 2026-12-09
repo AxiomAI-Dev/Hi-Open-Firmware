@@ -1,0 +1,1561 @@
+{
+  "machine": "armv7l",
+  "python": "3.9.12",
+  "kernel": "6.1.0-50-armmp",
+  "interfaces": [
+    "lo"
+  ],
+  "imported": true,
+  "methods": {
+    "cmd_send_data_with_response": {
+      "return": "(self, data, timeout, retries_en=True)"
+    },
+    "cmd_485_send_data": {
+      "return": "(self, gcmd)"
+    },
+    "register_response": {
+      "return": "(self, cb, notifications_addr, notifications_cmd)"
+    },
+    "add_send_data": {
+      "return": "(self, *args)"
+    },
+    "remove_send_data": {
+      "return": "(self, args)"
+    },
+    "send_queue_process": {
+      "return": "(self, eventtime)"
+    },
+    "_shutdown": {
+      "return": "(self)"
+    },
+    "_disconnect": {
+      "return": "(self)"
+    }
+  },
+  "construction": {
+    "status": "ok"
+  },
+  "instance_fields": [
+    "_serial",
+    "baud",
+    "gcode",
+    "last_params",
+    "name",
+    "printer",
+    "reactor",
+    "send_list",
+    "serial_port",
+    "warn_prefix"
+  ],
+  "handler_fields": [
+    "background_thread",
+    "ffi_lib",
+    "ffi_main",
+    "handlers",
+    "lock",
+    "msgparser",
+    "mutex",
+    "pending_notifications",
+    "reactor",
+    "send_notifications",
+    "serial_dev",
+    "serialqueue",
+    "stats_buf",
+    "warn_prefix"
+  ],
+  "handler_methods": {
+    "raw_send": {
+      "return": "(self, cmd)"
+    },
+    "raw_send_wait_ack": {
+      "return": "(self, cmd, notifications, timeout)"
+    },
+    "register_response": {
+      "return": "(self, callback, notifications_addr, notifications_cmd)"
+    },
+    "connect_uart": {
+      "return": "(self, serialport, baud, rts=True)"
+    },
+    "disconnect": {
+      "return": "(self)"
+    }
+  },
+  "calls": {
+    "query_public_shape": {
+      "return": null
+    },
+    "query_two_args": {
+      "return": null
+    },
+    "query_no_args": {
+      "exception": "TypeError",
+      "detail": "cmd_send_data_with_response() takes at least 3 positional arguments (1 given)"
+    },
+    "send_no_args": {
+      "exception": "TypeError",
+      "detail": "cmd_485_send_data() takes exactly 2 positional arguments (1 given)"
+    },
+    "register_no_args": {
+      "exception": "TypeError",
+      "detail": "register_response() takes exactly 4 positional arguments (1 given)"
+    },
+    "add_no_args": {
+      "return": null
+    },
+    "remove_no_args": {
+      "exception": "TypeError",
+      "detail": "remove_send_data() takes exactly 2 positional arguments (1 given)"
+    },
+    "register_pair": {
+      "return": null
+    },
+    "add_one": {
+      "return": null
+    },
+    "remove_one": {
+      "return": null
+    },
+    "shutdown": {
+      "return": null
+    },
+    "disconnect": {
+      "return": null
+    }
+  },
+  "queue_after_calls": "[(b'\\x01\\x03\\x00\\xa3', 0.05, '#addr_1', '#cmd_163', True), (b'\\x01\\x03\\x00\\xa3',)]",
+  "callbacks": {
+    "register": [
+      {
+        "return": null
+      },
+      {
+        "return": null
+      }
+    ],
+    "handler_keys": [
+      "('#addr_1', '#cmd_163')"
+    ],
+    "calls": [],
+    "remove": {
+      "return": null
+    },
+    "ingress": {
+      "return": null
+    },
+    "ingress_after_remove": {
+      "return": null
+    }
+  },
+  "queue_probe": {
+    "returns": [
+      {
+        "return": null
+      },
+      {
+        "return": null
+      },
+      {
+        "return": null
+      }
+    ],
+    "lengths": [
+      1,
+      2,
+      1
+    ]
+  },
+  "gcode_send": {
+    "result": {
+      "return": null
+    },
+    "events": [
+      [
+        "object",
+        "serial_485 serial485",
+        "Serial_485_Wrapper"
+      ],
+      [
+        "getint",
+        "baud",
+        460800
+      ],
+      [
+        "get",
+        "serial",
+        null
+      ],
+      [
+        "ffi.new",
+        "char[4096]"
+      ],
+      [
+        "event",
+        "klippy:connect",
+        "_connect"
+      ],
+      [
+        "event",
+        "klippy:disconnect",
+        "_disconnect"
+      ],
+      [
+        "event",
+        "klippy:shutdown",
+        "_shutdown"
+      ],
+      [
+        "event",
+        "klippy:firmware_restart",
+        "_firmware_restart"
+      ],
+      [
+        "lookup",
+        "gcode"
+      ],
+      [
+        "command",
+        "SERIAL_SEND_STR",
+        "cmd_485_send_data"
+      ],
+      [
+        "timer",
+        "send_queue_process",
+        0
+      ],
+      [
+        "gcmd.key",
+        "STR"
+      ],
+      [
+        "wire",
+        "3031303330306133"
+      ],
+      [
+        "queue_exit"
+      ]
+    ]
+  },
+  "scenarios": {
+    "a3_reply": {
+      "result": {
+        "return": {
+          "hex": "f7011100a301004f4930201030330e4734383767"
+        }
+      },
+      "queue_length": 0,
+      "release": {
+        "return": null
+      },
+      "events": [
+        [
+          "object",
+          "serial_485 serial485",
+          "Serial_485_Wrapper"
+        ],
+        [
+          "getint",
+          "baud",
+          460800
+        ],
+        [
+          "get",
+          "serial",
+          null
+        ],
+        [
+          "ffi.new",
+          "char[4096]"
+        ],
+        [
+          "event",
+          "klippy:connect",
+          "_connect"
+        ],
+        [
+          "event",
+          "klippy:disconnect",
+          "_disconnect"
+        ],
+        [
+          "event",
+          "klippy:shutdown",
+          "_shutdown"
+        ],
+        [
+          "event",
+          "klippy:firmware_restart",
+          "_firmware_restart"
+        ],
+        [
+          "lookup",
+          "gcode"
+        ],
+        [
+          "command",
+          "SERIAL_SEND_STR",
+          "cmd_485_send_data"
+        ],
+        [
+          "timer",
+          "send_queue_process",
+          0
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "ffi.new",
+          "struct pull_message *"
+        ],
+        [
+          "ingress",
+          "f7011100a301004f4930201030330e4734383767"
+        ],
+        [
+          "complete",
+          "dict"
+        ],
+        [
+          "wait",
+          0.05
+        ],
+        [
+          "complete",
+          "dict"
+        ],
+        [
+          "queue_exit"
+        ]
+      ]
+    },
+    "a3_timeout": {
+      "result": {
+        "return": null
+      },
+      "queue_length": 0,
+      "release": {
+        "return": null
+      },
+      "events": [
+        [
+          "object",
+          "serial_485 serial485",
+          "Serial_485_Wrapper"
+        ],
+        [
+          "getint",
+          "baud",
+          460800
+        ],
+        [
+          "get",
+          "serial",
+          null
+        ],
+        [
+          "ffi.new",
+          "char[4096]"
+        ],
+        [
+          "event",
+          "klippy:connect",
+          "_connect"
+        ],
+        [
+          "event",
+          "klippy:disconnect",
+          "_disconnect"
+        ],
+        [
+          "event",
+          "klippy:shutdown",
+          "_shutdown"
+        ],
+        [
+          "event",
+          "klippy:firmware_restart",
+          "_firmware_restart"
+        ],
+        [
+          "lookup",
+          "gcode"
+        ],
+        [
+          "command",
+          "SERIAL_SEND_STR",
+          "cmd_485_send_data"
+        ],
+        [
+          "timer",
+          "send_queue_process",
+          0
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.05
+        ],
+        [
+          "complete",
+          "NoneType"
+        ],
+        [
+          "queue_exit"
+        ]
+      ]
+    },
+    "a3_default_retry": {
+      "result": {
+        "return": null
+      },
+      "queue_length": 0,
+      "release": {
+        "return": null
+      },
+      "events": [
+        [
+          "object",
+          "serial_485 serial485",
+          "Serial_485_Wrapper"
+        ],
+        [
+          "getint",
+          "baud",
+          460800
+        ],
+        [
+          "get",
+          "serial",
+          null
+        ],
+        [
+          "ffi.new",
+          "char[4096]"
+        ],
+        [
+          "event",
+          "klippy:connect",
+          "_connect"
+        ],
+        [
+          "event",
+          "klippy:disconnect",
+          "_disconnect"
+        ],
+        [
+          "event",
+          "klippy:shutdown",
+          "_shutdown"
+        ],
+        [
+          "event",
+          "klippy:firmware_restart",
+          "_firmware_restart"
+        ],
+        [
+          "lookup",
+          "gcode"
+        ],
+        [
+          "command",
+          "SERIAL_SEND_STR",
+          "cmd_485_send_data"
+        ],
+        [
+          "timer",
+          "send_queue_process",
+          0
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.05
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.1
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.15000000000000002
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.2
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.25
+        ],
+        [
+          "complete",
+          "NoneType"
+        ],
+        [
+          "queue_exit"
+        ]
+      ]
+    },
+    "invalid_length": {
+      "result": {
+        "return": null
+      },
+      "queue_length": 0,
+      "release": {
+        "return": null
+      },
+      "events": [
+        [
+          "object",
+          "serial_485 serial485",
+          "Serial_485_Wrapper"
+        ],
+        [
+          "getint",
+          "baud",
+          460800
+        ],
+        [
+          "get",
+          "serial",
+          null
+        ],
+        [
+          "ffi.new",
+          "char[4096]"
+        ],
+        [
+          "event",
+          "klippy:connect",
+          "_connect"
+        ],
+        [
+          "event",
+          "klippy:disconnect",
+          "_disconnect"
+        ],
+        [
+          "event",
+          "klippy:shutdown",
+          "_shutdown"
+        ],
+        [
+          "event",
+          "klippy:firmware_restart",
+          "_firmware_restart"
+        ],
+        [
+          "lookup",
+          "gcode"
+        ],
+        [
+          "command",
+          "SERIAL_SEND_STR",
+          "cmd_485_send_data"
+        ],
+        [
+          "timer",
+          "send_queue_process",
+          0
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010900a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "wait",
+          0.05
+        ],
+        [
+          "complete",
+          "NoneType"
+        ],
+        [
+          "queue_exit"
+        ]
+      ]
+    },
+    "disconnect_pending": {
+      "result": {
+        "exception": "KeyError",
+        "detail": "'#addr_1#cmd_163'"
+      },
+      "queue_length": 1,
+      "release": {
+        "return": null
+      },
+      "events": [
+        [
+          "object",
+          "serial_485 serial485",
+          "Serial_485_Wrapper"
+        ],
+        [
+          "getint",
+          "baud",
+          460800
+        ],
+        [
+          "get",
+          "serial",
+          null
+        ],
+        [
+          "ffi.new",
+          "char[4096]"
+        ],
+        [
+          "event",
+          "klippy:connect",
+          "_connect"
+        ],
+        [
+          "event",
+          "klippy:disconnect",
+          "_disconnect"
+        ],
+        [
+          "event",
+          "klippy:shutdown",
+          "_shutdown"
+        ],
+        [
+          "event",
+          "klippy:firmware_restart",
+          "_firmware_restart"
+        ],
+        [
+          "lookup",
+          "gcode"
+        ],
+        [
+          "command",
+          "SERIAL_SEND_STR",
+          "cmd_485_send_data"
+        ],
+        [
+          "timer",
+          "send_queue_process",
+          0
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "completion"
+        ],
+        [
+          "wire",
+          "010300a3"
+        ],
+        [
+          "pending_keys",
+          [
+            "'#addr_1#cmd_163'"
+          ]
+        ],
+        [
+          "queue_exit"
+        ],
+        [
+          "complete",
+          "NoneType"
+        ],
+        [
+          "wait",
+          0.05
+        ]
+      ]
+    }
+  },
+  "mock_events": [
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "ffi.new",
+      "struct pull_message *"
+    ],
+    [
+      "ingress",
+      "f7011100a301004f4930201030330e4734383767"
+    ],
+    [
+      "ffi.new",
+      "struct pull_message *"
+    ],
+    [
+      "ingress",
+      "f7011100a301004f4930201030330e4734383767"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "gcmd.key",
+      "STR"
+    ],
+    [
+      "wire",
+      "3031303330306133"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "ffi.new",
+      "struct pull_message *"
+    ],
+    [
+      "ingress",
+      "f7011100a301004f4930201030330e4734383767"
+    ],
+    [
+      "complete",
+      "dict"
+    ],
+    [
+      "wait",
+      0.05
+    ],
+    [
+      "complete",
+      "dict"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.05
+    ],
+    [
+      "complete",
+      "NoneType"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.05
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.1
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.15000000000000002
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.2
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.25
+    ],
+    [
+      "complete",
+      "NoneType"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010900a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "wait",
+      0.05
+    ],
+    [
+      "complete",
+      "NoneType"
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "object",
+      "serial_485 serial485",
+      "Serial_485_Wrapper"
+    ],
+    [
+      "getint",
+      "baud",
+      460800
+    ],
+    [
+      "get",
+      "serial",
+      null
+    ],
+    [
+      "ffi.new",
+      "char[4096]"
+    ],
+    [
+      "event",
+      "klippy:connect",
+      "_connect"
+    ],
+    [
+      "event",
+      "klippy:disconnect",
+      "_disconnect"
+    ],
+    [
+      "event",
+      "klippy:shutdown",
+      "_shutdown"
+    ],
+    [
+      "event",
+      "klippy:firmware_restart",
+      "_firmware_restart"
+    ],
+    [
+      "lookup",
+      "gcode"
+    ],
+    [
+      "command",
+      "SERIAL_SEND_STR",
+      "cmd_485_send_data"
+    ],
+    [
+      "timer",
+      "send_queue_process",
+      0
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wait",
+      null
+    ],
+    [
+      "completion"
+    ],
+    [
+      "wire",
+      "010300a3"
+    ],
+    [
+      "pending_keys",
+      [
+        "'#addr_1#cmd_163'"
+      ]
+    ],
+    [
+      "queue_exit"
+    ],
+    [
+      "complete",
+      "NoneType"
+    ],
+    [
+      "wait",
+      0.05
+    ]
+  ],
+  "initramfs_entries": 683,
+  "qemu": "QEMU emulator version 11.1.0 (v11.1.0-12130-ge470268ff4)",
+  "kernel_sha256": "1ae18b60e4720ef744afac6fb51d18a1cd377521072dab55772c2fc09ed290d4",
+  "rootfs_sha256": "6dd097fff336cd4329ee888c2ecc3473a78480289e794757c128d47da63b9d49",
+  "wrapper_sha256": "0cf42ba304861570ea3b5e5c9b05088400b2f24a595f6f6a38bc793423959806"
+}

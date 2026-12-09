@@ -1,0 +1,124 @@
+{
+  "native_platform": "armv7l",
+  "native_python": "3.9.12",
+  "captured_a3_offsets": [
+    22783,
+    22789
+  ],
+  "probes": {
+    "a3_reply": {
+      "input_hex": "010300a3",
+      "native": {
+        "return": {
+          "hex": "f7011100a301004f4930201030330e4734383767"
+        }
+      },
+      "open": {
+        "return": {
+          "hex": "f7011100a301004f4930201030330e4734383767"
+        }
+      },
+      "same_result_or_exception_type": true,
+      "same_send_bodies": true,
+      "native_send_bodies": [
+        "010300a3"
+      ],
+      "open_send_bodies": [
+        "010300a3"
+      ],
+      "open_link_state_after_call": "ready",
+      "native_mock_queue_exit": true
+    },
+    "a3_timeout": {
+      "input_hex": "010300a3",
+      "native": {
+        "return": null
+      },
+      "open": {
+        "return": null
+      },
+      "same_result_or_exception_type": true,
+      "same_send_bodies": true,
+      "native_send_bodies": [
+        "010300a3"
+      ],
+      "open_send_bodies": [
+        "010300a3"
+      ],
+      "open_link_state_after_call": "paused",
+      "native_mock_queue_exit": true
+    },
+    "a3_default_retry": {
+      "input_hex": "010300a3",
+      "native": {
+        "return": null
+      },
+      "open": {
+        "return": null
+      },
+      "same_result_or_exception_type": true,
+      "same_send_bodies": true,
+      "native_send_bodies": [
+        "010300a3",
+        "010300a3",
+        "010300a3",
+        "010300a3",
+        "010300a3"
+      ],
+      "open_send_bodies": [
+        "010300a3",
+        "010300a3",
+        "010300a3",
+        "010300a3",
+        "010300a3"
+      ],
+      "open_link_state_after_call": "paused",
+      "native_mock_queue_exit": true
+    },
+    "invalid_length": {
+      "input_hex": "010900a3",
+      "native": {
+        "return": null
+      },
+      "open": {
+        "exception": "ValueError"
+      },
+      "same_result_or_exception_type": false,
+      "same_send_bodies": false,
+      "native_send_bodies": [
+        "010900a3"
+      ],
+      "open_send_bodies": [],
+      "open_link_state_after_call": "ready",
+      "native_mock_queue_exit": true
+    },
+    "disconnect_pending": {
+      "input_hex": "010300a3",
+      "native": {
+        "exception": "KeyError"
+      },
+      "open": {
+        "return": null
+      },
+      "same_result_or_exception_type": false,
+      "same_send_bodies": true,
+      "native_send_bodies": [
+        "010300a3"
+      ],
+      "open_send_bodies": [
+        "010300a3"
+      ],
+      "open_link_state_after_call": "disconnected",
+      "native_mock_queue_exit": true
+    },
+    "query_no_args": {
+      "native": {
+        "exception": "TypeError"
+      },
+      "open": {
+        "exception": "TypeError"
+      },
+      "same_result_or_exception_type": true
+    }
+  }
+}

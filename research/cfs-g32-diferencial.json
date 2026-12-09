@@ -1,0 +1,86 @@
+[
+  {
+    "suite": "development",
+    "oracle": {
+      "arm": "armv7l",
+      "python": "3.9.12",
+      "box_wrapper_sha256": "86ae5bc3fc120f6ecf8837deaeba9a02b060e776047950dba5e603ba7a53d894",
+      "caller_probe": [
+        [
+          [
+            "01",
+            "0a",
+            3600
+          ],
+          {}
+        ]
+      ]
+    },
+    "counts": {
+      "vectors": 1808,
+      "matching_projections": 1793,
+      "native_diagnostics": 156,
+      "intentional_rejections": 15
+    },
+    "intentional_rejections": [
+      {
+        "reason": "g32-status-length",
+        "native_outcome": "IndexError",
+        "count": 5
+      },
+      {
+        "reason": "g32-status-length",
+        "native_outcome": "OK",
+        "count": 7
+      },
+      {
+        "reason": "invalid-frame",
+        "native_outcome": "OK",
+        "count": 2
+      },
+      {
+        "reason": "invalid-frame",
+        "native_outcome": "IndexError",
+        "count": 1
+      }
+    ],
+    "unexpected_mismatches": []
+  },
+  {
+    "suite": "validation",
+    "oracle": {
+      "arm": "armv7l",
+      "python": "3.9.12",
+      "box_wrapper_sha256": "86ae5bc3fc120f6ecf8837deaeba9a02b060e776047950dba5e603ba7a53d894",
+      "caller_probe": [
+        [
+          [
+            "01",
+            "0a",
+            3600
+          ],
+          {}
+        ]
+      ]
+    },
+    "counts": {
+      "vectors": 140,
+      "native_diagnostics": 71,
+      "matching_projections": 139,
+      "intentional_rejections": 1,
+      "private_vectors": 1
+    },
+    "intentional_rejections": [
+      {
+        "reason": "g32-status-length",
+        "native_outcome": "OK",
+        "count": 1
+      }
+    ],
+    "unexpected_mismatches": [],
+    "recorded_holdout": {
+      "replayed_replies": 319,
+      "native_unique_patterns": 1
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "image": "CR4NU200360C20_ota_img_V1.1.0.50.img",
+  "image_sha256": "1bbc46da6bcc26f8152f278dd546f97339a843b63b584a6b78fd3f227391a89d",
+  "members": {
+    "sw-description": {
+      "bytes": 3218,
+      "magic_hex": "736f667477617265203d0a7b0a202020",
+      "sha256": "5eb07648cf6352620e5b67fdde838b19b7c586bf76a4dba0238c1d07bae65989",
+      "embedded_md5_verified": true
+    },
+    "uboot": {
+      "bytes": 1277952,
+      "magic_hex": "73756e78692d7061636b616765000000",
+      "sha256": "f7c032643c617f3de7a715ae9eecedada463c78f677a508a182caeafa1cf96c3",
+      "embedded_md5_verified": true
+    },
+    "kernel": {
+      "bytes": 4964352,
+      "magic_hex": "414e44524f49442168c44a0000800040",
+      "sha256": "8c9a191ec04f08d8393fe542cd731d1d01a0e697e1ea8184a7bdfb9ce99dbdc6",
+      "embedded_md5_verified": true
+    },
+    "rootfs": {
+      "bytes": 119668736,
+      "magic_hex": "68737173522c0000e0d7536800000400",
+      "sha256": "6dd097fff336cd4329ee888c2ecc3473a78480289e794757c128d47da63b9d49",
+      "embedded_md5_verified": true
+    },
+    "cpio_item_md5": {
+      "bytes": 171,
+      "magic_hex": "66623365636234373461633465646436",
+      "sha256": "2dfd29f101dfce2081e14f1f234532add057b77e6f0467de86c7f41dea33c72c",
+      "embedded_md5_verified": false
+    }
+  },
+  "sw_description": "software =\n{\n    version = \"1.1.0.50\";\n    description = \"Firmware update for T113 Project\";\n\n    stable = {\n\n        /* now in systemA, we need to upgrade systemB(bootB, rootfsB, dspxB) */\n        now_A_next_B = {\n            images: (\n                {\n                    filename = \"kernel\";\n                    device = \"/dev/by-name/bootB\";\n                    installed-directly = true;\n                },\n                {\n                    filename = \"rootfs\";\n                    device = \"/dev/by-name/rootfsB\";\n                    installed-directly = true;\n                },\n                {\n                    filename = \"uboot\";\n                    type = \"awuboot\";\n                },/*\n                {\n                    filename = \"boot0\";\n                    type = \"awboot0\";\n                }*/\n            );\n            bootenv: (\n                {\n                    name = \"swu_mode\";\n                    value = \"\";\n                },\n                {\n                    name = \"boot_partition\";\n                    value = \"bootB\";\n                },\n                {\n                    name = \"root_partition\";\n                    value = \"rootfsB\";\n                },\n                {\n                    name = \"swu_next\";\n                    value = \"reboot\";\n                },\n                {\n                    name = \"version\";\n                    value = \"1.1.0.50\";\n                }\n            );\n        };\n\n        /* now in systemB, we need to upgrade systemA(bootA, rootfsA, dspxA) */\n        now_B_next_A = {\n            images: (\n                {\n                    filename = \"kernel\";\n                    device = \"/dev/by-name/bootA\";\n                    installed-directly = true;\n                },\n                {\n                    filename = \"rootfs\";\n                    device = \"/dev/by-name/rootfsA\";\n                    installed-directly = true;\n                },\n                {\n                    filename = \"uboot\";\n                    type = \"awuboot\";\n                },/*\n                {\n                    filename = \"boot0\";\n                    type = \"awboot0\";\n                }*/\n            );\n            bootenv: (\n                {\n                    name = \"swu_mode\";\n                    value = \"\";\n                },\n                {\n                    name = \"boot_partition\";\n                    value = \"bootA\";\n                },\n                {\n                    name = \"root_partition\";\n                    value = \"rootfsA\";\n                },\n                {\n                    name = \"swu_next\";\n                    value = \"reboot\";\n                },\n                {\n                    name = \"version\";\n                    value = \"1.1.0.50\";\n                }\n            );\n        };\n\n\n    };\n\n    /* when not call with -e xxx,xxx    just clean */\n    bootenv: (\n        {\n            name = \"swu_param\";\n            value = \"\";\n        },\n        {\n            name = \"swu_software\";\n            value = \"\";\n        },\n        {\n            name = \"swu_mode\";\n            value = \"\";\n        },\n        {\n            name = \"swu_version\";\n            value = \"\";\n        }\n    );\n}\n"
+}

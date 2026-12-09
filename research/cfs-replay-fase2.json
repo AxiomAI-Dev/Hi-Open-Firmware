@@ -1,0 +1,94 @@
+{
+  "buffer_test_20260520_022430.bin": {
+    "source_sha256": "3a7d69cb85104566c53cb58d48c4c1a4c98bd4fc607de114ef28962bfdcccf37",
+    "replayed_frames": 331,
+    "concatenated_frames_sha256": "3a7d69cb85104566c53cb58d48c4c1a4c98bd4fc607de114ef28962bfdcccf37",
+    "skipped_bytes": 0,
+    "anomalies": {},
+    "synthetic_delay_seconds": 0.01,
+    "exchanges_matched": 46,
+    "exchanges_by_function": {
+      "04": 1,
+      "08": 2,
+      "0a": 42,
+      "11": 1
+    },
+    "offset_examples": [
+      {
+        "function": "0a",
+        "request_offset": 42,
+        "response_offset": 48
+      },
+      {
+        "function": "08",
+        "request_offset": 2508,
+        "response_offset": 2515
+      },
+      {
+        "function": "04",
+        "request_offset": 2536,
+        "response_offset": 2544
+      },
+      {
+        "function": "11",
+        "request_offset": 2550,
+        "response_offset": 2558
+      }
+    ]
+  },
+  "cfs_toolchange_capture_20260520_013844.bin": {
+    "source_sha256": "5edb657c510bb4402672ed9d26690b12dfb5468255df4b9c20f33a67aa68fc6b",
+    "replayed_frames": 5324,
+    "concatenated_frames_sha256": "d7d63b5093693ab4203e0145aaf87ad262e39d7a10d431b750bbc060953027fa",
+    "skipped_bytes": 408,
+    "anomalies": {},
+    "synthetic_delay_seconds": 0.01,
+    "exchanges_matched": 684,
+    "exchanges_by_function": {
+      "04": 9,
+      "08": 9,
+      "0a": 640,
+      "0d": 6,
+      "0f": 3,
+      "10": 12,
+      "11": 5
+    },
+    "offset_examples": [
+      {
+        "function": "0a",
+        "request_offset": 60,
+        "response_offset": 66
+      },
+      {
+        "function": "04",
+        "request_offset": 21972,
+        "response_offset": 21980
+      },
+      {
+        "function": "08",
+        "request_offset": 22032,
+        "response_offset": 22039
+      },
+      {
+        "function": "0d",
+        "request_offset": 22052,
+        "response_offset": 22060
+      },
+      {
+        "function": "0f",
+        "request_offset": 26439,
+        "response_offset": 26446
+      },
+      {
+        "function": "10",
+        "request_offset": 26874,
+        "response_offset": 26883
+      },
+      {
+        "function": "11",
+        "request_offset": 27044,
+        "response_offset": 27052
+      }
+    ]
+  }
+}

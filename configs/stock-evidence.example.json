@@ -1,0 +1,13 @@
+{
+  "firmware_version": null,
+  "baseboard_revision": null,
+  "architecture": null,
+  "python_version": null,
+  "klipper_version": null,
+  "moonraker_version": null,
+  "cfs_model": null,
+  "cfs_version": null,
+  "active_services": null,
+  "backup_options": null,
+  "recovery_options": null
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hi Open Lab</title><link rel="stylesheet" href="/lab.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="mark">⌗</span><div>Hi Open Lab<small>Hi Open Firmware</small></div></div>
+  <nav aria-label="Navegación">
+    <button data-nav="home"><i>◫</i> Resumen</button><button data-nav="cfs"><i>▦</i> Simulador CFS</button>
+    <button data-nav="monitor"><i>≋</i> Monitor RS485</button><button data-nav="recovery"><i>◈</i> Recovery Lab</button>
+    <button data-nav="klippy"><i>⌁</i> Klippy Lab</button>
+    <button data-nav="tests"><i>✓</i> Centro de pruebas</button>
+  </nav>
+  <div class="side-status"><span class="dot"></span> Sesión local <small>Transporte virtual</small></div>
+</aside>
+<main>
+  <header class="top"><span>LABORATORIO <b> / </b> <span id="section-name">Resumen</span></span><span class="pill amber">Instalación física bloqueada</span></header>
+  <div id="message" role="status" hidden></div>
+  <section id="home" data-page>
+    <div class="hero"><div><p class="eyebrow">BANCO DE INGENIERÍA</p><h1>Vista general</h1><p>Simulación CFS, diagnóstico RS485 y recuperación en memoria.</p></div><button class="primary" data-nav="cfs">Abrir simulador <span>↗</span></button></div>
+    <div class="metrics">
+      <article><small>Hardware de referencia</small><strong id="hardware">—</strong><span id="family"></span></article>
+      <article><small>Firmware oficial</small><strong id="official">—</strong><span id="revision"></span></article>
+      <article><small>Perfil del CFS</small><strong id="version">—</strong><span>Decodificación G32 y perfil histórico</span></article>
+      <article><small>Pruebas del proyecto</small><strong id="total">—</strong><span id="test-reference">Resultados de la última ejecución local</span></article>
+    </div>
+    <div class="split">
+      <article><div class="heading"><h2>Módulos</h2><span class="pill">Banco virtual</span></div>
+        <div class="module"><b>Hi Open CFS Controller</b><span>Operaciones simuladas</span></div>
+        <div class="module"><b>Hi Open RS485</b><span>Consultas y reproducción</span></div>
+        <div class="module"><b>Decodificador G32 / CFS Open</b><span>Perfiles separados</span></div>
+        <div class="module"><b>Hi Open Recovery</b><span>Integridad y fallos simulados</span></div>
+      </article>
+      <article><h2>Actividad reciente</h2><ul class="stream" id="activity"></ul></article>
+    </div>
+    <article class="limits"><h2>Límites de la evidencia</h2><p>El contenido físico del lado A, la semántica RFID y los sensores de fin de operación siguen pendientes. La recuperación oficial debe validarse en hardware independiente compatible y con revisión identificada antes de autorizar una instalación.</p></article>
+  </section>
+  <section id="cfs" data-page hidden>
+    <div class="hero compact"><div><p class="eyebrow">G32 1.5.2</p><h1>Simulador CFS</h1><p>Las ranuras, el cabezal y las confirmaciones son entradas simuladas.</p></div><span class="pill" id="cfs-phase"></span></div>
+    <div class="slots" id="slots"></div>
+    <div class="split">
+      <article><h2>Operación de filamento</h2><div class="controls">
+        <label>Operación<select id="operation"><option value="load">Carga</option><option value="unload">Descarga</option><option value="retract">Retracción</option><option value="change">Cambio</option></select></label>
+        <label id="target-label" hidden>Ranura de destino<select id="target"><option>A</option><option>B</option><option>C</option><option selected>D</option></select></label>
+        <label>Cabezal simulado<select id="head"><option value="empty">Vacío</option><option value="present">Con filamento</option><option value="unknown">Desconocido</option></select></label></div>
+        <div class="controls"><button class="primary" data-act="start">Iniciar</button><button data-act="cancel">Cancelar</button><button data-act="recover">Recuperar</button><button data-act="reset">Nueva sesión</button></div>
+      </article>
+      <article><h2>Confirmación del escenario</h2><p id="command"></p><div class="controls">
+        <label>Señal<select id="signal"></select></label><button class="primary" data-act="confirm">Aplicar señal</button></div>
+        <div class="controls"><label>Muestra de transporte<select id="native-sample">
+          <option value="ack">ACK 0x10</option><option value="state-error">STATE_ERR 0x10</option>
+          <option value="missing">Sin respuesta</option></select></label>
+          <button data-act="native-sample">Inspeccionar muestra</button></div><p id="sample-feedback"></p>
+        <div class="controls"><button data-act="jam">Atasco</button><button data-act="conflict">Respuesta contradictoria</button><button data-act="disconnect">Pérdida de enlace</button><button class="danger" data-act="stop">Parada enclavada</button></div>
+      </article>
+    </div>
+    <article><details><summary>Evidencia por función</summary>
+      <div class="scroll"><table><thead><tr><th>Función</th><th>Nivel</th><th>Origen</th><th>Alcance</th></tr></thead><tbody id="cfs-evidence"></tbody></table></div>
+    </details></article>
+    <article><h2>Traza de estados</h2><ul class="stream" id="cfs-log"></ul></article>
+  </section>
+  <section id="monitor" data-page hidden>
+    <div class="hero compact"><div><p class="eyebrow">TRANSPORTE VIRTUAL</p><h1>Monitor RS485</h1><p>Avanza el reloj simulado o reproduce un registro exportado.</p></div><span class="pill" id="bus"></span></div>
+    <article><div class="controls">
+      <label>Perfil<select id="profile"><option value="g32-1.5.2">G32 1.5.2</option><option value="cfs-open-four-bytes">CFS Open · 4 bytes</option></select></label>
+      <label>Función<select id="function"><option value="0A">0x0A · Estado</option><option value="03">0x03 · Posiciones</option><option value="steer">0x41/0x0A · Steer</option><option value="shared">Steer + CFS · Cola compartida</option><option value="periodic">Steer · Sondeo periódico</option><option value="rack">0x11/0x02 · Filament Rack</option><option value="rack-shared">Rack + Steer + CFS · Cola compartida</option></select></label>
+      <label>Escenario<select id="scenario"><option value="normal">Respuesta normal</option><option value="retry">Reintento</option><option value="crc">CRC incorrecto</option><option value="spontaneous">Respuesta espontánea</option><option value="lost">Pérdida de enlace</option></select></label>
+      <button class="primary" data-act="query">Consultar</button><button data-act="advance">Avanzar 25 ms</button>
+      <button data-act="cancel-steer" hidden>Cancelar Steer</button></div><p id="steer-scope" hidden></p>
+      <details id="rack-evidence" hidden><summary>Filament Rack · evidencia F018</summary>
+        <p id="rack-result"></p><p id="rack-plan"></p><pre id="rack-status"></pre></details>
+      <div class="controls replay"><label>Captura JSON<input id="capture" type="file" accept=".json,application/json"></label><button data-act="example">Ejemplo sintético</button><label>Posición de replay<input id="replay-range" type="range" min="0" max="0" value="0"></label><span id="replay-position"></span></div>
+    </article>
+    <div class="split wide"><article><h2>Tramas y eventos</h2><div class="scroll"><table><thead><tr><th>Tiempo (s)</th><th>Dir.</th><th>Func.</th><th>Trama</th><th>Resultado</th></tr></thead><tbody id="frames"></tbody></table></div></article>
+    <article><h2>Inspector</h2><div id="inspector"></div></article></div>
+  </section>
+  <section id="recovery" data-page hidden>
+    <div class="hero compact"><div><p class="eyebrow">IMÁGENES Y RESPALDOS</p><h1>Recovery Lab</h1><p>Las escrituras y fallos del modelo ocurren en memoria.</p></div><span class="pill amber">El lado A físico sigue sin verificar</span></div>
+    <div class="metrics" id="recovery-status"></div>
+    <div class="split">
+      <article><h2>Escenarios A/B</h2><div class="controls buttons">
+        <button class="primary" data-rec="install">Instalación virtual</button><button data-rec="boot">Ensayar arranque</button><button data-rec="boot-fail">Fallo de arranque</button>
+        <button data-rec="power-cut">Corte de energía</button><button data-rec="corrupt">Corromper raíz virtual</button><button data-rec="bad-image">Imagen corrupta</button>
+        <button data-rec="restore">Restaurar</button><button data-rec="restore-cut">Interrumpir restauración</button><button data-rec="reset">Reiniciar modelo</button>
+      </div><p id="recovery-last"></p></article>
+      <article><h2>Verificación de archivos</h2><div class="controls">
+        <label>Imagen oficial<select id="image"></select></label><button data-act="image">Verificar imagen</button>
+        <button data-act="backup" id="verify-backup">Verificar respaldo</button></div><p id="vault"></p><pre id="recovery-result" hidden></pre></article>
+    </div>
+    <article><h2>Mapa de particiones del host</h2><div id="partitions" class="partitions"></div><details><summary>Integridad de regiones virtuales</summary><div class="scroll"><table><thead><tr><th>Región</th><th>SHA-256 actual</th><th>Línea base</th></tr></thead><tbody id="hashes"></tbody></table></div></details></article>
+  </section>
+  <section id="klippy" data-page hidden>
+    <div class="hero compact"><div><p class="eyebrow">ARRANQUE AISLADO · F018</p><h1>Klippy Lab</h1><p>Ejecuta Klippy original en QEMU ARM32. Hybrid añade un ensayo de adaptadores en el anfitrión.</p></div></div>
+    <article><div class="controls">
+      <label>Modo<select id="boot-mode"><option value="original">Original</option><option value="hybrid">Hi Open Hybrid</option><option value="mcu">MCU virtual F018</option></select></label>
+      <label id="mcu-scenario-label" hidden>Escenario<select id="mcu-scenario"></select></label>
+      <button class="primary" id="boot-start" data-klippy="start">Iniciar</button><button id="boot-stop" data-klippy="stop" disabled>Detener</button>
+      <span id="boot-active" role="status"></span>
+    </div></article>
+    <article><h2>Comparación de ejecuciones</h2><div class="scroll"><table>
+      <thead><tr><th>Modo</th><th>Banco</th><th>Klippy</th><th>Configuración</th><th>Objetos</th><th>Klippy listo</th></tr></thead>
+      <tbody id="boot-compare"></tbody>
+    </table></div><p id="boot-delta"></p></article>
+    <div class="split"><article><h2>Etapas, errores y dependencias pendientes</h2><pre id="boot-stages"></pre></article>
+    <article><h2>Módulos y adaptadores</h2><pre id="boot-modules"></pre></article></div>
+    <article id="mcu-report" hidden><h2>MCU virtual F018</h2>
+      <p id="mcu-state"></p><p id="mcu-next"></p>
+      <details><summary>Diccionario y procedencia</summary><pre id="mcu-dictionary"></pre></details>
+      <details><summary>Diálogo de identificación y fallos</summary><pre id="mcu-trace"></pre></details>
+    </article>
+    <article><details><summary>Eventos del reactor y de Klippy</summary><pre id="boot-events"></pre></details></article>
+  </section>
+  <section id="tests" data-page hidden>
+    <div class="hero compact"><div><p class="eyebrow">VALIDACIÓN OFFLINE</p><h1>Centro de pruebas</h1><p>Ejecuta las suites del repositorio y consulta sus resultados.</p></div></div>
+    <article><div class="controls"><label>Suite<select id="suite"></select></label><button class="primary" data-act="test">Ejecutar suite</button><span id="test-active" role="status"></span></div>
+      <p class="muted">Antecedente de fase 4.9: la prueba CRC superó el límite de 1 s por 11 ms bajo concurrencia. La repetición aislada pasó con el mismo límite.</p></article>
+    <div class="split"><article><h2>Historial de ejecuciones locales</h2><div class="scroll"><table><thead><tr><th>Suite</th><th>Duración</th><th>Pasaron</th><th>Fallaron</th><th>Código</th></tr></thead><tbody id="runs"></tbody></table></div></article>
+    <article><h2>Salida de ejecución</h2><div id="run-chart" class="test-chart" hidden></div><pre id="run-output">No hay ejecuciones seleccionadas.</pre></article></div>
+  </section>
+</main>
+</body></html>

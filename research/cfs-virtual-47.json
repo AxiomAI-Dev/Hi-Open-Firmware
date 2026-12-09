@@ -1,0 +1,145 @@
+{
+  "projection_matches": {
+    "synthetic": 15,
+    "recorded": 1
+  },
+  "box_wrapper_sha256": "86ae5bc3fc120f6ecf8837deaeba9a02b060e776047950dba5e603ba7a53d894",
+  "callers": {
+    "communication_get_box_state": [
+      {
+        "inputs": [
+          1
+        ],
+        "requests": [
+          {
+            "args": [
+              {
+                "bytes": "01"
+              },
+              {
+                "bytes": "0a"
+              },
+              3600
+            ],
+            "kwargs": {}
+          }
+        ],
+        "result": {
+          "return": null
+        }
+      }
+    ],
+    "communication_get_remain_len": [
+      {
+        "inputs": [
+          1
+        ],
+        "requests": [
+          {
+            "args": [
+              {
+                "bytes": "01"
+              },
+              {
+                "bytes": "03"
+              },
+              2
+            ],
+            "kwargs": {
+              "data": {
+                "bytes": "0f"
+              }
+            }
+          }
+        ],
+        "result": {
+          "return": null
+        }
+      }
+    ],
+    "communication_get_rfid": [
+      {
+        "inputs": [
+          1
+        ],
+        "requests": [
+          {
+            "args": [
+              {
+                "bytes": "01"
+              },
+              {
+                "bytes": "02"
+              },
+              2
+            ],
+            "kwargs": {
+              "data": {
+                "bytes": "0f"
+              }
+            }
+          }
+        ],
+        "result": {
+          "return": null
+        }
+      }
+    ],
+    "communication_get_filament_sensor_state": [
+      {
+        "inputs": [
+          1,
+          0
+        ],
+        "requests": [],
+        "result": {
+          "exception": "KeyError",
+          "detail": "0"
+        }
+      },
+      {
+        "inputs": [
+          1,
+          1
+        ],
+        "requests": [],
+        "result": {
+          "exception": "KeyError",
+          "detail": "1"
+        }
+      }
+    ],
+    "communication_get_buffer_state": [
+      {
+        "inputs": [
+          1
+        ],
+        "requests": [
+          {
+            "args": [
+              {
+                "bytes": "01"
+              },
+              {
+                "bytes": "05"
+              },
+              2
+            ],
+            "kwargs": {}
+          }
+        ],
+        "result": {
+          "return": null
+        }
+      }
+    ]
+  },
+  "passive_replay": {
+    "observations": {
+      "state": 1274,
+      "remaining-without-request": 127
+    },
+    "remaining_patterns": 1,
+    "transmitted": 0
+  }
+}

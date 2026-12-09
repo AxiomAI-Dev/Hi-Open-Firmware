@@ -1,0 +1,28 @@
+# Protocolo de observación pasiva CFS
+
+Cada intervención, fuente de captura y operación manual requiere autorización específica del propietario. Mantener firmware oficial y protecciones activas. Cualquier operación se realiza manualmente desde la interfaz original, dentro de su uso normal. La captura observa y registra. Si hay error o comportamiento inesperado, detener la observación y conservar evidencia. HI-STOCK-01 queda fuera.
+
+## Primera observación con Moonraker
+
+1. Con la unidad en reposo, el propietario abre la vista CFS de la pantalla original y anota cómo aparecen A–D, material/color visible y si dispone de una bobina con RFID y de una sin RFID. Conserva la distribución inicial. Confirma la identidad de HI-LAB-01, la red local de confianza y autoriza de forma específica las lecturas GET acordadas.
+2. Tomar una instantánea inicial con `python -m tools.collect_hi_moonraker --authorize HI-LAB-01 --host <IPv4-confirmada> --output <directorio-privado-nuevo> --klippy-only`. El perfil usa HTTP local en TCP 4408, GET de `/server/files/klippy.log` y un directorio privado distinto por lectura. Verificar `manifest.json` y revisar que el log contenga registros pertinentes antes de pedir una acción.
+3. Acordar una sola inserción ordinaria del tipo de bobina disponible en una ranura identificada como vacía. Si ninguna está vacía, se puede acordar una retirada ordinaria de una sola ranura apta. El propietario realiza la acción, espera la estabilización de lo que muestra la pantalla y anota hora local con zona, ranura, estado anterior y posterior, material/color visible y aviso si aparece. Detenerse ante un aviso inesperado.
+4. Tomar una segunda instantánea al confirmar la operación. Guardar las notas en el directorio privado junto con referencias a ambos manifiestos. Ejecutar `python -m tools.cfs_observation <directorio-antes> <directorio-después>`. El informe compara el tramo agregado con el historial previo. La ventana de captura y la hora anotada permiten acotar la asociación, con un control estable para distinguir cambios coincidentes.
+5. Si se pierde el prefijo por rotación, faltan tramas nuevas o el registro omite el dato requerido, cerrar esa observación y consignar la evidencia que falta. Si es observable, repetir con una variación acotada, primero en la misma ranura y después en otra si procede. Comparar RFID y ausencia de RFID solo si están disponibles. No hace falta vaciar la caja completa.
+
+## Registros y control experimental
+
+- Confirmar unidad, revisión disponible de CFS, firmware host y CFS, número de caja y versión de cada archivo recolectado. Identificar las ranuras tal como las muestra la interfaz. Registrar reloj y desfase entre video/pantalla y logs.
+- Conservar el log de Klippy con RX y TX diferenciados, registros de eventos y diagnóstico que la unidad ya exponga, instantáneas de interfaz y notas colocadas por el operador. Registrar inicio y fin, estado visible antes y después y si apareció un aviso. Las lecturas disponibles de Moonraker o exportaciones oficiales requieren el alcance de acceso correspondiente. Si el registro de aplicación carece de detalle, proponer por separado una captura pasiva autorizada con dirección y tiempos.
+- Hacer una ventana basal con la caja o ranura en estado estable, una sola acción observable por ventana y controles en los que se repite el mismo estado. Distinguir captura de tráfico de inferencia por proximidad. Para atribuir cambios, exigir consistencia entre repeticiones y descartar coocurrencias con otros destinos o cambios de material.
+- Conservar originales con SHA-256 fuera de Git y OneDrive. Publicar únicamente recuentos y relaciones desidentificadas. Proteger identificadores RFID, material privado y datos de sesión.
+
+| Escenario manual futuro | Datos necesarios | Comparación prevista |
+|---|---|---|
+| Ranuras vacías y ocupadas | Ranura anotada, vista de panel, respuestas `01/0A` y `01/03`, y registro de sensor solo si se publica. | Cambiar una ranura por vez con un control de estado estable. Comparar bytes 3, 5 y 6 antes y después. |
+| Inserción y retirada | Hora de gesto y de cambio en panel, consultas y eventos espontáneos observados, mismo tipo de material entre ensayos. | Evaluar repetibilidad, inversión del cambio y posible diferencia entre caja y cabezal. Mantener los bytes de datos opacos hasta tener correspondencia. |
+| Lectura RFID y materiales distintos | Etiqueta observada con alias local, indicación UI, tipo/color y respuestas asociables a `01/02`. Incluir un control sin RFID y comparaciones dentro y entre materiales. | Comparar formato, error y asignación de ranura sin deducir identidad por tiempos o publicar identificadores individuales. |
+| Carga y descarga normales | Hora exacta de la operación manual iniciada en la interfaz original, estados visibles, eventos, respuestas y avisos ya registrados. | Contrastar fases, cambio de modo y estados de sensores observables. Sin inferir activación física por un ACK. |
+| Cambios de color | Tarea normal autorizada con transición anotada, par de ranuras y colores, secuencia de UI/logs y estado al terminar. | Separar cambios correlacionados con material, ranura, temporización y actividad concurrente del CFS o steer. |
+
+Para mapear el byte 6, contrastar una ranura ocupada con otra manteniendo el resto constante. Cambiar material en la misma ranura da un control independiente. Documentar polaridad, momentos en que desaparece el efecto y repeticiones. Los bytes 3 y 5 y cualquier bit ambiguo permanecen opacos hasta reproducir ese contraste. La observación futura no autoriza instalación experimental. [Política permanente](../SECURITY.md)

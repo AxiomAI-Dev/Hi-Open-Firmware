@@ -1,0 +1,251 @@
+[
+  {
+    "name": "hi-klipper",
+    "repo": "CrealityOfficial/Hi_Klipper",
+    "url": "https://github.com/CrealityOfficial/Hi_Klipper.git",
+    "branch": "main",
+    "commit": "646b6aaaa4dc1fe9c4f773f1a425ea4666e5ed9b",
+    "remote_commit": "646b6aaaa4dc1fe9c4f773f1a425ea4666e5ed9b",
+    "commit_date": "2025-11-07T10:59:31+08:00",
+    "describe": "V1.1.0.50-1-g646b6aaa",
+    "tags": [
+      "V1.1.0.50"
+    ],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "COPYING"
+    ],
+    "pushed_at": "2026-03-06T01:12:27Z"
+  },
+  {
+    "name": "klipper",
+    "repo": "Klipper3d/klipper",
+    "url": "https://github.com/Klipper3d/klipper.git",
+    "branch": "master",
+    "commit": "e6c3e65fd583f2759f60dbec20a559e45d08fbd3",
+    "remote_commit": "e6c3e65fd583f2759f60dbec20a559e45d08fbd3",
+    "commit_date": "2026-11-27T21:12:55-05:00",
+    "describe": "v0.14.0-7-ge6c3e65fd",
+    "tags": [
+      "v0.14.0",
+      "v0.13.0",
+      "v0.12.0",
+      "v0.11.0",
+      "v0.10.0"
+    ],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "COPYING"
+    ],
+    "pushed_at": "2026-11-30T02:00:59Z"
+  },
+  {
+    "name": "moonraker",
+    "repo": "Arksine/moonraker",
+    "url": "https://github.com/Arksine/moonraker.git",
+    "branch": "master",
+    "commit": "6a4006717457dd2162eace93324608e6878d5dbb",
+    "remote_commit": "6a4006717457dd2162eace93324608e6878d5dbb",
+    "commit_date": "2026-11-30T20:06:30-05:00",
+    "describe": "v0.11.0-10-g6a40067",
+    "tags": [
+      "v0.11.0",
+      "v0.10.0",
+      "v0.9.3",
+      "v0.9.2",
+      "v0.9.1"
+    ],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-12-01T13:04:49Z"
+  },
+  {
+    "name": "creality-cfs-klipper",
+    "repo": "gitstonelabs/creality-cfs-klipper",
+    "url": "https://github.com/gitstonelabs/creality-cfs-klipper.git",
+    "branch": "main",
+    "commit": "16309d8547215e8137b00e5037ea8ec61d6b2a6b",
+    "remote_commit": "16309d8547215e8137b00e5037ea8ec61d6b2a6b",
+    "commit_date": "2026-07-30T00:29:20-07:00",
+    "describe": "16309d8",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-09-29T21:26:35Z"
+  },
+  {
+    "name": "modded-creality-hi-cfs-combo",
+    "repo": "gitstonelabs/modded-creality-hi-cfs-combo",
+    "url": "https://github.com/gitstonelabs/modded-creality-hi-cfs-combo.git",
+    "branch": "main",
+    "commit": "130546c99d3239f8fda8d81ef887183a306c485b",
+    "remote_commit": "130546c99d3239f8fda8d81ef887183a306c485b",
+    "commit_date": "2026-07-28T14:35:48-07:00",
+    "describe": "130546c",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-07-28T21:35:48Z"
+  },
+  {
+    "name": "creality-hi-klipper-tweaks",
+    "repo": "nachorepara/creality-hi-klipper-tweaks",
+    "url": "https://github.com/nachorepara/creality-hi-klipper-tweaks.git",
+    "branch": "main",
+    "commit": "0de2ff9939934ee4ce96da2413444e8e5abd0076",
+    "remote_commit": "0de2ff9939934ee4ce96da2413444e8e5abd0076",
+    "commit_date": "2026-08-28T03:29:17Z",
+    "describe": "0de2ff9",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "NOASSERTION",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-08-28T03:29:20Z"
+  },
+  {
+    "name": "creality-hi-tool",
+    "repo": "jperry004/creality-hi-tool",
+    "url": "https://github.com/jperry004/creality-hi-tool.git",
+    "branch": "main",
+    "commit": "2ac590e321022c268f13d7f7ddeda5d8b092fed5",
+    "remote_commit": "2ac590e321022c268f13d7f7ddeda5d8b092fed5",
+    "commit_date": "2026-11-09T00:43:09Z",
+    "describe": "2ac590e",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "MIT",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-11-09T00:44:21Z"
+  },
+  {
+    "name": "kamp-k2",
+    "repo": "grant0013/KAMP-K2",
+    "url": "https://github.com/grant0013/KAMP-K2.git",
+    "branch": "main",
+    "commit": "ef8fd5d87580e4c43f9f09525d46203aa977ecf7",
+    "remote_commit": "ef8fd5d87580e4c43f9f09525d46203aa977ecf7",
+    "commit_date": "2026-07-21T16:22:49Z",
+    "describe": "v1.0.0-16-gef8fd5d",
+    "tags": [
+      "v1.1.0",
+      "v1.0.0"
+    ],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "pushed_at": "2026-07-21T16:22:49Z"
+  },
+  {
+    "name": "cfs-reverse-engineering",
+    "repo": "fake-name/cfs-reverse-engineering",
+    "url": "https://github.com/fake-name/cfs-reverse-engineering.git",
+    "branch": "main",
+    "commit": "d9453317d7649b28b87771c63255551293b07aaf",
+    "remote_commit": "d9453317d7649b28b87771c63255551293b07aaf",
+    "commit_date": "2025-04-18T22:42:17-07:00",
+    "describe": "d945331",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": null,
+    "license_files": [],
+    "pushed_at": "2025-04-19T05:42:40Z"
+  },
+  {
+    "name": "klipper-cfs",
+    "repo": "ityshchenko/klipper-cfs",
+    "url": "https://github.com/ityshchenko/klipper-cfs.git",
+    "branch": "master",
+    "commit": "f5a7424f11d46db4f521b8fb4ef42707c7c184e4",
+    "remote_commit": "f5a7424f11d46db4f521b8fb4ef42707c7c184e4",
+    "commit_date": "2025-04-29T01:22:54+03:00",
+    "describe": "f5a7424",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-06-20T21:36:21Z"
+  },
+  {
+    "name": "kamp",
+    "repo": "kyleisah/Klipper-Adaptive-Meshing-Purging",
+    "url": "https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging.git",
+    "branch": "main",
+    "commit": "997838cb36447d697da780aedf74d97dc1763e1e",
+    "remote_commit": "997838cb36447d697da780aedf74d97dc1763e1e",
+    "commit_date": "2026-09-13T22:26:06-06:00",
+    "describe": "v1.1.2-14-g997838c",
+    "tags": [
+      "v1.1.2",
+      "v1.1.1",
+      "v1.1",
+      "v1.0",
+      "v0.1.2"
+    ],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": false,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "pushed_at": "2026-09-14T04:26:06Z"
+  },
+  {
+    "name": "creality-klipper-unlocked",
+    "repo": "gitstonelabs/creality-klipper-unlocked",
+    "url": "https://github.com/gitstonelabs/creality-klipper-unlocked.git",
+    "branch": "main",
+    "commit": "db0990b488dfb64fdcc0c99e89c31b3fc2872dfa",
+    "remote_commit": "db0990b488dfb64fdcc0c99e89c31b3fc2872dfa",
+    "commit_date": "2026-07-14T22:13:10-07:00",
+    "describe": "db0990b",
+    "tags": [],
+    "archived": false,
+    "disabled": false,
+    "issues_enabled": true,
+    "github_license": "GPL-3.0",
+    "license_files": [
+      "LICENSE"
+    ],
+    "pushed_at": "2026-07-15T05:13:10Z"
+  }
+]
