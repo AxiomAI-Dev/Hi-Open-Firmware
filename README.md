@@ -45,6 +45,12 @@ La aplicación escucha en `127.0.0.1:8765`. Abre **Simulador CFS** para ejercita
 3. Verificar una primera impresión monocolor desde Fluidd, incluida la cancelación y la conservación de la protección térmica y mecánica.
 4. Validar cambios de material del CFS y medir las optimizaciones sobre una línea base.
 
+## Créditos
+
+La persona que inició Hi Open Firmware definió los objetivos, tomó las decisiones del proyecto, fijó los límites de seguridad y aportó observaciones del equipo de pruebas. **Codex, el asistente de OpenAI, realizó la mayor parte del trabajo técnico**: investigación, programación, pruebas de laboratorio y documentación.
+
+El proyecto se apoya en Klipper y en aportes de Creality y de la comunidad. Cada proyecto conserva su autoría y su licencia. [Fuentes y procedencia](research/repositorios.md)
+
 ## Licencia y principio comunitario
 
 **El código y la documentación propios son de código abierto bajo GPL-3.0-or-later.** Las referencias y dependencias externas conservan sus licencias originales. [Licencia](LICENSE) · [Procedencia](research/repositorios.md)
