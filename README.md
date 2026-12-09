@@ -47,7 +47,7 @@ La aplicación escucha en `127.0.0.1:8765`. Abre **Simulador CFS** para ejercita
 
 ## Créditos
 
-La persona que inició Hi Open Firmware definió los objetivos, tomó las decisiones del proyecto, fijó los límites de seguridad y aportó observaciones del equipo de pruebas. **Codex, el asistente de OpenAI, realizó la mayor parte del trabajo técnico**: investigación, programación, pruebas de laboratorio y documentación.
+La persona que inició Hi Open Firmware definió los objetivos, tomó las decisiones del proyecto, fijó los límites de seguridad y aportó observaciones del equipo de pruebas. **Codex, el asistente de OpenAI, realizó la mayor parte de la investigación, la programación, las pruebas de laboratorio y la documentación.**
 
 El proyecto se apoya en Klipper y en aportes de Creality y de la comunidad. Cada proyecto conserva su autoría y su licencia. [Fuentes y procedencia](research/repositorios.md)
 
